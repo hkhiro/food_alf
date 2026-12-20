@@ -1,0 +1,60 @@
+---
+tags: [food, nutrition, index]
+status: active
+owner: alf-health
+created: 2026-12-18
+updated: 2026-12-18
+public: true
+---
+
+# Nutrition — index
+
+The pragmatic advice: what to eat, why, and which bits of the theory survive contact with the evidence.
+
+The measuring stick throughout is **protein per 100 kcal**.
+
+## Start here
+
+- Protein targets — keeping it real — how much protein, why the 120 g figure is wrong for most people, and what it looks like spread across the day
+- [[Nutrition/The 1-2-3-4-5 plate — a prompt to remember it]] — the numbers as a plate you can build anywhere
+- [[Nutrition/Metabolic flexibility — what it is, whether you have it, and what moves it]] — the switch between burning fat and handling glucose, and what actually stiffens it
+- [[Nutrition/261027 10 ways to eat more protein — Autumn Bates]] — ten practical swaps, graded
+- Standing Principals for Diet — **the rulebook**: the numbers, the food principles, the three tests, effort tiers, the window and the repair rules
+
+## The rules
+
+- [[Nutrition/volume-foods]] — high-water, high-fibre foods and why they suppress appetite
+- Protein rich plants — where plant protein actually comes from
+- Carbs - Simple and Complex
+- [[Nutrition/Calorie counting — a tool, not a test]]
+- [[Nutrition/Bread, wraps and rice — the label test, worked]]
+- [[Nutrition/Shopping list and pantry — dish as the parent]]
+- Mediterranean pattern — my delta and how to profile my fat
+- [[Nutrition/Fish choice — salmon vs trout, the contaminant data]]
+- [[Nutrition/Soya - the bad boy on the block]]
+- [[Nutrition/Chia seeds — the five mistakes, rated, and the current method]]
+- Eggs — the high-protein, high-fibre breakfast guide
+- Supplements — creatine — dose, timing, and why it waits for the blood draw
+- [[Nutrition/Ichiju-sansai — the tray, the bowls, and what goes in each]]
+
+## The day
+
+- [[Nutrition/Lunch|Lunch — the poke-bowl method]] — 40–50 g protein in ~10 min
+- [[Nutrition/Dinner|Dinner — batch-first]] — 45–55 g protein, ≤15 min active time
+
+## Where the food comes from
+
+- Ethical and sustainable fish farming
+- [[Nutrition/Oily fish — sustainability and welfare]]
+- [[Nutrition/Non-oily fish — sustainability and welfare]]
+- [[Nutrition/Ethical and sustainable poultry farming]]
+- [[Nutrition/Sentience — what the word means, whether it comes in degrees, and where a single cell lands]]
+
+## Subfolders
+
+- [[Nutrition/Eating Out/index|Eating Out]] — venues and orders as sold, plus [[Nutrition/Eating Out/Options not taken|Options not taken]]
+- [[Nutrition/Lidl Veggie Fruit boxes/index|Lidl veggie and fruit boxes]] — the £2 box as an exploration log
+
+## Related
+
+- Food · [[Recipes/index|Recipes]] · [[Products/index|Products]]

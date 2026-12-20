@@ -22,26 +22,26 @@ A working food and nutrition library to share: recipes with their numbers, the p
 
 ## The three sections
 
-- Nutrition — the principles and the practice: protein targets, the 1-2-3-4-5 plate, metabolic flexibility, label tests, where the food comes from
-- Recipes — one note per dish, with the numbers that matter (protein, fibre, ratio). Each recipe carries a `state`: `Seed` (written, not cooked) → `Cooked - Repeat` or `Cooked - Enhanced` (cooked; changes needed before it is a baseline)
-- Products — what to buy: protein powder, plant proteins, dairy, cheese, eggs, cookware
+- [[Nutrition/index|Nutrition]] — the principles and the practice: protein targets, the 1-2-3-4-5 plate, metabolic flexibility, label tests, where the food comes from
+- [[Recipes/index|Recipes]] — one note per dish, with the numbers that matter (protein, fibre, ratio). Each recipe carries a `state`: `Seed` (written, not cooked) → `Cooked - Repeat` or `Cooked - Enhanced` (cooked; changes needed before it is a baseline)
+- [[Products/index|Products]] — what to buy: protein powder, plant proteins, dairy, cheese, eggs, cookware
 
 ## Start here
 
 - Protein targets — keeping it real — how much protein, why the 120 g figure is wrong for most people, and what it looks like across the day
-- The 1-2-3-4-5 plate — a prompt to remember it — the same numbers as a plate you can build anywhere
-- Metabolic flexibility — what it is, whether you have it, and what moves it — the switch between burning fat and handling glucose
-- 261027 10 ways to eat more protein — Autumn Bates — ten practical swaps, graded
+- [[Nutrition/The 1-2-3-4-5 plate — a prompt to remember it]] — the same numbers as a plate you can build anywhere
+- [[Nutrition/Metabolic flexibility — what it is, whether you have it, and what moves it]] — the switch between burning fat and handling glucose
+- [[Nutrition/261027 10 ways to eat more protein — Autumn Bates]] — ten practical swaps, graded
 - Standing Principals for Diet — Bob's own six rules
 
 ## The day
 
-- **Breakfast** — Breakfast: the target yoghurt granola bowl and the batch granola
-- **Lunch** — Lunch: the poke-bowl method, 40–50 g protein in ~10 min
-- **Dinner** — Dinner: batch-first dinners, 45–55 g protein
+- **Breakfast** — [[Recipes/Breakfast/index|Breakfast]]: the [[Recipes/Breakfast/The target yoghurt granola bowl|target yoghurt granola bowl]] and the batch granola
+- **Lunch** — [[Nutrition/Lunch|Lunch]]: the poke-bowl method, 40–50 g protein in ~10 min
+- **Dinner** — [[Nutrition/Dinner|Dinner]]: batch-first dinners, 45–55 g protein
 - **Dinner (low appetite)** — Whey and yoghurt shake
 
 ## Also here
 
-- Archive — superseded notes, kept for the reasoning
+- [[Archive/index|Archive]] — superseded notes, kept for the reasoning
 

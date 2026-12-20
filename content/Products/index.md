@@ -1,0 +1,48 @@
+---
+tags: [food, products, index]
+status: active
+owner: alf-health
+created: 2026-12-18
+updated: 2026-12-18
+public: true
+---
+
+# Products — index
+
+What to buy. Ranked by protein per 100 kcal, then judged on what it actually tastes like.
+
+## Plant protein
+
+- [[Products/Plant protein — every option, ranked]] — read by protein per 100 kcal: what anchors a meal, what is filler
+- [[Products/Quorn mycoprotein — the products worth buying]]
+- [[Products/Seitan — what it is, and what to buy]]
+- [[Products/Soya — tofu, tempeh, chunks and milk]]
+- [[Products/TVP ideas — chunks and mince]]
+- [[Products/Soya protein crisps vs TVP — and what to use instead]]
+
+## Protein powder
+
+- [[Products/Protein powder — what to buy]]
+- [[Products/Protein powder — the unflavoured vegan 360, evaluated against the bowl]]
+
+## Dairy, cheese and eggs
+
+- [[Products/Yoghurt choice]]
+- [[Products/Yoghurt — Greek, skyr, quark and the rest]]
+- Cottage Cheese
+- [[Products/Healthy cheese — ranked, rated and how to cook with it]]
+- [[Products/261213 14 egg brands — what the stamp proves]]
+
+## Sweeteners and granola
+
+- [[Products/Sweeteners — sugar, dates, jaggery, and the artificial ones, rated]]
+- [[Products/Tiramisu granola — evaluated, and the swaps for the bowl]]
+
+## Kitchen kit
+
+- [[Products/261121 Cookware — what is actually safe, and the three pans worth owning]]
+- [[Products/Cookware inventory — what is safe, keep or swap, and the three pans to buy]]
+
+## Related
+
+- Food · [[Nutrition/index|Nutrition]] · [[Recipes/index|Recipes]]
