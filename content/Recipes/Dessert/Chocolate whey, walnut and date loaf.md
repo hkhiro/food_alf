@@ -47,7 +47,7 @@ source: >-
 
 ## Ingredients
 
-- [ ] **90 g** wholemeal self-raising flour
+- [x] **90 g** wholemeal self-raising flour — or **90 g chapatti flour (atta)** with a second tsp of baking powder, see Swaps
 - [x] **60 g** Vegan 360 Gold unflavoured — 2 × 30 g scoops
 - [x] **40 g** cocoa powder
 - [x] **4** whole eggs
@@ -55,7 +55,7 @@ source: >-
 - [x] **90 g** medjool dates — about 4, chopped small
 - [x] **25 g** walnuts, chopped
 - [x] **40 g** dark chocolate 72 % — chips, or a bar cut into 5 mm pieces, tossed in 1 tsp of the flour
-- [ ] **1** ripe banana, mashed (100 g)
+- [x] **1** ripe banana, mashed (100 g)
 - [x] **1 tsp** baking powder · **2 tsp** vanilla extract · **no salt**
 
 **Per slice (10): 180 kcal · 12.7 g protein · 3.3 g fibre · ~8 g sugar · 0.13 g salt · ratio 7.1.**
@@ -73,6 +73,7 @@ source: >-
 
 | Swap | Per slice | Verdict |
 |---|--:|---|
+| **Chapatti flour (atta) instead of wholemeal self-raising** | 180 kcal · 12.7 g · 3.5 | **it works and it has no raising agent** — Heera chapatti flour is plain atta (334 kcal · 12.3 g protein · 6.8 g fibre · 0.1 g salt per 100 g). Use **2 tsp baking powder total** (the recipe's 1 tsp plus 1 more), and 1–2 tbsp milk or yoghurt if the batter feels stiff: atta absorbs more. Slightly denser, moister slice — fine in a loaf with banana and dates this dense; do not use it for a sponge. Fibre +0.2 g a slice |
 | **The whey twin** — 72 g H&B chocolate, cocoa 28 g, dates 60 g, 2 eggs + 3 whites, no chips | 148 kcal · 11.0 g · 7.4 | the morning slice: sweeter from the tub, but the green tea extract is the reason it is not the evening one |
 | **No chips, 35 g walnuts** | 163 kcal · 12.5 g · 7.6 | the plain version — higher score, no chocolate hit |
 | **Chips at 30 g** | 174 kcal · 12.6 g · 7.2 | the cheapest way to keep them: 3 g a slice, flecks rather than chunks |
