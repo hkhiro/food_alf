@@ -11,6 +11,7 @@ date: 2026-10-29
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Dessert/Protein-desserts-%E2%80%94-after-a-meal"
 source: Bob's ask, 2026-10-29 — he has dates and walnuts and wants something after a meal. Scores, fibre and the bakes added the same day; his strikethroughs (won't eat) preserved. Figures are calculations from ingredient labels, not lab values.
 ---
 

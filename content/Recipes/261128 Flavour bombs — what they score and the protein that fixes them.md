@@ -16,6 +16,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/261128-Flavour-bombs-%E2%80%94-what-they-score-and-the-protein-that-fixes-them"
 ---
 
 # Flavour bombs — what they score, and the protein that fixes them

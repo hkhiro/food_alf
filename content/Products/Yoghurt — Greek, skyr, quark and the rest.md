@@ -2,6 +2,7 @@
 date: 2026-11-21
 status: active
 public: true
+public_url: "https://food.mohinika.com/Products/Yoghurt-%E2%80%94-Greek,-skyr,-quark-and-the-rest"
 owner: alf-health
 tags: [personal, health, food, dairy, protein, yoghurt, greek, skyr, quark, reference]
 source: >-

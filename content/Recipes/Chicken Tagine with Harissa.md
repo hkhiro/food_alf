@@ -13,6 +13,7 @@ updated: 2026-11-27
 status: active
 state: Cooked - Enhanced
 public: true
+public_url: "https://food.mohinika.com/Recipes/Chicken-Tagine-with-Harissa"
 source: Bob's photos of the Tesco "Tagine with Harissa" kit, 2026-10-08. Rebuilt without the kit's two sachets.
 ---
 

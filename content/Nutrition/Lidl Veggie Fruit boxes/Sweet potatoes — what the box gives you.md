@@ -11,6 +11,7 @@ date: 2026-12-11
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Lidl-Veggie-Fruit-boxes/Sweet-potatoes-%E2%80%94-what-the-box-gives-you"
 source: >-
   From the £2 Lidl veggie and fruit box, 11 Dec 2026. Per-100 g values USDA (raw sweet potato:
   86 kcal, 1.6 g protein, 20.1 g carbohydrate, 3.0 g fibre). Roasted figures calculated from a

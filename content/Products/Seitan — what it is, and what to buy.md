@@ -5,6 +5,7 @@ updated: 2026-11-09
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Seitan-%E2%80%94-what-it-is,-and-what-to-buy"
 source: >-
   What seitan is, and the 25 g protein per 85 g figure, from Healthline's "Top 10 protein-rich foods
   for vegans and vegetarians" (Lisa, RD — https://youtu.be/mzJPiuEMh60, 6:16). Product nutrition from

@@ -4,6 +4,7 @@ date: 2026-11-06
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Yoghurt-choice"
 source: >-
   Decision taken 6 Nov 2026 after a conversation about fat-soluble vitamins.
   Figures are calculations from pack labels (2% strained Greek ~75 kcal, 9 g protein, 2 g fat per

@@ -6,6 +6,7 @@ owner: alf-health
 created: 2026-11-29
 updated: 2026-11-29
 public: true
+public_url: "https://food.mohinika.com/Recipes/Shakes/261129-Kefir,-oats-and-chia-%E2%80%94-the-fibre-shake"
 source: >-
   Macros computed 2026-11-29 from the standard per-100 g values listed in
   [[Recipes/Shakes/Healthy shakes]] — label figures, not measurements.

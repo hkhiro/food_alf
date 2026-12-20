@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Teriyaki-salmon-with-broccoli-and-edamame"
 portion: "1 plate"
 protein_ratio: 7.9
 ---

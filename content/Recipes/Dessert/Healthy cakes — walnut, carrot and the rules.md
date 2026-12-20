@@ -14,6 +14,7 @@ date: 2026-11-06
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Dessert/Healthy-cakes-%E2%80%94-walnut,-carrot-and-the-rules"
 source: >-
   Built for Bob, 6 Nov 2026, while he is in exploratory mode — trying bakes before standardising.
   The date-walnut and cocoa-walnut loaves are mine; the carrot cake is the existing recipe with a

@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Fish-and-Legume-meals/Flavouring-the-broth-%E2%80%94-six-profiles"
 source: >-
   Gemini share "Legume-Based Meal Strategy" — the flavouring follow-up. The four original
   profiles and the layering idea are the source's; the East Asian rework, every gram and spoon, and all the

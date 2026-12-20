@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Lunch/The-target-wrap-%E2%80%94-ham,-egg-white-and-ketchup"
 portion: "1 wrap"
 protein_ratio: 7.2
 ---

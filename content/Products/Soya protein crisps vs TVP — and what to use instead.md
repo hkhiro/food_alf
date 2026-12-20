@@ -2,6 +2,7 @@
 date: 2026-11-21
 status: active
 public: true
+public_url: "https://food.mohinika.com/Products/Soya-protein-crisps-vs-TVP-%E2%80%94-and-what-to-use-instead"
 owner: alf-health
 tags: [personal, health, food, protein, soya, tvp, snacks, ingredients]
 source: >-

@@ -10,6 +10,7 @@ date: 2026-11-03
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Healthy-cheese-%E2%80%94-ranked,-rated-and-how-to-cook-with-it"
 source: Pack figures read directly from the Valley Spire packs photographed in Lidl (2026-11-03, £2.89/250 g); Eatlean from Open Food Facts and the Sainsbury's listing; Cathedral City from the brand's own site. Everything else is a typical value — check the pack, brands vary by 15%.
 ---
 

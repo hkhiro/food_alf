@@ -4,6 +4,7 @@ date: 2026-10-26
 status: archived
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Archive/The-ideal-yoghurt-granola-bowl"
 ---
 
 > [!warning] Archived 13 Dec 2026

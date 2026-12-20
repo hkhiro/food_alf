@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Black-bean-chicken-stir-fry-%E2%80%94-broccoli,-mushrooms,-water-chestnuts"
 portion: "1 of 2 bowls"
 protein_ratio: 10.4
 source: "Alfealth build, 18 Nov 2026 — Lee Kum Kee Black Bean Garlic Sauce panel (15.5 g salt/100 g), M&S mini breast fillets, pantry veg."

@@ -6,6 +6,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Shakes/The-veg-day-shake-%E2%80%94-pea,-chia-and-hemp"
 source: >-
   Built 10 Nov 2026 for veg days, from Bob's brief (soya legumes + a pea-protein shake with chia and
   hemp). Structure and the kefir/pecan/chia spine taken from Autumn Bates' "Super Filling Chocolate

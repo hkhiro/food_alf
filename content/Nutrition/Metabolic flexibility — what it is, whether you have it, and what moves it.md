@@ -5,6 +5,7 @@ updated: 2026-11-18
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Metabolic-flexibility-%E2%80%94-what-it-is,-whether-you-have-it,-and-what-moves-it"
 source: >-
   Written from the metabolic-flexibility literature and from Storoschuk's own reviews:
   "Much Ado About Zone 2" (Sports Med 2025) on training intensity, and "Impact of fasting

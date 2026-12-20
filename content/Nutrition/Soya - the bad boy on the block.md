@@ -5,6 +5,7 @@ updated: 2026-12-13
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Soya---the-bad-boy-on-the-block"
 source: >-
   Built around "Why is everybody so worked up about tofu?" (DW News, 13 Dec 2026, 9 min,
   https://youtu.be/CRd2HXvlMTU). Protein and calorie figures for tofu, tempeh, edamame, soya

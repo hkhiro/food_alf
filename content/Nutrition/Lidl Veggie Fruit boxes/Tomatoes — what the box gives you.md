@@ -11,6 +11,7 @@ date: 2026-12-11
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Lidl-Veggie-Fruit-boxes/Tomatoes-%E2%80%94-what-the-box-gives-you"
 source: >-
   From the £2 Lidl veggie and fruit box, 11 Dec 2026. Per-100 g values USDA (raw tomato:
   18 kcal, 0.9 g protein, 3.9 g carbohydrate, 1.2 g fibre). Roasted and sauce figures are

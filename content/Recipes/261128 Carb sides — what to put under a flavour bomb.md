@@ -11,6 +11,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/261128-Carb-sides-%E2%80%94-what-to-put-under-a-flavour-bomb"
 ---
 
 # Carb sides — what to put under a flavour bomb, and whether to bother

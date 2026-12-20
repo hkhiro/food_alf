@@ -5,6 +5,7 @@ state: Seed
 created: 2026-10-25
 updated: 2026-10-25
 public: true
+public_url: "https://food.mohinika.com/Recipes/Dessert/Dessert-Date-with-walnuts"
 source: Bob's own comparison table, kept as written; the serving arithmetic added 2026-10-25 from standard composition data (dates ~66% sugar by weight; walnuts ~654 kcal/100 g, 15 g protein, 65 g fat).
 ---
 

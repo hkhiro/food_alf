@@ -4,6 +4,7 @@ date: 2026-11-18
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Sweeteners-%E2%80%94-sugar,-dates,-jaggery,-and-the-artificial-ones,-rated"
 source: >-
   Written from product panels (Slurrp Farm date powder, Two Brothers jaggery powder), the
   WHO 2023 guideline on non-sugar sweeteners, the IARC/JECFA 2023 aspartame assessments, and

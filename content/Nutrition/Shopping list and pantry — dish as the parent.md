@@ -4,6 +4,7 @@ date: 2026-11-26
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Shopping-list-and-pantry-%E2%80%94-dish-as-the-parent"
 ---
 
 # Shopping list and pantry — aisle is an aisle

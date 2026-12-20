@@ -14,6 +14,7 @@ updated: 2026-11-11
 status: active
 state: Cooked - Enhanced
 public: true
+public_url: "https://food.mohinika.com/Recipes/Poke-Bowls/Warm-Manchurian-soya-poke-bowl"
 source: >-
   Built for Bob, 9 Nov 2026, from a pan of soya manchurian (75 g dry soya chunks,
   3.33× hydrated in his kitchen = 250 g soaked, extra 1 tbsp olive oil on the chunks, whole pan

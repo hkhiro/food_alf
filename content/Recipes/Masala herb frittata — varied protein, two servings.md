@@ -5,6 +5,7 @@ status: active
 state: Cooked - Enhanced
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Masala-herb-frittata-%E2%80%94-varied-protein,-two-servings"
 portion: "1 of 2 halves"
 protein_ratio: 9.6
 source: "Gemini chat ('Stir Fries and Frittata', read 15 Dec 2026), built to Bob's brief: 30 ml egg-white cap, a varied protein mix, baking powder for lift, 30% lower-fat cheddar. Quantities and method from the chat; numbers recomputed from his pantry panels (Sainsbury's edamame, Emporium 0% cottage cheese, The Tofoo Co smoked tofu, Valley Spire reduced-fat cheddar, Dr Oetker baking powder) and standard values for eggs and fresh veg — an estimate, not a lab analysis."

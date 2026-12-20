@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Thai-green-curry-soup-%E2%80%94-three-bean-cream,-smoked-tofu-and-white-fish"
 portion: "1 of 2 bowls"
 protein_ratio: 7.5
 source: "Alfealth build, 18 Dec 2026 — replaces the retired Thai green curry (chunky veg). Protein held as before: 225 g smoked tofu + 200 g white fish. M&S three-bean mix panel (96 kcal / 9.5 g protein / 4.7 g fibre per 100 g); other figures from standard composition tables ±15%."

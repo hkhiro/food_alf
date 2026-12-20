@@ -12,6 +12,7 @@ date: 2026-11-18
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Non-oily-fish-%E2%80%94-sustainability-and-welfare"
 source: "Marine Conservation Society Good Fish Guide (autumn 2026 update, plus 2025 spring and autumn updates); MSC and ASC certification; RSPCA Assured standards; Guardian reporting on the October 2026 hake and coley downgrades."
 ---
 

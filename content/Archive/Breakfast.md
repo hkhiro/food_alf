@@ -4,6 +4,7 @@ date: 2026-10-23
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Archive/Breakfast"
 source: >-
   Target combination derived 2026-10-23 from the weighed bowl of 23 Oct (280 g, 556 kcal, 32 g protein, ratio 5.8) plus the changes needed to clear the ≥6 protein-per-100-kcal target. Product figures: FAGE Total 2% (~71 kcal, 9 g protein, 2 g fat per 100 g), Brooklea kefir mixed berry (~55 kcal per 100 g), chia ~486 kcal and ~34 g fibre per 100 g, granola ~450 kcal and ~5.5 g fibre per 100 g.
 ---

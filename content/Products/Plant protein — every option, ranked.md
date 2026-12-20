@@ -4,6 +4,7 @@ date: 2026-11-08
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Plant-protein-%E2%80%94-every-option,-ranked"
 updated: 2026-11-09
 source: >-
   Product nutrition from Open Food Facts panels (UK listings, accessed 2026-11-08) and

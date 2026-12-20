@@ -1,5 +1,6 @@
 ---
 public: true
+public_url: "https://food.mohinika.com/Recipes/Banchan"
 created: 2026-12-20
 modified: 2026-12-20
 ---

@@ -14,6 +14,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Spicy-chicken-traybake-with-quick-flatbread"
 source: >-
   Jamie Oliver, "Easy Chicken Traybake Dinners" (13 Jul 2026), segment 4 at 20:27,
   https://youtu.be/MGNZcHm3ZIo. Jamie gives no weight for the jalfrezi paste or the peppers; costed at

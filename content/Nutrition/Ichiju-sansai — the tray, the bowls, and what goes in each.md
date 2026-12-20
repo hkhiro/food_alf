@@ -5,6 +5,7 @@ owner: alf-health
 created: 2026-11-25
 updated: 2026-11-25
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Ichiju-sansai-%E2%80%94-the-tray,-the-bowls,-and-what-goes-in-each"
 source: >-
   Brave Ask thread "ichiju-sansai" (search.brave.com/ask, conversation 09d822cb…, read 25 Nov 2026 —
   Ask links expire after ~24 h of inactivity, so the text below is the record). Structure and placement

@@ -4,6 +4,7 @@ date: 2026-10-30
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Eating-Out/Options-not-taken"
 ---
 
 # Options not taken

@@ -6,6 +6,7 @@ owner: alf-health
 created: 2026-11-29
 updated: 2026-11-29
 public: true
+public_url: "https://food.mohinika.com/Recipes/Shakes/No-scale-%E2%80%94-measuring-by-volume"
 source: >-
   Conversions computed 2026-11-29 from standard bulk densities and level-spoon
   weights. Spoon weights vary by brand; the calibration step below fixes that.

@@ -13,6 +13,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Chicken-biryani-tray-bake-%E2%80%94-Hyderabadi-kachchi,-four-portions"
 source: >-
   Gemini chat "Biryani Tray Bake", 14 Dec 2026 — an AI
   harness with no citations, so a lead and not a source. Method kept as written; every number

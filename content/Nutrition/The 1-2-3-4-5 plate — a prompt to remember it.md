@@ -5,6 +5,7 @@ updated: 2026-12-02
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/The-1-2-3-4-5-plate-%E2%80%94-a-prompt-to-remember-it"
 source: >-
   Dominique Ludwig's "1 2 3 4 5 principle" for composing a plate, from her interview with
   Dr Rupy Aujla, The Doctor's Kitchen, 11 Aug 2026 (https://youtu.be/A_kETOxjeWQ). Numbers

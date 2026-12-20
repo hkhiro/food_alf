@@ -9,6 +9,7 @@ tags:
 date: 2026-09-01
 status: active
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Lunch"
 ---
 
 # Lunch

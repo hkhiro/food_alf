@@ -5,6 +5,7 @@ updated: 2026-12-19
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Dessert/Chocolate-whey,-walnut-and-date-loaf"
 owner: alf-health
 source: >-
   Built for Bob 8 Nov 2026; rebuilt 25 Nov on the chocolate whey; rebuilt 19 Dec 2026 on the
@@ -47,15 +48,15 @@ source: >-
 ## Ingredients
 
 - [ ] **90 g** wholemeal self-raising flour
-- [ ] **60 g** Vegan 360 Gold unflavoured — 2 × 30 g scoops
-- [ ] **40 g** cocoa powder
-- [ ] **4** whole eggs
+- [x] **60 g** Vegan 360 Gold unflavoured — 2 × 30 g scoops
+- [x] **40 g** cocoa powder
+- [x] **4** whole eggs
 - [ ] **200 g** 0 % Greek yoghurt
-- [ ] **90 g** medjool dates — about 4, chopped small
-- [ ] **25 g** walnuts, chopped
-- [ ] **40 g** dark chocolate 72 % — chips, or a bar cut into 5 mm pieces, tossed in 1 tsp of the flour
+- [x] **90 g** medjool dates — about 4, chopped small
+- [x] **25 g** walnuts, chopped
+- [x] **40 g** dark chocolate 72 % — chips, or a bar cut into 5 mm pieces, tossed in 1 tsp of the flour
 - [ ] **1** ripe banana, mashed (100 g)
-- [ ] **1 tsp** baking powder · **2 tsp** vanilla extract · **no salt**
+- [x] **1 tsp** baking powder · **2 tsp** vanilla extract · **no salt**
 
 **Per slice (10): 180 kcal · 12.7 g protein · 3.3 g fibre · ~8 g sugar · 0.13 g salt · ratio 7.1.**
 

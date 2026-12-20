@@ -5,6 +5,7 @@ updated: 2026-11-14
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Noodle-jars-%E2%80%94-Dr-Rupy's-five-element-formula"
 source: "https://youtu.be/a4XwIQRBqCY — 'My easiest high-protein lunch for busy days', The Doctor's Kitchen, uploaded 11 Oct 2026, 9 min 38 s. Recipes from thedoctorskitchen.com (free pages, checked 14 Nov 2026)."
 ---
 

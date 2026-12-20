@@ -13,6 +13,7 @@ date: 2026-11-04
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Thai-green-curry-lentil-and-hake-traybake"
 source: >-
   Dr Rupy Aujla, The Doctor's Kitchen — "Thai Green Curry Lentil and Hake Traybake", read 4 Nov 2026.
   Quantities and method are the source's; macros recomputed, the oil line and the swaps are mine.

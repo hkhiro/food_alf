@@ -6,6 +6,7 @@ owner: alf-health
 created: 2026-11-29
 updated: 2026-11-29
 public: true
+public_url: "https://food.mohinika.com/Recipes/Shakes/Healthy-shakes"
 source: >-
   Built 2026-11-29 for personal use. Macros computed from standard per-100 g label
   values (the table below). Targets taken from the Oct–Dec 2026 tracker.

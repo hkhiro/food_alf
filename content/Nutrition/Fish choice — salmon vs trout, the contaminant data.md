@@ -5,6 +5,7 @@ owner: alf-health
 created: 2026-11-07
 updated: 2026-11-07
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Fish-choice-%E2%80%94-salmon-vs-trout,-the-contaminant-data"
 source: >-
   Tested against: EFSA wild/farmed fish opinion; FSA oily-fish advice; Nøstbakken et al. 2015
   (Environ Int, 2,300 Norwegian salmon samples 1999–2011); Food 2020 update on Norwegian farmed

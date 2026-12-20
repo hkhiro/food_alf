@@ -5,6 +5,7 @@ owner: alf-health
 created: 2026-12-18
 updated: 2026-12-18
 public: true
+public_url: "https://food.mohinika.com/Recipes/Pies-%E2%80%94-index"
 ---
 
 # Pies

@@ -12,6 +12,7 @@ date: 2026-11-09
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Protein-powder-%E2%80%94-what-to-buy"
 source: >-
   Built 9 Nov 2026, prompted by 240722 The 5 Worst Types of Protein — Dr Rupy Aujla
   and collating the powder already used in Whey and yoghurt shake

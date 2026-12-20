@@ -11,6 +11,7 @@ date: 2026-11-10
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Poke-Bowls/261110-Dukkah-%E2%80%94-the-protein-topper"
 source: The dukkah from The Doctor's Kitchen, "The high-protein, high-fibre salads…" (9:47, 10 Nov 2026). The video gives the method and no weights — the ratio below is mine, worked to a usable jar.
 source_url: https://youtu.be/nemmvpgM_FE?t=56
 channel: The Doctor's Kitchen

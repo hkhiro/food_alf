@@ -11,6 +11,7 @@ date: 2026-11-17
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Ethical-and-sustainable-poultry-farming"
 source: "DEFRA poultry meat marketing standards (gov.uk, updated Sept 2024); RSPCA Assured chicken standards; Better Chicken Commitment UK policy; Soil Association organic standards; Which? supermarket chicken label investigation (2019); Lidl GB stocking density announcement (26 Mar 2024); Poore & Nemecek (2018) via Our World in Data."
 ---
 

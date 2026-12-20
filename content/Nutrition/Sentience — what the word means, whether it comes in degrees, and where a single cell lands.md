@@ -11,6 +11,7 @@ date: 2026-11-18
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Sentience-%E2%80%94-what-the-word-means,-whether-it-comes-in-degrees,-and-where-a-single-cell-lands"
 source_url: "https://sites.google.com/nyu.edu/nydeclaration/declaration"
 source: "Cambridge Declaration on Consciousness (2012); New York Declaration on Animal Consciousness (19 April 2024); Birch (2024) The Edge of Sentience, OUP (open access); Birch, Schnell & Clayton (2020) 'Dimensions of Animal Consciousness', Trends in Cognitive Sciences 24(10); Birch et al. (2021) UK review of sentience in cephalopod molluscs and decapod crustaceans; Gibbons et al. (2022) on the five-of-eight threshold; Animal Welfare (Sentience) Act 2022; Brette (2021) 'Integrative Neuroscience of Paramecium', eNeuro; Gershman et al. (2021) 'Reconsidering the evidence for learning in single cells', eLife; Taiz et al. (2019) 'Plants Neither Possess nor Require Consciousness', Trends in Plant Science."
 ---

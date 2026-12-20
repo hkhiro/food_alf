@@ -13,6 +13,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Lunch/Tinned-fish-sandwiches-%E2%80%94-five-fish,-one-formula"
 source: >-
   Ocado panels read 26 Nov 2026 (Allinson The Champion Wholemeal at 46 g a slice;
   John West pink and red salmon); pantry barcode reads 15 Nov 2026 for tuna,

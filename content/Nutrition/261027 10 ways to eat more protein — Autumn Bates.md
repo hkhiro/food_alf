@@ -14,6 +14,7 @@ channel: Autumn Bates
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/261027-10-ways-to-eat-more-protein-%E2%80%94-Autumn-Bates"
 ---
 
 # 10 ways to eat more protein without feeling like you'll burst

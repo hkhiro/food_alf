@@ -4,6 +4,7 @@ date: 2026-11-09
 updated: 2026-11-09
 status: active
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Bread,-wraps-and-rice-%E2%80%94-the-label-test,-worked"
 source: >-
   Method and six rules from ZOE Science & Nutrition, "The most harmful foods you should never eat"
   (Spector & Berry, 24 Sep 2026 — https://www.youtube.com/watch?v=17qzVH0Sbpc). Nutrition from pack

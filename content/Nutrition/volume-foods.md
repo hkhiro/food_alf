@@ -1,5 +1,6 @@
 ---
 public: true
+public_url: "https://food.mohinika.com/Nutrition/volume-foods"
 created: 2026-12-20
 modified: 2026-12-20
 ---

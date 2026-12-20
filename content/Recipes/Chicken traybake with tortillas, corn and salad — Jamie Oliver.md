@@ -13,6 +13,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Chicken-traybake-with-tortillas,-corn-and-salad-%E2%80%94-Jamie-Oliver"
 source: >-
   Jamie Oliver, "Easy Chicken Traybake Dinners" (13 Jul 2026), segment 1 at 0:00,
   https://youtu.be/MGNZcHm3ZIo — method and quantities from the spoken recipe. Jamie gives no weight for

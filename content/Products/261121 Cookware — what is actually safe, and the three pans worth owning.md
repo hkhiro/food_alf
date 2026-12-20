@@ -11,6 +11,7 @@ updated: 2026-11-24
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/261121-Cookware-%E2%80%94-what-is-actually-safe,-and-the-three-pans-worth-owning"
 source: MinuteFood (lead video); Kamerud, Hobbie & Anderson, J Agric Food Chem 2013 (stainless steel leaching); EFSA 2008 aluminium opinion; BMJ Case Reports 2012 (polymer fume fever); HexClad warranty, Care & Use and Science pages; Cliburn v. One Source to Market LLC settlement (2025)
 source_url: https://youtu.be/R1hbV3EzOD4
 secondary_source_url: https://youtu.be/vZ1KmVmpC8o

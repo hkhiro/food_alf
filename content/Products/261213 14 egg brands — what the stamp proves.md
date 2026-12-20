@@ -19,6 +19,7 @@ verdict: "The stamp rule is right and worth more than the whole video; the count
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/261213-14-egg-brands-%E2%80%94-what-the-stamp-proves"
 ---
 
 # 14 egg brands — what the shell stamp proves, and what the countdown gets wrong

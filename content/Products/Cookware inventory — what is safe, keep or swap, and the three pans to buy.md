@@ -5,6 +5,7 @@ updated: 2026-11-24
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Cookware-inventory-%E2%80%94-what-is-safe,-keep-or-swap,-and-the-three-pans-to-buy"
 source: photo set of the cupboard, 24 Nov 2026 (overhead + interiors); materials from Lifestyle/Food/261121 Cookware (Kamerud 2013, EFSA 2008, BMJ Case Reports 2012)
 ---
 

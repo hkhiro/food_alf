@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/One-pan-fish-pie-%E2%80%94-chickpea-cream-sauce-and-pistachio-crumb"
 portion: "1 of 3"
 protein_ratio: 8.8
 source: "The Doctor's Kitchen (Dr Rupy Aujla), 'The One Pan Fish Meal To Feel Incredible & Heal The Body' (YouTube, 8 Oct 2024, 8:13) and thedoctorskitchen.com 'Rupy's Fish Pie with Creamy Chickpea Sauce', read 18 Dec 2026. The video gives the method and no weights; grams are Alf's, rebuilt from the site's list — fish 500 g (site 400 g), crumb 50 g (site 100 g), pistachios and lemon from the video. Figures from standard composition tables, ±15%."

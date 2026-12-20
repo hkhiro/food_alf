@@ -12,6 +12,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Beans-and-greens-%E2%80%94-one-base,-three-extensions"
 source: >-
   "1 Can of Beans and Some Greens Is All You Need" — Earthy Goodness Kitchen,
   28 Oct 2026, 15:23 (https://youtu.be/RQ8sI6NU6HM). Read 13 Nov 2026. Quantities

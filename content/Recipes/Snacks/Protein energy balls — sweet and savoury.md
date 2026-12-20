@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Snacks/Protein-energy-balls-%E2%80%94-sweet-and-savoury"
 source: >-
   Built from M&S "Cranberry and orange energy balls" (recipes/251672, Flo Bischoff), 25 Nov 2026.
   The original is a 45 g ball at ratio 2.6 — it cannot carry 20 g of protein in four. Rebuilt as a

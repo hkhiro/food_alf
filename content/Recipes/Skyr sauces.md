@@ -13,6 +13,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Skyr-sauces"
 source: Built 24 Oct 2026 from the poke-bowl flavour list and the protein gap in the tracker. Macros calculated from a 0–2% skyr at 60 kcal / 10.7 g protein per 100 g; gochujang at 175 kcal / 6 g protein per 100 g. Not yet cooked.
 ---
 

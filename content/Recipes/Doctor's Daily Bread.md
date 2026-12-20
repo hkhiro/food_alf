@@ -11,6 +11,7 @@ date: 2026-11-22
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Doctor's-Daily-Bread"
 source: >-
   The Doctor's Kitchen — "Doctor's Daily Bread", Dr Rupy Aujla,
   thedoctorskitchen.com/recipes/doctor-s-daily-bread, read 22 Nov 2026. Named in the

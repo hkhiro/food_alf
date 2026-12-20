@@ -11,6 +11,7 @@ date: 2026-11-18
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Oily-fish-%E2%80%94-sustainability-and-welfare"
 source: "Marine Conservation Society Good Fish Guide (autumn 2026 update, plus the 2025 spring and autumn updates); MSC certification status; RSPCA welfare standards for farmed salmon and trout; Scottish Government Fish Farm Production Survey 2024."
 ---
 

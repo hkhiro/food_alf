@@ -2,6 +2,7 @@
 date: 2026-11-21
 status: active
 public: true
+public_url: "https://food.mohinika.com/Products/Tiramisu-granola-%E2%80%94-evaluated,-and-the-swaps-for-the-bowl"
 owner: alf-health
 tags: [personal, health, food, breakfast, recipe, granola, protein, fibre]
 source: >-

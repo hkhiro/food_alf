@@ -4,6 +4,7 @@ date: 2026-11-08
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Soya-%E2%80%94-tofu,-tempeh,-chunks-and-milk"
 source: >-
   Nutrition per 100 g from UK pack panels and Open Food Facts (accessed 2026-11-08);
   cost from supermarket shelf prices. Part of [[Products/Plant protein — every option, ranked]].

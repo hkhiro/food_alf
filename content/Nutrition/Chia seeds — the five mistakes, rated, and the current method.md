@@ -3,6 +3,7 @@ date: 2026-11-20
 updated: 2026-11-20
 status: active
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Chia-seeds-%E2%80%94-the-five-mistakes,-rated,-and-the-current-method"
 owner: alf-health
 tags: [health, food, chia, fibre, breakfast, evaluation]
 source: >-

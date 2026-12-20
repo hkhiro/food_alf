@@ -4,6 +4,7 @@ date: 2026-11-08
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Quorn-mycoprotein-%E2%80%94-the-products-worth-buying"
 source: >-
   Nutrition per 100 g from UK pack panels via Open Food Facts (accessed 2026-11-08);
   prices and buy links from Trolley.co.uk the same day. Part of

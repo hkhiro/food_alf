@@ -1,5 +1,6 @@
 ---
 public: true
+public_url: "https://food.mohinika.com/Recipes/Poke-Bowls/Buddha-or-Poke-Bowl"
 created: 2026-12-20
 modified: 2026-12-20
 ---

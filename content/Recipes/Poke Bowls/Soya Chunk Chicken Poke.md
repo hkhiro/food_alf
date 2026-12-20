@@ -10,6 +10,7 @@ date: 2026-09-05
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Poke-Bowls/Soya-Chunk-Chicken-Poke"
 ---
 
 # Soya Chunk "Chicken" Poke

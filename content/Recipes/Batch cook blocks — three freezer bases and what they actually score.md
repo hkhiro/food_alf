@@ -5,6 +5,7 @@ updated: 2026-11-14
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Batch-cook-blocks-%E2%80%94-three-freezer-bases-and-what-they-actually-score"
 source: "https://youtu.be/Llp8pCmH4a0 — Dr Rupy Aujla, batch cook blocks. Watched 14 Nov 2026."
 ---
 

@@ -4,6 +4,7 @@ date: 2026-11-10
 status: active
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Poke-Bowls/261110-Five-element-salad-bowls-%E2%80%94-the-Doctor's-Kitchen-formula"
 source: >-
   The Doctor's Kitchen, "The high-protein, high-fibre salads I eat for better gut health",
   9:47, watched 10 Nov 2026. Quantities are the video's method; the gram weights and the

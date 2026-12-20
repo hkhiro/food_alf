@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Lunch/Tuna-Sandwich"
 source: >-
   Built 2026-10-23 from Bob's photo of the table (Lunch/Attachments/JPEG_20261023_141142_*.jpg) and the labels visible in it: Warburtons Half & Half medium sliced, Freshona chickpeas in water (84 kcal, 5.4 g protein, 3.9 g fibre per 100 g), Four Seasons mixed bean salad in vinaigrette, Hellmann's Light mayonnaise. Tuna tin and wrap weights were not legible — assumed standard.
 ---

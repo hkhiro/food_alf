@@ -14,6 +14,7 @@ updated: 2026-11-09
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/TVP-ideas-%E2%80%94-chunks-and-mince"
 source: >-
   Built 24 Oct 2026 from the two TVP formats in the larder, the existing vault recipes
   (gochujang TVP, keema rice bowl, soya chunk poke) and the Dinner lineup. Safety section

@@ -5,6 +5,7 @@ owner: alf-health
 created: 2026-12-15
 updated: 2026-12-15
 public: true
+public_url: "https://food.mohinika.com/Recipes/Stir-fries-%E2%80%94-index"
 ---
 
 # Stir fries

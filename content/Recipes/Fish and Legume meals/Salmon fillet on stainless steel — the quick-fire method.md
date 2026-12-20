@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Fish-and-Legume-meals/Salmon-fillet-on-stainless-steel-%E2%80%94-the-quick-fire-method"
 source: >-
   Method only — the folder's rule (base first, fish last) with the stainless-steel sequence from
   the cookware reference (dry pan, water test, oil dosed to the load, release test). Nutrition from the

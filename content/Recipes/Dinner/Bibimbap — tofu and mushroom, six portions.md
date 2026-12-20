@@ -15,6 +15,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Dinner/Bibimbap-%E2%80%94-tofu-and-mushroom,-six-portions"
 source: >-
   Adapted from Yeung Man Cooking, "How I make enough Bibimbap for the Whole Family (or Meal Prep)!",
   published 15 Nov 2026 (15:16), https://youtu.be/a4TnxEi_fBg — the quantities are from the video

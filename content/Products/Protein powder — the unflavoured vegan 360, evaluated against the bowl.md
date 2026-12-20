@@ -11,6 +11,7 @@ date: 2026-12-11
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/Protein-powder-%E2%80%94-the-unflavoured-vegan-360,-evaluated-against-the-bowl"
 source: >-
   Label photographed 11 Dec 2026 — "Vegan Protein 360 Gold — Unflavoured — 1 kg — 33 Servings".
   Per 100 g: 366 kcal, fat 1.2 g (sat 0.5), carbohydrate 3.7 g (sugar 0.0), fibre 0.7 g, protein 88 g,

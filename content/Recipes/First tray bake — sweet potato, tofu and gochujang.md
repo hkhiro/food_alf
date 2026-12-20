@@ -5,6 +5,7 @@ status: active
 state: Cooked - Enhanced
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/First-tray-bake-%E2%80%94-sweet-potato,-tofu-and-gochujang"
 source: >-
   Bob's own larder, 11 Dec 2026 — sweet potatoes, carrots, green beans, frozen edamame and one Cauldron
   organic firm tofu block (396 g); sweet pointed red peppers swapped in for the broccoli on 12 Dec because

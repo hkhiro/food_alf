@@ -3,6 +3,7 @@ tags: [personal, health, food, eating-out, japanese, restaurant]
 date: 2026-11-10
 status: active
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Eating-Out/261110-Tokyo-Diner-and-Machiya-%E2%80%94-what-to-order"
 venue: "Tokyo Diner (Soho) and Machiya (London)"
 price: "£25–35 a head at Tokyo Diner; £30–45 at Machiya"
 source_url:

@@ -5,6 +5,7 @@ updated: 2026-12-02
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Calorie-counting-%E2%80%94-a-tool,-not-a-test"
 source: >-
   Written after "A nutritionist's guide to 30g of protein and 10g of fibre in every meal"
   (Dominique Ludwig with Dr Rupy Aujla, The Doctor's Kitchen, 11 Aug 2026,

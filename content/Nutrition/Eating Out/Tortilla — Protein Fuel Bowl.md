@@ -4,6 +4,7 @@ date: 2026-10-30
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Eating-Out/Tortilla-%E2%80%94-Protein-Fuel-Bowl"
 venue: Tortilla
 item: Protein Fuel Bowl
 price: "£12.90"

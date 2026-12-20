@@ -4,6 +4,7 @@ date: 2026-10-27
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Archive/The-target-wrap-%E2%80%94-the-500-kcal-build-(superseded-28-Oct-2026)"
 portion: "1 wrap"
 protein_ratio: 8.6
 ---

@@ -4,6 +4,7 @@ date: 2026-12-10
 status: archived
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Archive/Granola-%E2%80%94-the-half-sweet-jumbo-oat-batch,-rebuilt"
 ---
 
 > [!warning] Archived 13 Dec 2026 — folded into the bowl note

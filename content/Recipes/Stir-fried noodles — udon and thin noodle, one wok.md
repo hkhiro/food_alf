@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Stir-fried-noodles-%E2%80%94-udon-and-thin-noodle,-one-wok"
 portion: "1 wok bowl"
 protein_ratio: 8.3
 source: "Alfealth build, 17 Nov 2026 — one base wok, priced for both packs he bought (fresh udon and thin noodles)"
