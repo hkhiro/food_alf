@@ -17,6 +17,7 @@ status: active
 owner: alf-health
 state: Seed
 public: true
+public_url: "https://food.mohinika.com/Recipes/Chicken-and-egg-fried-rice-%E2%80%94-the-wok-version"
 portion: 1 of 2 bowls
 protein_ratio: 6.1
 source: Alfealth build, 19 Dec 2026 — written for Bob's son, two servings in the carbon steel wok. Chicken thigh, egg and rice figures USDA FoodData Central; soy panel 13.7 g salt/100 g; other lines standard composition tables ±15% — an estimate, not a lab analysis.

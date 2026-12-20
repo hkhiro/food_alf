@@ -1,4 +1,5 @@
 ---
+title: Food
 tags: [food, index]
 status: active
 owner: alf-health
