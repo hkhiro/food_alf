@@ -54,9 +54,9 @@ source: >-
 - [ ] **200 g** 0 % Greek yoghurt
 - [ ] **90 g** medjool dates — about 4, chopped small
 - [ ] **25 g** walnuts, chopped
-- [x] **40 g** dark chocolate 72 % — chips, or a bar cut into 5 mm pieces, tossed in 1 tsp of the flour
-- [x] **1** ripe banana, mashed (100 g)
-- [x] **1 tsp** baking powder · **2 tsp** vanilla extract · **no salt**
+- [ ] **40 g** dark chocolate 72 % — chips, or a bar cut into 5 mm pieces, tossed in 1 tsp of the flour
+- [ ] **1** ripe banana, mashed (100 g)
+- [ ] **1 tsp** baking powder · **2 tsp** vanilla extract · **no salt**
 
 **Per slice (10): 180 kcal · 12.7 g protein · 3.3 g fibre · ~8 g sugar · 0.13 g salt · ratio 7.1.**
 
