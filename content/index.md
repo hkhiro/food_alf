@@ -10,9 +10,14 @@ public: false
 
 # Food — index
 
-A working food library to share: recipes with their numbers, the pragmatic advice behind them, and what is worth buying.
+A working food and nutrition library to share: recipes with their numbers, the pragmatic advice behind them, and what is worth buying.
 
-**The rule:** protein first, fibre second, volume third, alcohol last.
+**The priorities:** 
+1. learn the theory - and keep learning
+2. start with protein first, 
+3. prioritise fibre second, 
+4. quality and quantity of volume (calories) third, 
+5. cheat (alcohol) last.
 **The measuring stick:** protein per 100 kcal — the ratio that rewards you for eating well, not for eating a lot.
 
 ## The three sections
@@ -38,11 +43,5 @@ A working food library to share: recipes with their numbers, the pragmatic advic
 
 ## Also here
 
-- Logs — the food diary, meal tracker, meal programme and larder inventory (private work notes)
 - Archive — superseded notes, kept for the reasoning
 
-## Related
-
-- 18-week physique plan Oct-Feb 2027 — the deficit and the protein floor these meals serve
-- Weekly Health Check — weight and waist, weekly
-- Personal Health · Vault Index

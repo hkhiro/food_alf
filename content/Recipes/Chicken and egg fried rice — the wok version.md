@@ -20,14 +20,14 @@ public: true
 public_url: "https://food.mohinika.com/Recipes/Chicken-and-egg-fried-rice-%E2%80%94-the-wok-version"
 portion: 1 of 2 bowls
 protein_ratio: 6.1
-source: Alfealth build, 19 Dec 2026 — written for Bob's son, two servings in the carbon steel wok. Chicken thigh, egg and rice figures USDA FoodData Central; soy panel 13.7 g salt/100 g; other lines standard composition tables ±15% — an estimate, not a lab analysis.
+source: Alfealth build, 19 Dec 2026 — written for Bob, two servings in the carbon steel wok. Chicken thigh, egg and rice figures USDA FoodData Central; soy panel 13.7 g salt/100 g; other lines standard composition tables ±15% — an estimate, not a lab analysis.
 ---
 
 # Chicken and egg fried rice — the wok version
 
 > **Serves 2 · 20 minutes from cold rice · one carbon steel wok.**
 > **A bowl (½ the wok): 674 kcal · 40.9 g protein · 4.2 g fibre · 1.5 g salt — ratio 6.1.**
-> The family plate, not the 7.4 bar: chicken thigh, three eggs, peas and spring onion. Breast instead of thigh takes it to 7.6.
+> The everyday plate, not the 7.4 bar: chicken thigh, three eggs, peas and spring onion. Breast instead of thigh takes it to 7.6.
 > Related: Basmati rice — how to hydrate it · index · Stir fries — index
 
 ## Ingredients — tick as you shop, tick as you cook
@@ -94,7 +94,7 @@ source: Alfealth build, 19 Dec 2026 — written for Bob's son, two servings in t
 - **Let the rice sit.** Press it flat, count 20–30 seconds, then toss — that contact with the steel is the frying. Stirring constantly is what makes it soggy.
 - **Egg and chicken come out before the rice.** A wok has one zone of heat: cook in stages, return at the end.
 - **Soy round the rim, never in the middle** — it hits the hot steel and caramelises instead of steaming the rice.
-- **No chilli.** This is the boy's plate; chilli oil on the table for the grown-ups.
+- **No chilli.** A mild plate; chilli oil on the table if you want heat.
 - **Afterwards:** hot water only while the wok is warm — no soap, no soak, no dishwasher; dry it on the burner and wipe a drop of oil round.
 
 ## Nutrition
@@ -140,5 +140,5 @@ Chicken and egg fried rice — the wok version
 
 - **No Shaoxing wine:** leave the 1 tsp out — it is optional and the dish is complete without it. **Rice vinegar is not a substitute** — it is sour, not savoury; at most ½ tsp at the very end for brightness, and only if you want it.
 - **Salt:** the soy is the whole salt — 1 tbsp is 2.06 g. No stock, no extra salt in the eggs.
-- **The ratio:** 6.1 is below the 7.4 bar on purpose — this is the son's plate, not Bob's. Breast swaps the fat out and takes it to 7.6.
+- **The ratio:** 6.1 is below the 7.4 bar on purpose — a shared rice, not a lean protein plate. Breast swaps the fat out and takes it to 7.6.
 - **Wet rice:** if the wok is not hot enough the rice steams; cook the rice in two halves rather than add more oil.
