@@ -47,13 +47,13 @@ source: >-
 
 ## Ingredients
 
-- [x] **90 g** wholemeal self-raising flour — or **90 g chapatti flour (atta)** with a second tsp of baking powder, see Swaps
-- [x] **60 g** Vegan 360 Gold unflavoured — 2 × 30 g scoops
-- [x] **40 g** cocoa powder
-- [x] **4** whole eggs
+- [ ] **90 g** wholemeal self-raising flour — or **90 g chapatti flour (atta)** with a second tsp of baking powder, see Swaps
+- [ ] **60 g** Vegan 360 Gold unflavoured — 2 × 30 g scoops
+- [ ] **40 g** cocoa powder
+- [ ] **4** whole eggs
 - [ ] **200 g** 0 % Greek yoghurt
-- [x] **90 g** medjool dates — about 4, chopped small
-- [x] **25 g** walnuts, chopped
+- [ ] **90 g** medjool dates — about 4, chopped small
+- [ ] **25 g** walnuts, chopped
 - [x] **40 g** dark chocolate 72 % — chips, or a bar cut into 5 mm pieces, tossed in 1 tsp of the flour
 - [x] **1** ripe banana, mashed (100 g)
 - [x] **1 tsp** baking powder · **2 tsp** vanilla extract · **no salt**
