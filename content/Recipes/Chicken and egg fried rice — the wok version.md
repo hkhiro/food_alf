@@ -19,7 +19,7 @@ state: Seed
 public: true
 portion: 1 of 2 bowls
 protein_ratio: 6.1
-source: Alfealth build, 19 Dec 2026 — written for Hiro's son, two servings in the carbon steel wok. Chicken thigh, egg and rice figures USDA FoodData Central; soy panel 13.7 g salt/100 g; other lines standard composition tables ±15% — an estimate, not a lab analysis.
+source: Alfealth build, 19 Dec 2026 — written for Bob's son, two servings in the carbon steel wok. Chicken thigh, egg and rice figures USDA FoodData Central; soy panel 13.7 g salt/100 g; other lines standard composition tables ±15% — an estimate, not a lab analysis.
 ---
 
 # Chicken and egg fried rice — the wok version
@@ -139,5 +139,5 @@ Chicken and egg fried rice — the wok version
 
 - **No Shaoxing wine:** leave the 1 tsp out — it is optional and the dish is complete without it. **Rice vinegar is not a substitute** — it is sour, not savoury; at most ½ tsp at the very end for brightness, and only if you want it.
 - **Salt:** the soy is the whole salt — 1 tbsp is 2.06 g. No stock, no extra salt in the eggs.
-- **The ratio:** 6.1 is below the 7.4 bar on purpose — this is the son's plate, not Hiro's. Breast swaps the fat out and takes it to 7.6.
+- **The ratio:** 6.1 is below the 7.4 bar on purpose — this is the son's plate, not Bob's. Breast swaps the fat out and takes it to 7.6.
 - **Wet rice:** if the wok is not hot enough the rice steams; cook the rice in two halves rather than add more oil.

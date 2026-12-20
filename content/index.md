@@ -26,7 +26,7 @@ A working food library to share: recipes with their numbers, the pragmatic advic
 - The 1-2-3-4-5 plate — a prompt to remember it — the same numbers as a plate you can build anywhere
 - Metabolic flexibility — what it is, whether you have it, and what moves it — the switch between burning fat and handling glucose
 - 261027 10 ways to eat more protein — Autumn Bates — ten practical swaps, graded
-- Standing Principals for Diet — Hiro's own six rules
+- Standing Principals for Diet — Bob's own six rules
 
 ## The day
 
