@@ -13,7 +13,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Sticky-miso-chicken-%E2%80%94-one-tray,-rice-and-broccoli"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Sticky-miso-chicken-%E2%80%94-one-tray,-rice-and-broccoli"
 source: >-
   Jamie Oliver, "Easy Chicken Traybake Dinners" (13 Jul 2026), segment 2 at 4:59,
   https://youtu.be/MGNZcHm3ZIo. Quantities from the spoken recipe; rice measured as one "builder's mug"

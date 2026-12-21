@@ -13,7 +13,7 @@ date: 2026-10-29
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Dessert/Carrot-cake-%E2%80%94-protein-version"
+public_url: "https://food.mohinika.com/Recipes/Desserts/Carrot-cake-%E2%80%94-protein-version"
 source: Written for Bob, 2026-10-29 — he prefers cakes and cookies to cream desserts and asked whether whey can go into a carrot cake (it can, within limits). Figures are calculations from ingredient labels, not lab values.
 ---
 

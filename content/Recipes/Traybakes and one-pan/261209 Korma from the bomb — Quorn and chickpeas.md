@@ -10,7 +10,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/261209-Korma-from-the-bomb-%E2%80%94-Quorn-and-chickpeas"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/261209-Korma-from-the-bomb-%E2%80%94-Quorn-and-chickpeas"
 source: >-
   Built on Nisha Vora's Indian flavour bomb (*Freezable Flavor Bombs*, p. 5). Korma construction and
   pacing are mine; Quorn per-100 g figures from the Sainsbury's panel (280 g pack, £2.75). Totals are

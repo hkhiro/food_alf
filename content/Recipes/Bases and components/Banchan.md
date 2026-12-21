@@ -1,8 +1,8 @@
 ---
 public: true
-public_url: "https://food.mohinika.com/Recipes/Banchan"
-created: 2026-12-20
-modified: 2026-12-20
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Banchan"
+created: 2026-12-21
+modified: 2026-12-21
 ---
 
 Here are the most popular banchan you'll find at a Korean BBQ table, with brief prep notes:

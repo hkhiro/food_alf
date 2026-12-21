@@ -11,7 +11,7 @@ date: 2026-11-22
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Spreads-%E2%80%94-the-Doctor's-Kitchen-(three-recipes)"
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Spreads-%E2%80%94-the-Doctor's-Kitchen-(three-recipes)"
 source: >-
   The Doctor's Kitchen — "3 quick high-protein lunches for better energy and gut health"
   (Dr Rupy Aujla, YouTube, 19 Jul 2026, 9:08) plus the written recipes on

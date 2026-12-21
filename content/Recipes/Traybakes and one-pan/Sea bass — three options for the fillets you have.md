@@ -5,7 +5,7 @@ updated: 2026-11-14
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Sea-bass-%E2%80%94-three-options-for-the-fillets-you-have"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Sea-bass-%E2%80%94-three-options-for-the-fillets-you-have"
 source: "Three options for the Sainsbury's sea bass fillets in the pantry, built around the broccoli, mushroom, kale and cauliflower already in the fridge. Written 14 Nov 2026."
 ---
 

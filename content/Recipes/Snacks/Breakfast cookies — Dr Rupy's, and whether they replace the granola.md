@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Breakfast/Breakfast-cookies-%E2%80%94-Dr-Rupy's,-and-whether-they-replace-the-granola"
+public_url: "https://food.mohinika.com/Recipes/Snacks/Breakfast-cookies-%E2%80%94-Dr-Rupy's,-and-whether-they-replace-the-granola"
 source: >-
   Dr Rupy Aujla, "The grab-and-go breakfast cookies that save me on busy mornings (17 g protein,
   7 g fibre)", The Doctor's Kitchen, 6 Dec 2026, 10 m 12 s, 176k views. Quantities taken from

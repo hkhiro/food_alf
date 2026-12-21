@@ -5,7 +5,7 @@ updated: 2026-12-19
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Dessert/Chocolate-whey,-walnut-and-date-loaf"
+public_url: "https://food.mohinika.com/Recipes/Desserts/Chocolate-whey,-walnut-and-date-loaf"
 owner: alf-health
 source: >-
   Built for Bob 8 Nov 2026; rebuilt 25 Nov on the chocolate whey; rebuilt 19 Dec 2026 on the

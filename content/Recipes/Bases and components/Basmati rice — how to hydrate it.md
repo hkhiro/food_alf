@@ -5,7 +5,7 @@ status: active
 owner: alf-health
 state: Cooked - Repeat
 public: true
-public_url: "https://food.mohinika.com/Recipes/Basmati-rice-%E2%80%94-how-to-hydrate-it"
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Basmati-rice-%E2%80%94-how-to-hydrate-it"
 source: "Alfealth build, 19 Dec 2026 — Bob's own method (rinse the starch, oil the base of the pan), written down. 1 : 1½ by volume; numbers from the vault's dry-basmati figures (60 g dry = 210 kcal · 4.5 g protein · 0.6 g fibre), yield ×2.3, standard tables ±10%."
 ---
 

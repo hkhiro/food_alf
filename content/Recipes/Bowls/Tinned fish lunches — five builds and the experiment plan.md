@@ -12,7 +12,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Lunch/Tinned-fish-lunches-%E2%80%94-five-builds-and-the-experiment-plan"
+public_url: "https://food.mohinika.com/Recipes/Bowls/Tinned-fish-lunches-%E2%80%94-five-builds-and-the-experiment-plan"
 source: >-
   Per-100 g from Bob's own pantry barcode read (15 Nov 2026) plus Open Food Facts
   brand equivalents for the tins and the bread; all arithmetic done in this note.

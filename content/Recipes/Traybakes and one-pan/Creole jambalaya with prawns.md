@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Creole-jambalaya-with-prawns"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Creole-jambalaya-with-prawns"
 protein_ratio: 8.1
 source: >-
   Style reference and inspiration image: Gallier's, New Orleans

@@ -11,7 +11,7 @@ date: 2026-11-18
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Dessert/No-bake-peanut,-date-and-chocolate-protein-bars"
+public_url: "https://food.mohinika.com/Recipes/Desserts/No-bake-peanut,-date-and-chocolate-protein-bars"
 portion: "1 of 12"
 protein_ratio: 5.8
 source: >-

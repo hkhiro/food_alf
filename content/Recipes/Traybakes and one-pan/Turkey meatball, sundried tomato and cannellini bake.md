@@ -5,7 +5,7 @@ status: active
 state: Cooked - Repeat
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Dinner/Turkey-meatball,-sundried-tomato-and-cannellini-bake"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Turkey-meatball,-sundried-tomato-and-cannellini-bake"
 source: >-
   Adapted from M&S "One-pot turkey meatball, sundried tomato and cannellini bean bake"
   (marksandspencer.com/c/food-and-wine/cooking/recipes/251673), 25 Nov 2026.

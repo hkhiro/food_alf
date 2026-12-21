@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Lunch/Five-bean-tuna-mayo-bowl-%E2%80%94-one-tin,-ten-minutes"
+public_url: "https://food.mohinika.com/Recipes/Bowls/Five-bean-tuna-mayo-bowl-%E2%80%94-one-tin,-ten-minutes"
 source: >-
   Built for Bob 19 Dec 2026 from the live CookTrace pantry (119 rows, 19 Dec) — the
   Five Bean Salad tin (Napolina, id 120) was added the same day. Per-100 g values are the

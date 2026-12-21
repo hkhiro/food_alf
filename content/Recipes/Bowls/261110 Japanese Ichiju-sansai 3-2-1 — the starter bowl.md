@@ -4,7 +4,7 @@ date: 2026-11-10
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/261110-Japanese-Ichiju-sansai-3-2-1-%E2%80%94-the-starter-bowl"
+public_url: "https://food.mohinika.com/Recipes/Bowls/261110-Japanese-Ichiju-sansai-3-2-1-%E2%80%94-the-starter-bowl"
 source: >-
   Built from Samurai Matcha's ichiju-sansai (1 staple + 1 soup + 3 side dishes) in
   "Why Japanese meals keep you thin" (18:40, 10 Nov 2026), with the rice shrunk and a second

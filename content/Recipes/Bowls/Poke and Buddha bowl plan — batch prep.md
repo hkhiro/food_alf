@@ -6,7 +6,7 @@ owner: alf-health
 created: 2026-11-07
 updated: 2026-11-07
 public: true
-public_url: "https://food.mohinika.com/Recipes/Poke-Bowls/Poke-and-Buddha-bowl-plan-%E2%80%94-batch-prep"
+public_url: "https://food.mohinika.com/Recipes/Bowls/Poke-and-Buddha-bowl-plan-%E2%80%94-batch-prep"
 source: >-
   Built 2026-11-07 from the bowls already in the logs (soya chunk poke, Tortilla protein bowl), the
   [[Recipes/Bowls/Buddha or Poke Bowl]] pick-and-mix page and its grain-and-lentil salad, against the targets in

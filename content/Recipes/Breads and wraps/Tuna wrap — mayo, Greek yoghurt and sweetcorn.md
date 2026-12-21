@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Lunch/Tuna-wrap-%E2%80%94-mayo,-Greek-yoghurt-and-sweetcorn"
+public_url: "https://food.mohinika.com/Recipes/Breads-and-wraps/Tuna-wrap-%E2%80%94-mayo,-Greek-yoghurt-and-sweetcorn"
 source: >-
   Built 2026-11-08 to Bob's brief: real mayonnaise combined with 0% Greek yoghurt,
   sweetcorn, 50:50 wrap. Component weights are his kitchen measures; macro values are

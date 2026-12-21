@@ -6,7 +6,7 @@ owner: alf-health
 created: 2026-11-07
 updated: 2026-11-07
 public: true
-public_url: "https://food.mohinika.com/Recipes/Tray-bakes-%E2%80%94-the-Doctor's-Kitchen-formula-(two-recipes)"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Tray-bakes-%E2%80%94-the-Doctor's-Kitchen-formula-(two-recipes)"
 source: "The Doctor's Kitchen (Dr Rupy Aujla) — 'One-tray high-protein dinners that save me on busy weeks'"
 source_url: https://youtu.be/Gu-Uj666GoY
 channel: The Doctor's Kitchen

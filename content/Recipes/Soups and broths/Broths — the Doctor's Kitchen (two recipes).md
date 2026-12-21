@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Broths-%E2%80%94-the-Doctor's-Kitchen-(two-recipes)"
+public_url: "https://food.mohinika.com/Recipes/Soups-and-broths/Broths-%E2%80%94-the-Doctor's-Kitchen-(two-recipes)"
 protein_ratio: 9.0
 source: >-
   The Doctor's Kitchen (Dr Rupy Aujla) — "My mum's anti-inflammatory broth for immunity and gut health", uploaded 22 Nov 2026.

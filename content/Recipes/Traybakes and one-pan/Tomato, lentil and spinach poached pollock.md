@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Fish-and-Legume-meals/Tomato,-lentil-and-spinach-poached-pollock"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Tomato,-lentil-and-spinach-poached-pollock"
 source: >-
   Gemini share "Legume-Based Meal Strategy", combination 3. The method
   spine, the ingredient list and the 12–15 / 6–8 minute timings are the source's; every weight, the tin

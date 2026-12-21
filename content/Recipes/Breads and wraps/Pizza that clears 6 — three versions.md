@@ -17,7 +17,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Pizza-that-clears-6-%E2%80%94-three-versions"
+public_url: "https://food.mohinika.com/Recipes/Breads-and-wraps/Pizza-that-clears-6-%E2%80%94-three-versions"
 protein_ratio: 9.2
 ---
 

@@ -13,7 +13,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Chicken-and-mushroom-traybake-%E2%80%94-one-tin-of-rice"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Chicken-and-mushroom-traybake-%E2%80%94-one-tin-of-rice"
 source: >-
   Jamie Oliver, "Easy Chicken Traybake Dinners" (13 Jul 2026), segment 3 at 12:50,
   https://youtu.be/MGNZcHm3ZIo. The "tin of rice" is measured with the bean tin, costed at 300 g dry. Condensed mushroom soup, butter beans and frozen

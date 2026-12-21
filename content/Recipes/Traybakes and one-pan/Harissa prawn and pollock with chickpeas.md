@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Dinner/Harissa-prawn-and-pollock-with-chickpeas"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Harissa-prawn-and-pollock-with-chickpeas"
 source: Sized for Bob's actual ingredients, 29 Oct 2026 — 92 g cooked peeled prawns (90 g of the 182 g weighed held back for tomorrow), 1 Lidl Simply Alaska pollock fillet (95 g, from a 1 kg / ~10 fillet pack), a whole 240 g drained tin of chickpeas, 2 fresh tomatoes, harissa paste (Le Phare Cap Bon). Nutrition from pack labels and standard composition tables; estimates, not lab figures.
 ---
 

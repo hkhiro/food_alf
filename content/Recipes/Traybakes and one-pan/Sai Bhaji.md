@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Sai-Bhaji"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Sai-Bhaji"
 source: >-
   Imported 24 Oct 2026 from Bob's own "Sindhi Sai Bhaji" note, an article-based recipe with the vegetable and flavouring variations and the potato skipped. Adapted here: metric weights, a dal quantity that actually carries protein, and the sorrel/lemon-finish variants he asked for.
 ---

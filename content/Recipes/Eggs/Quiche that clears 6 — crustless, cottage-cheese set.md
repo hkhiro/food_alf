@@ -6,7 +6,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Quiche-that-clears-6-%E2%80%94-crustless,-cottage-cheese-set"
+public_url: "https://food.mohinika.com/Recipes/Eggs/Quiche-that-clears-6-%E2%80%94-crustless,-cottage-cheese-set"
 protein_ratio: 11.4
 ---
 

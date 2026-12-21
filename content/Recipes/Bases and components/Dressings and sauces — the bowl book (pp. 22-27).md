@@ -6,7 +6,7 @@ owner: alf-health
 created: 2026-11-07
 updated: 2026-11-07
 public: true
-public_url: "https://food.mohinika.com/Recipes/Poke-Bowls/Dressings-and-sauces-%E2%80%94-the-bowl-book-(pp.-22-27)"
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Dressings-and-sauces-%E2%80%94-the-bowl-book-(pp.-22-27)"
 source: >-
   Photographed from the Buddha bowl hardback, chapter "Dressings & Sauces", pages 22–27
   (recipes 1–8), via a phone scan shared 7 Nov 2026:

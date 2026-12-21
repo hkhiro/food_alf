@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Refried-black-beans-%E2%80%94-the-five-way-base"
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Refried-black-beans-%E2%80%94-the-five-way-base"
 portion: "1 of 4 (base batch)"
 protein_ratio: 5.1
 source: "PlantWhys — 'The Only Black Bean Recipe You'll Ever Need' (YouTube, 7 Nov 2026); nutrition from Tesco black beans and standard panels."

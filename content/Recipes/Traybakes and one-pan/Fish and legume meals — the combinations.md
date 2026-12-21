@@ -4,6 +4,7 @@ date: 2026-12-11
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Fish-and-legume-meals-%E2%80%94-the-combinations"
 source: >-
   Built 11 Dec 2026 around combinations 1–4 of the Gemini share "Legume-Based Meal Strategy" (read 11 Dec 2026), plus the combinations that page missed. Weights and every kcal/protein/fibre/salt
   figure are mine, recomputed from label and standard-composition values at the portion sizes shown —

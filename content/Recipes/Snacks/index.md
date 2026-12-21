@@ -4,7 +4,6 @@ date: 2026-11-25
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Snacks/Snack-Options"
 related:
 ---
 

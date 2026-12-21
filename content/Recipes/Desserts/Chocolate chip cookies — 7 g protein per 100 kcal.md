@@ -14,7 +14,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Dessert/Chocolate-chip-cookies-%E2%80%94-7-g-protein-per-100-kcal"
+public_url: "https://food.mohinika.com/Recipes/Desserts/Chocolate-chip-cookies-%E2%80%94-7-g-protein-per-100-kcal"
 source: >-
   Built for Bob on 11 Dec 2026 to a 7 g protein per 100 kcal bar, then rebuilt the same day on his
   unflavoured vegan tub. Chip figures read from his pack — Sainsbury's Taste the Difference Belgian

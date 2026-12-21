@@ -11,7 +11,7 @@ owner: alf-health
 date: 2026-12-09
 updated: 2026-12-09
 public: true
-public_url: "https://food.mohinika.com/Recipes/Breakfast/Besan,-farinata-and-socca-%E2%80%94-one-flour,-three-countries,-and-the-protein-it-hasn't-got"
+public_url: "https://food.mohinika.com/Recipes/Breads-and-wraps/Besan,-farinata-and-socca-%E2%80%94-one-flour,-three-countries,-and-the-protein-it-hasn't-got"
 source: https://youtu.be/yfZjmbrn1m8
 ---
 

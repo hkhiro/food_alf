@@ -12,7 +12,7 @@ status: active
 state: Cooked - Enhanced
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Soya-chunk-and-edamame-stir-fry-%E2%80%94-broccoli,-carrot,-pak-choy"
+public_url: "https://food.mohinika.com/Recipes/Wok/Soya-chunk-and-edamame-stir-fry-%E2%80%94-broccoli,-carrot,-pak-choy"
 source: >-
   As-eaten numbers pulled from DietMate → NutriTrace, 23 Nov 2026 17:30, food id 49.
   Composition per 100 g from Open Food Facts panels (soya chunks, edamame, soy sauce)

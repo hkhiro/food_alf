@@ -13,7 +13,7 @@ date: 2026-10-28
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Harissa-%E2%80%94-pastes,-proteins-and-combinations"
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Harissa-%E2%80%94-pastes,-proteins-and-combinations"
 source: The two Amazon purchases of 2026-10-28 — Le Phare Cap Bon harissa paste (B00HJ710I8, 3 × 70 g, £5.30) and Alpi Nature harissa seasoning (B0C5KJM47V, 100 g, £4.99) — plus Bob's 2026-10-08 cook of the Tesco tagine kit and the chicken / chickpea / apricot tagine he had out.
 ---
 

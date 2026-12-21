@@ -13,7 +13,7 @@ date: 2026-11-04
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Moroccan-chicken-stew"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Moroccan-chicken-stew"
 source: Recipe30 (Chef Joel Mielle), "Moroccan Chicken Stew" — recipe page and video read 4 Nov 2026. Quantities and steps are the source's; macros, the apricot addition and the oil note are mine.
 source_url: https://recipe30.com/moroccan-chicken-stew.html/
 ---

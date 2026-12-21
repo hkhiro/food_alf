@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Ramen-noodle-soup-%E2%80%94-chicken,-egg-and-edamame"
+public_url: "https://food.mohinika.com/Recipes/Soups-and-broths/Ramen-noodle-soup-%E2%80%94-chicken,-egg-and-edamame"
 portion: "1 bowl"
 protein_ratio: 10.2
 source: "Alfealth build, 17 Nov 2026 — the salt and the fried noodle block are the two things rebuilt"

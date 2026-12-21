@@ -5,7 +5,7 @@ status: draft
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Sindhi-Biryani-with-TVP-chunks"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Sindhi-Biryani-with-TVP-chunks"
 source: >-
   Written 24 Oct 2026 from Bob's own practice (sai bhaji eaten alongside Sindhi biryani made with TVP chunks) and
   standard Sindhi biryani structure — potato and alu bukhara in the masala, rice parboiled with whole spices, layered

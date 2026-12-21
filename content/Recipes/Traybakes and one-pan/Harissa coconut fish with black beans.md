@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Harissa-coconut-fish-with-black-beans"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Harissa-coconut-fish-with-black-beans"
 source: >-
   The Doctor's Kitchen (Dr Rupy Aujla), YouTube "The one-pan protein dinner I've been making on
   repeat" (12 Apr 2026, 9:08) plus the written recipe at thedoctorskitchen.com/recipes/

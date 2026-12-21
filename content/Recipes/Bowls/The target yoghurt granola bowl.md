@@ -6,7 +6,7 @@ status: active
 state: Cooked - Enhanced
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Breakfast/The-target-yoghurt-granola-bowl"
+public_url: "https://food.mohinika.com/Recipes/Bowls/The-target-yoghurt-granola-bowl"
 source: >-
   Weights from the weighed bowl; figures from pack labels: 2% strained Greek 75 kcal / 9 g protein
   per 100 g, unsweetened soya milk 31 / 3.4, Vegan Protein 360 unflavoured 366 / 88, chia 486 /

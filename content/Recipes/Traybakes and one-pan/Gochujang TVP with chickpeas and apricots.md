@@ -12,7 +12,7 @@ date: 2026-10-08
 status: active
 state: Seed
 public: true
-public_url: "https://food.mohinika.com/Recipes/Gochujang-TVP-with-chickpeas-and-apricots"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Gochujang-TVP-with-chickpeas-and-apricots"
 source: Adapted from BBC Food "Gochujang mince gnocchi" (bbc.co.uk/food/recipes/gochujang_mince_gnocchi_53128), 2026-10-08 — pasta swapped out, TVP in, a legume and a dried fruit added.
 ---
 

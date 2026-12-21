@@ -13,7 +13,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Breakfast/Besan-chilla-with-salmon-or-Quorn-%E2%80%94-the-recipe"
+public_url: "https://food.mohinika.com/Recipes/Breads-and-wraps/Besan-chilla-with-salmon-or-Quorn-%E2%80%94-the-recipe"
 source: >-
   Adapted 9 Dec 2026 from The Doctor's Kitchen video with Nina Parker (farinata, https://youtu.be/yfZjmbrn1m8),
   recast as a besan chilla with the protein beside it. Besan figures 387 kcal / 22 g protein / 10 g fibre per

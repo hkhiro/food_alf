@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Creole-prawn-and-bean-stew"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Creole-prawn-and-bean-stew"
 protein_ratio: 9.9
 source: >-
   Image reference: Emersyn Recipes (https://emersynrecipes.com/wp-content/uploads/2026/02/pymbkzubajkxas31p1gj.webp).

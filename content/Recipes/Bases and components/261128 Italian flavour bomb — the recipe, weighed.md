@@ -11,7 +11,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/261128-Italian-flavour-bomb-%E2%80%94-the-recipe,-weighed"
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/261128-Italian-flavour-bomb-%E2%80%94-the-recipe,-weighed"
 source: >-
   Nisha Vora, *Freezable Flavor Bombs* (ebook, pp. 15–16 — Rainbow Plant Life). Her quantities and
   method as written; per-100 g values are USDA, so the totals are calculations (±15%). Private:

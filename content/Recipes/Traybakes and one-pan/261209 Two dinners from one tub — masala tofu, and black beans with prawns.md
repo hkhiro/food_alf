@@ -9,7 +9,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/261209-Two-dinners-from-one-tub-%E2%80%94-masala-tofu,-and-black-beans-with-prawns"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/261209-Two-dinners-from-one-tub-%E2%80%94-masala-tofu,-and-black-beans-with-prawns"
 source: >-
   Adapted from Nisha Vora, *Freezable Flavor Bombs* — "Masala Chickpeas and Spinach" (p. 7) and
   "Saucy Black Beans" (p. 25). Her 4-serving quantities halved to 2; rice and bread replaced with a

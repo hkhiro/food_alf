@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Gochujang-frittata-%E2%80%94-edamame,-mushroom-and-spring-onion"
+public_url: "https://food.mohinika.com/Recipes/Eggs/Gochujang-frittata-%E2%80%94-edamame,-mushroom-and-spring-onion"
 portion: "1 of 2 halves"
 protein_ratio: 9.3
 source: "Alfealth build, 15 Dec 2026 — the masala frittata's custard frame on a Korean flavour base: Ajumma Republic gochujang panel (227 kcal / 6.4 g protein / 6.7 g salt per 100 g), his pantry panels for edamame, smoked tofu, cottage cheese, cheddar and sesame oil; eggs and fresh veg from standard tables. Estimate, not a lab analysis."

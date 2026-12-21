@@ -5,7 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Harissa-chicken-and-saffron-rice-traybake"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Harissa-chicken-and-saffron-rice-traybake"
 source: >-
   Good Housekeeping UK, "Harissa chicken and saffron rice traybake"
   (https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-chicken-and-saffron-rice-traybake/),

@@ -5,7 +5,7 @@ status: retired
 state: Cooked - Enhanced
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Thai-green-curry-%E2%80%94-smoked-tofu-and-winter-veg"
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Thai-green-curry-%E2%80%94-smoked-tofu-and-winter-veg"
 portion: "1 of 2 bowls"
 protein_ratio: 6.9
 source: "Alfealth build v3, 17 Nov 2026 — the 325 ml tin used whole, 200 g white fish added; panel values from the pantry"

@@ -5,6 +5,7 @@ owner: alf-health
 created: 2026-10-23
 updated: 2026-12-13
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Breakfast"
 ---
 
 # Breakfast — index
