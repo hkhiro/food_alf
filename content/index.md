@@ -4,7 +4,7 @@ tags: [food, index]
 status: active
 owner: alf-health
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 public: false
 ---
 
@@ -40,6 +40,15 @@ A working food and nutrition library to share: recipes with their numbers, the p
 - **Lunch** — [[Nutrition/Lunch|Lunch]]: the poke-bowl method, 40–50 g protein in ~10 min
 - **Dinner** — [[Nutrition/Dinner|Dinner]]: batch-first dinners, 45–55 g protein
 - **Dinner (low appetite)** — Whey and yoghurt shake
+
+## Food and nutrition in the news
+
+What is being reported and filed on [news.mohinika.com](https://news.mohinika.com/):
+
+- [Nutrition news](https://news.mohinika.com/tags/nutrition) — every nutrition-tagged article
+- [Food news](https://news.mohinika.com/tags/food) — food-tagged articles
+- [Health news](https://news.mohinika.com/tags/health) — health and wellbeing articles
+- [All logged articles](https://news.mohinika.com/News-articles/) — the full index of filed news, plus the problems and visions behind it
 
 ## Also here
 
