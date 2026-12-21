@@ -17,7 +17,7 @@ source: >-
 
 > **4 balls = 252 kcal · 22.5 g protein · ratio 11.2** (chocolate and orange) or **212 kcal · 19.5 g protein · ratio 9.2** (savoury). Both no-bake, 15 minutes, freeze well.
 > The M&S original is **175–180 kcal and 4.6 g protein a ball, ratio 2.6** — four of theirs is 700 kcal and 18 g protein. It is a flapjack in a ball shape: oats, cashew butter and dried cranberries with almost no protein in the mix.
-> Related: [[Recipes/Snacks/Snack Options]]
+> Related: [[Recipes/Snacks/index]]
 
 ## The arithmetic that decides the recipe
 

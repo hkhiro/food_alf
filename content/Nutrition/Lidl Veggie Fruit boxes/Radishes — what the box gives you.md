@@ -74,5 +74,5 @@ Radishes are the box's proof that the odd item is often the cheapest win. The sa
 ## Related
 
 - [[Nutrition/Lidl Veggie Fruit boxes/index]] — the box log
-- [[Recipes/261209 Two dinners from one tub — masala tofu, and black beans with prawns]] — the plate the pickle sits on
+- [[Recipes/Traybakes and one-pan/261209 Two dinners from one tub — masala tofu, and black beans with prawns]] — the plate the pickle sits on
 - Standing Principals for Diet — the ratio and fibre tests

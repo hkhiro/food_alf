@@ -58,11 +58,11 @@ Per 100 g, with **ratio = grams of protein per 100 kcal** (his metric):
 - **The breakfast bowl:** Greek 2 % is the compromise he already chose — thick enough to eat, 9.9 g protein. **0 % is the better number, 2 % is the better bowl.** Skyr behaves the same with a touch more tang.
 - **Maximum protein per penny:** **quark**. It is roughly 30–40 % cheaper per gram of protein than Greek and has the better ratio. The cost is flavour — sour, dense, and it needs milk, chia water or fruit to be pleasant.
 - **A spoonable, mild, high-protein yoghurt:** **skyr**, plain, natural.
-- **Loosening a bowl:** kefir, but weigh it — it is a third of Greek's protein density, so every 10 g swapped for Greek costs ~0.7 g of protein (see [[Recipes/Breakfast/The target yoghurt granola bowl]]).
+- **Loosening a bowl:** kefir, but weigh it — it is a third of Greek's protein density, so every 10 g swapped for Greek costs ~0.7 g of protein (see [[Recipes/Bowls/The target yoghurt granola bowl]]).
 - **Savoury:** cottage cheese, or quark with salt and herbs.
 
 ## Related
 
 - [[Products/Yoghurt choice]] — the 6 Nov 2026 house decision
-- [[Recipes/Breakfast/The target yoghurt granola bowl]]
+- [[Recipes/Bowls/The target yoghurt granola bowl]]
 - [[Products/Soya protein crisps vs TVP — and what to use instead]]

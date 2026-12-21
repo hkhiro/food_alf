@@ -130,7 +130,7 @@ The point is to find out which of these you actually like **without cooking anyt
 
 ## Related
 
-- [[Recipes/Tray bakes — the Doctor's Kitchen formula (two recipes)]] — the video these came from
+- [[Recipes/Traybakes and one-pan/Tray bakes — the Doctor's Kitchen formula (two recipes)]] — the video these came from
 - Standing Principals for Diet
 
 *General information, not medical advice. Personal arithmetic uses your measured weight; the tolerability figures are population reference values, not a personal prescription.*

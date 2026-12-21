@@ -16,7 +16,7 @@ public_url: "https://food.mohinika.com/Products/Protein-powder-%E2%80%94-what-to
 source: >-
   Built 9 Nov 2026, prompted by 240722 The 5 Worst Types of Protein — Dr Rupy Aujla
   and collating the powder already used in Whey and yoghurt shake
-  and [[Recipes/Dessert/Chocolate whey, walnut and date loaf]]. Nutrition per 100 g
+  and [[Recipes/Desserts/Chocolate whey, walnut and date loaf]]. Nutrition per 100 g
   from pack panels and Open Food Facts; prices from Amazon.co.uk and Trolley.co.uk (aggregating H&B online and the supermarkets) on 9 Nov 2026.
 ---
 
@@ -109,7 +109,7 @@ Chia earns its place in the morning bowl as **fibre and ALA, not protein** — 1
 ## Where powder already appears in the plan
 
 - Whey and yoghurt shake — the low-appetite dinner: 60 g of Nutrisport, ~409 kcal, 60 g protein
-- [[Recipes/Dessert/Chocolate whey, walnut and date loaf]] — the chocolate whey doing the flavouring in a cake
+- [[Recipes/Desserts/Chocolate whey, walnut and date loaf]] — the chocolate whey doing the flavouring in a cake
 - Supplements — creatine — the one supplement that *is* worth adding, and why protein is not the bottleneck
 - Standing Principals for Diet — the 140 g target this sits under
 - [[Products/TVP ideas — chunks and mince]] — the cheap-protein comparison the powder has to beat

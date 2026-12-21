@@ -84,5 +84,5 @@ Both menus lean on soy, miso and pickles. A full order at either lands at **roug
 ## Related
 
 - 261110 Why Japanese meals keep you thin — Samurai Matcha — the 1-3 structure these menus are built on
-- [[Recipes/261110 Japanese Ichiju-sansai 3-2-1 — the starter bowl]] — the home version
+- [[Recipes/Bowls/261110 Japanese Ichiju-sansai 3-2-1 — the starter bowl]] — the home version
 - Standing Principals for Diet

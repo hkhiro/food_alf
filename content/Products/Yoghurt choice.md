@@ -16,7 +16,7 @@ source: >-
 > **The decision: 2% strained Greek for the breakfast bowl, bought in 500 g pots only.** One pot is
 > three servings of ~167 g, which fits the "eat within 3 days of opening" rule exactly. Keep a spare
 > 500 g pot in the fridge and never buy the 1 kg — it cannot be finished inside three days by two people.
-> Related: [[Archive/Breakfast]], [[Recipes/Dessert/Healthy cakes — walnut, carrot and the rules]]
+> Related: [[Archive/Breakfast]], [[Recipes/Desserts/Healthy cakes — walnut, carrot and the rules]]
 
 ## Why 2% and not 0%
 
@@ -49,7 +49,7 @@ The reference intake for vitamin A is **700 µg a day**, so the whole argument i
 
 ## The batch — his actual build, current method
 
-**Two-serving base: 240 g yoghurt + 30 g plain protein powder + 180 g unsweetened soya = 450 g**, served as two 225 g portions — 120 g of yoghurt a head. Shaken in a lidded shaker, kept in the fridge, eaten inside the pot's three-day window. **Chia is not in the batch**: it is 10 g soaked in 80 ml water in the bowl itself, see [[Recipes/Breakfast/The target yoghurt granola bowl]].
+**Two-serving base: 240 g yoghurt + 30 g plain protein powder + 180 g unsweetened soya = 450 g**, served as two 225 g portions — 120 g of yoghurt a head. Shaken in a lidded shaker, kept in the fridge, eaten inside the pot's three-day window. **Chia is not in the batch**: it is 10 g soaked in 80 ml water in the bowl itself, see [[Recipes/Bowls/The target yoghurt granola bowl]].
 
 | Served portion | kcal | Protein | Fat | Fibre | Salt | Ratio |
 |---|--:|--:|--:|--:|--:|--:|

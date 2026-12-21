@@ -187,7 +187,7 @@ The oil is not doing the non-stick work — the heat is. A properly preheated st
 
 The cheat sheet's rule is about **long boils and standing water** — filling the wok and boiling it for 15+ minutes, or leaving it to soak. Boiling water thins a young seasoning, and water left in the pan is what rusts it.
 
-**A covered 10-minute rice is not the same thing** — the method is in [[Recipes/Basmati rice — how to hydrate it]] and it does not kill a seasoned wok. What it does is soften the patina slightly. Treat it as a touch-up job afterwards: wash with hot water (no soap), dry on the burner, ½ tsp oil wiped round with kitchen paper, heat to smoking, repeat once. The water test should then skitter again. Don't do it every day, and don't leave rice sitting in the wok.
+**A covered 10-minute rice is not the same thing** — the method is in [[Recipes/Bases and components/Basmati rice — how to hydrate it]] and it does not kill a seasoned wok. What it does is soften the patina slightly. Treat it as a touch-up job afterwards: wash with hot water (no soap), dry on the burner, ½ tsp oil wiped round with kitchen paper, heat to smoking, repeat once. The water test should then skitter again. Don't do it every day, and don't leave rice sitting in the wok.
 
 ### season
 ![season](https://youtu.be/InAORWBnQkc)

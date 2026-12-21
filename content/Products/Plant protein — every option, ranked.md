@@ -83,10 +83,10 @@ source: >-
 
 > [!Private] Where these are already used in the plan
 > *(Private — points at the personal meal-plan notes.)*
-> - [[Food/Recipes/Gochujang TVP with chickpeas and apricots]] — soya, Monday dinner
-> - [[Food/Recipes/Poke Bowls/Soya Chunk Chicken Poke]] — soya, the highest-fibre bowl in the rotation
+> - [[Food/Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots]] — soya, Monday dinner
+> - [[Food/Recipes/Bowls/Soya Chunk Chicken Poke]] — soya, the highest-fibre bowl in the rotation
 > - [[Poke and Buddha bowl plan — batch prep]] — the swap matrix already allows Quorn pieces for chicken
-> - [[Food/Recipes/Tray bakes — the Doctor's Kitchen formula (two recipes)]] — the formula accepts any of these proteins
+> - [[Food/Recipes/Traybakes and one-pan/Tray bakes — the Doctor's Kitchen formula (two recipes)]] — the formula accepts any of these proteins
 > - [[Food/Nutrition/Standing Principals for Diet]] — the rulebook this sits under
 
 *General information, not medical advice. Product nutrition changes; check the panel.*

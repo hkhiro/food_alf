@@ -15,7 +15,7 @@ public_url: "https://food.mohinika.com/Nutrition/Dinner"
 # Dinner
 
 > Batch-first dinners — built on your **sai bhaji + Sindhi biryani** pair, the batch keema and the larder. Target **45–55 g protein** per dinner, ≤15 min active time (reheat + assemble).
-> Related: [[Recipes/Poke Bowls/Buddha or Poke Bowl]], [[Recipes/Banchan]], [[Nutrition/volume-foods]].
+> Related: [[Recipes/Bowls/Buddha or Poke Bowl]], [[Recipes/Bases and components/Banchan]], [[Nutrition/volume-foods]].
 
 ## Why 45–55 g at dinner
 Lunch covers 40–50 g, breakfast 35 g → dinner is the last chunk to hit **120–150 g/day**. Sai Bhaji alone is too low-protein, so it is eaten with the biryani — the two are cooked and frozen as a pair, and **never with keema**.
@@ -30,7 +30,7 @@ Lunch covers 40–50 g, breakfast 35 g → dinner is the last chunk to hit **120
 - 140 g Quorn sausages + 1 egg + 3 whites = 416 kcal · 35.6 g · ratio 8.6 — sausages are flavour, not protein
 - Season with herbs, chilli and lemon; the prawns carry their own salt.
 
-**2. Pizza.** Half a pizza is **407–440 kcal and 32–37 g of protein**, and it is the one he actually wants to eat. Three versions — prawn, chicken tikka, TVP keema — with the yoghurt-dough base, the cheese comparison and the flour note: [[Recipes/Pizza that clears 6 — three versions]].
+**2. Pizza.** Half a pizza is **407–440 kcal and 32–37 g of protein**, and it is the one he actually wants to eat. Three versions — prawn, chicken tikka, TVP keema — with the yoghurt-dough base, the cheese comparison and the flour note: [[Recipes/Breads and wraps/Pizza that clears 6 — three versions]].
 
 **3. Keema Chilli Bowl** — keema + black beans + rice + kimchi + chopped tomato. Chilli-style, made from the batch keema. (Keema is its own dish here — it is not a sai bhaji pairing.)
 ≈ **45 g** (keema 28 + beans 10 + rice 6).
@@ -45,19 +45,19 @@ Lunch covers 40–50 g, breakfast 35 g → dinner is the last chunk to hit **120
 ≈ **35 g** (tempeh 22 + rice 6 + banchan ~7). → 45 g with a boiled egg or yoghurt.
 
 **7. Chicken Tagine with Harissa** — a 25-minute *fresh* cook, not a reheat: chicken **breast**, chickpeas, apricots, tomatoes, real harissa + a tagine blend kept in a jar. One pan, no kit sachets, no grain — the chickpeas are the base.
-≈ **48 g protein / 411 kcal a portion (ratio 11.6)**, serves 4 (chicken 38 + chickpeas 8 + fruit/tomato 1). Carb optional at reheat: 60 g dry bulgur (+7.5 g protein, ratio 8.8). Doubles and freezes — cook it once, eat it twice. Full method: [[Recipes/Chicken Tagine with Harissa]].
+≈ **48 g protein / 411 kcal a portion (ratio 11.6)**, serves 4 (chicken 38 + chickpeas 8 + fruit/tomato 1). Carb optional at reheat: 60 g dry bulgur (+7.5 g protein, ratio 8.8). Doubles and freezes — cook it once, eat it twice. Full method: [[Recipes/Traybakes and one-pan/Chicken Tagine with Harissa]].
 
 **8. Gochujang TVP with Chickpeas and Apricots** — the BBC's gochujang mince rebuilt: soya mince, no gnocchi, chickpeas and dried apricots in, bulgur or rice underneath. One pan, 6 steps, ~20 minutes.
-≈ **32 g** (TVP 25 + chickpeas 4 + rice 3). Full method: [[Recipes/Gochujang TVP with chickpeas and apricots]].
+≈ **32 g** (TVP 25 + chickpeas 4 + rice 3). Full method: [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots]].
 
 **9. Harissa Chicken and Saffron Rice Traybake** — the Good Housekeeping one, adapted: boneless thigh, a tin of chickpeas, rice cooked under the chicken in saffron stock. One tin, 4 portions, freezes well.
-≈ **44 g** (chicken 35 + chickpeas 4.5 + rice 3.5), 580 kcal. Adapted from [Good Housekeeping](https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-chicken-and-saffron-rice-traybake/); full method and the changes: [[Recipes/Harissa chicken and saffron rice traybake]].
+≈ **44 g** (chicken 35 + chickpeas 4.5 + rice 3.5), 580 kcal. Adapted from [Good Housekeeping](https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-chicken-and-saffron-rice-traybake/); full method and the changes: [[Recipes/Traybakes and one-pan/Harissa chicken and saffron rice traybake]].
 
-**10. Poached pollock with red lentils, tomato and spinach** — the fish-and-legume base: 2 fillets, a tin of tomatoes, 60 g red lentils, spinach, one pan, 30 minutes. **655 kcal · 58 g protein · 13.6 g fibre · 0.9 g salt · ratio 8.8** — the best protein-per-calorie fish dinner in the vault, and no rice. Full method: [[Recipes/Fish and Legume meals/Tomato, lentil and spinach poached pollock]]. The other ten fish-and-legume combinations, with weights: [[Recipes/Fish and Legume meals/index]].
+**10. Poached pollock with red lentils, tomato and spinach** — the fish-and-legume base: 2 fillets, a tin of tomatoes, 60 g red lentils, spinach, one pan, 30 minutes. **655 kcal · 58 g protein · 13.6 g fibre · 0.9 g salt · ratio 8.8** — the best protein-per-calorie fish dinner in the vault, and no rice. Full method: [[Recipes/Traybakes and one-pan/Tomato, lentil and spinach poached pollock]]. The other ten fish-and-legume combinations, with weights: [[Recipes/Traybakes and one-pan/Fish and legume meals — the combinations]].
 
-**11. Bibimbap, six portions** — tofu and oyster mushroom roasted on three trays, rice at **40 g dry** a portion, gochujang sauce cut to a third for salt. **562 kcal · 37.7 g protein · 11.3 g fibre · 2.1 g salt · ratio 6.7**; add 100 g of chicken breast and it is **668 kcal · 61.6 g · ratio 9.2**. Freezes in 493 g blocks. Method: [[Recipes/Dinner/Bibimbap — tofu and mushroom, six portions]].
+**11. Bibimbap, six portions** — tofu and oyster mushroom roasted on three trays, rice at **40 g dry** a portion, gochujang sauce cut to a third for salt. **562 kcal · 37.7 g protein · 11.3 g fibre · 2.1 g salt · ratio 6.7**; add 100 g of chicken breast and it is **668 kcal · 61.6 g · ratio 9.2**. Freezes in 493 g blocks. Method: [[Recipes/Bowls/Bibimbap — tofu and mushroom, six portions]].
 
-**Sai Bhaji + Sindhi Biryani (with TVP chunks)** ≈ **43 g** (biryani 31 + bhaji 12.5), 786 kcal, 23 g fibre — still the highest-fibre plate in the vault, just at midday. Both batch, both freeze, both reheat in minutes. Methods: [[Recipes/Sai Bhaji]] and [[Recipes/Sindhi Biryani with TVP chunks]].
+**Sai Bhaji + Sindhi Biryani (with TVP chunks)** ≈ **43 g** (biryani 31 + bhaji 12.5), 786 kcal, 23 g fibre — still the highest-fibre plate in the vault, just at midday. Both batch, both freeze, both reheat in minutes. Methods: [[Recipes/Traybakes and one-pan/Sai Bhaji]] and [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks]].
 
 ### Egg white — the arithmetic
 | | weight | protein | kcal |

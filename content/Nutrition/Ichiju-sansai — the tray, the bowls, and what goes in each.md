@@ -184,7 +184,7 @@ He spotted the E numbers on the instant dashi. **The right thing to be annoyed a
 - **The barley version does not.** 40 g + 40 g of rice and barley adds 76 kcal and only 1.6 g protein, and the tray drops to **7.0**. The 20/40 and 30/30 splits hold 7.5.
 - **Protein alone is a weak lever — cutting starch is the strong one.** An extra egg on a tray takes 6.9 to 7.0, because the egg brings its own calories. Removing 20 g of dry rice and adding 50 g of edamame takes the 3-2-1 down to 817 kcal with 61 g protein — **7.5**.
 - **Salt is the other weak number.** 2.8 g is nearly half a 6 g day, and it comes from three places: tinned fish 0.9, miso 0.75, soy 0.8 per teaspoon. **1 tsp of soy is ~0.8 g salt, not the 0.3 g that Japanese-diet write-ups imply** — one tablespoon is ~2.7 g. Low-salt soy and a smaller pickle spoon are the two cheapest cuts.
-- **The full rebuild** (protein vessel enlarged, second protein added) is [[Recipes/261110 Japanese Ichiju-sansai 3-2-1 — the starter bowl]] — but it lands at **6.9**, which is now short of 7.4. The 817 kcal / 7.5 fix above is the minimum change to it. This page is the tradition; that page is the version built to his numbers.
+- **The full rebuild** (protein vessel enlarged, second protein added) is [[Recipes/Bowls/261110 Japanese Ichiju-sansai 3-2-1 — the starter bowl]] — but it lands at **6.9**, which is now short of 7.4. The 817 kcal / 7.5 fix above is the minimum change to it. This page is the tradition; that page is the version built to his numbers.
 
 ## Notes
 
@@ -195,6 +195,6 @@ He spotted the E numbers on the instant dashi. **The right thing to be annoyed a
 ## Related
 
 - 261110 Why Japanese meals keep you thin — Samurai Matcha — where the habit came from, and where the video overreaches
-- [[Recipes/261110 Japanese Ichiju-sansai 3-2-1 — the starter bowl]] — the rebuilt tray at his numbers
+- [[Recipes/Bowls/261110 Japanese Ichiju-sansai 3-2-1 — the starter bowl]] — the rebuilt tray at his numbers
 - [[Nutrition/Bread, wraps and rice — the label test, worked]] — the same rice question, in label form
 - Standing Principals for Diet

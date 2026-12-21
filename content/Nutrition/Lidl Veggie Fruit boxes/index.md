@@ -47,10 +47,10 @@ The point is not the £2. It is that **the box removes the choice**, and the cho
 Two rules learned on the first box:
 
 - **The odd item is usually the win.** Radish at 10 g fibre per 100 kcal beat both of the things he chose himself.
-- **Cook the whole unit and store it.** One bag of sweet potatoes is five portions and one tray, not a quarter of a bag per recipe ([[Recipes/Tray bakes — the Doctor's Kitchen formula (two recipes)]]).
+- **Cook the whole unit and store it.** One bag of sweet potatoes is five portions and one tray, not a quarter of a bag per recipe ([[Recipes/Traybakes and one-pan/Tray bakes — the Doctor's Kitchen formula (two recipes)]]).
 
 ## Related
 
 - index — the parent index
 - Standing Principals for Diet — the ratio and fibre tests every page here is judged by
-- [[Recipes/261128 Mexican flavour bomb — the recipe, weighed]] — where the tomato sauce went
+- [[Recipes/Bases and components/261128 Mexican flavour bomb — the recipe, weighed]] — where the tomato sauce went

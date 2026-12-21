@@ -101,5 +101,5 @@ Full comparison in its own note: [[Products/Soya protein crisps vs TVP — and w
 
 ## Related
 
-- [[Recipes/Breakfast/The target yoghurt granola bowl]]
+- [[Recipes/Bowls/The target yoghurt granola bowl]]
 - [[Nutrition/Chia seeds — the five mistakes, rated, and the current method]]

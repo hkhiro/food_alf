@@ -8,7 +8,7 @@ public_url: "https://food.mohinika.com/Archive/The-ideal-yoghurt-granola-bowl"
 ---
 
 > [!warning] Archived 13 Dec 2026
-> Byte-identical duplicate of [[Recipes/Breakfast/The target yoghurt granola bowl]] — this copy also carried the wrong H1 ("ideal"). Kept only for audit; the live note is the target bowl.
+> Byte-identical duplicate of [[Recipes/Bowls/The target yoghurt granola bowl]] — this copy also carried the wrong H1 ("ideal"). Kept only for audit; the live note is the target bowl.
 
 
 # The ideal yoghurt granola bowl

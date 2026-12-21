@@ -23,7 +23,7 @@ A working food and nutrition library to share: recipes with their numbers, the p
 ## The three sections
 
 - [[Nutrition/index|Nutrition]] — the principles and the practice: protein targets, the 1-2-3-4-5 plate, metabolic flexibility, label tests, where the food comes from
-- [[Recipes/index|Recipes]] — one note per dish, with the numbers that matter (protein, fibre, ratio). Each recipe carries a `state`: `Seed` (written, not cooked) → `Cooked - Repeat` or `Cooked - Enhanced` (cooked; changes needed before it is a baseline)
+- [[Recipes/index|Recipes]] — one note per dish, filed by format (eggs, traybakes and one-pan, wok, soups, bowls, breads, shakes, desserts, snacks, bases). Each recipe carries a `state`: `Seed` (written, not cooked) → `Cooked - Repeat` or `Cooked - Enhanced` (cooked; changes needed before it is a baseline)
 - [[Products/index|Products]] — what to buy: protein powder, plant proteins, dairy, cheese, eggs, cookware
 
 ## Start here
@@ -36,7 +36,7 @@ A working food and nutrition library to share: recipes with their numbers, the p
 
 ## The day
 
-- **Breakfast** — [[Recipes/Breakfast/index|Breakfast]]: the [[Recipes/Breakfast/The target yoghurt granola bowl|target yoghurt granola bowl]] and the batch granola
+- **Breakfast** — [[Nutrition/Breakfast|Breakfast]]: the [[Recipes/Bowls/The target yoghurt granola bowl|target yoghurt granola bowl]] and the batch granola
 - **Lunch** — [[Nutrition/Lunch|Lunch]]: the poke-bowl method, 40–50 g protein in ~10 min
 - **Dinner** — [[Nutrition/Dinner|Dinner]]: batch-first dinners, 45–55 g protein
 - **Dinner (low appetite)** — Whey and yoghurt shake

@@ -8,7 +8,7 @@ public_url: "https://food.mohinika.com/Archive/Granola-%E2%80%94-the-half-sweet-
 ---
 
 > [!warning] Archived 13 Dec 2026 — folded into the bowl note
-> The live recipes now sit in [[Recipes/Breakfast/The target yoghurt granola bowl]]: an oat-only batch for the 20 g slot (nuts moved out, into the 40 g mix), plus the 40 g mix batch itself. This copy keeps the nut-in version and its working, and the 22–25 min method is unchanged.
+> The live recipes now sit in [[Recipes/Bowls/The target yoghurt granola bowl]]: an oat-only batch for the 20 g slot (nuts moved out, into the 40 g mix), plus the 40 g mix batch itself. This copy keeps the nut-in version and its working, and the 22–25 min method is unchanged.
 
 
 # Granola — the half-sweet jumbo oat batch, rebuilt
@@ -19,7 +19,7 @@ public_url: "https://food.mohinika.com/Archive/Granola-%E2%80%94-the-half-sweet-
 > The point in one sentence: the half-sweet edit cut the sugar and left the oil exactly where it
 > was, so this is a **low-sugar, high-fat** granola. At 20 g it is a flavour ingredient in a bowl the
 > 40 g nut mix already carries.
-> Related: [[Recipes/Breakfast/The target yoghurt granola bowl]] ·
+> Related: [[Recipes/Bowls/The target yoghurt granola bowl]] ·
 > [[Products/Tiramisu granola — evaluated, and the swaps for the bowl]]
 
 ## The two changes worth making
@@ -167,9 +167,9 @@ one if 45 g a day runs past a fortnight.
 - The doc's other tabs (bar version, x6 batch, combined 2:1 master) are the same recipe with more
   sweetener and nut butter. Bars land ~310 kcal and 7 g protein each — a 439 kcal biscuit problem in
   a smaller format, already covered in
-  [[Recipes/Breakfast/Breakfast cookies — Dr Rupy's, and whether they replace the granola]].
+  [[Recipes/Snacks/Breakfast cookies — Dr Rupy's, and whether they replace the granola]].
 
 ## Related
 
-- [[Recipes/Breakfast/The target yoghurt granola bowl]] — the bowl this goes into
+- [[Recipes/Bowls/The target yoghurt granola bowl]] — the bowl this goes into
 - [[Products/Yoghurt choice]] — why the base is 2 % Greek

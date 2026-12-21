@@ -15,7 +15,7 @@ public_url: "https://food.mohinika.com/Nutrition/Lunch"
 # Lunch
 
 > Quick-assembly lunches — the poke-bowl method, using mostly the larder + batch items. Target **40–50 g protein in ~10 min, no real cooking**.
-> Related: [[Recipes/Poke Bowls/Buddha or Poke Bowl]], [[Nutrition/volume-foods]].
+> Related: [[Recipes/Bowls/Buddha or Poke Bowl]], [[Nutrition/volume-foods]].
 
 ## Why 40–50 g at lunch
 Breakfast yoghurt bowl already gives ~35 g. Goal is 120–150 g/day → lunch + dinner need to cover ~85–115 g. Split: lunch 40–50 g, dinner 45–55 g.
@@ -27,7 +27,7 @@ Breakfast yoghurt bowl already gives ~35 g. Goal is 120–150 g/day → lunch + 
 | Base | Portion | Protein |
 |---|---|---|
 | Wholegrain rice (cook 80 g dry) | ~250 g cooked | ~6 g |
-| Grain & lentil salad ([[Recipes/Poke Bowls/Buddha or Poke Bowl#grain & Lentil Salad (6 Servings)]]) | ~200 g | ~7 g |
+| Grain & lentil salad ([[Recipes/Bowls/Buddha or Poke Bowl#grain & Lentil Salad (6 Servings)]]) | ~200 g | ~7 g |
 | Four Seasons mixed bean salad (tin, as-is) | ~150 g | ~8 g |
 
 ## Protein options — the star, pick 1–2
@@ -42,10 +42,10 @@ Breakfast yoghurt bowl already gives ~35 g. Goal is 120–150 g/day → lunch + 
 | Boiled egg (boil 6 on Sunday) | 1 egg | ~6 g |
 
 ## The lunch lineup (grab → assemble)
-**1. Keema Rice Bowl** — [[Recipes/Poke Bowls/Keema Rice Bowl]]: keema + wholegrain rice + kimchi + roasted red peppers + cucumber + gochujang or katsu-mayo drizzle.
+**1. Keema Rice Bowl** — [[Recipes/Bowls/Keema Rice Bowl]]: keema + wholegrain rice + kimchi + roasted red peppers + cucumber + gochujang or katsu-mayo drizzle.
 ≈ **35 g**. → 45 g with a boiled egg.
 
-**2. Soya Chunk "Chicken" Poke** — [[Recipes/Poke Bowls/Soya Chunk Chicken Poke]]: rehydrated soya chunks tossed in teriyaki + rice + red cabbage/carrot + cucumber + sesame.
+**2. Soya Chunk "Chicken" Poke** — [[Recipes/Bowls/Soya Chunk Chicken Poke]]: rehydrated soya chunks tossed in teriyaki + rice + red cabbage/carrot + cucumber + sesame.
 ≈ **32 g** (chunks 25 + rice 6 + veg). → 43 g with edamame (if in freezer).
 
 **3. Tempeh & Black Bean Bowl** — pan-fried tempeh cubes + black beans + sauerkraut or kimchi + greens + sriracha-peanut drizzle.
@@ -58,7 +58,7 @@ Breakfast yoghurt bowl already gives ~35 g. Goal is 120–150 g/day → lunch + 
 ≈ **30 g**. → 40 g with a Greek yoghurt side.
 
 **6. First Tray Bake — sweet potato, tofu and gochujang** — the tray-bake formula at midday: 500 g sweet potato, carrot, red onion, sweet pointed peppers, green beans, edamame and a whole Cauldron block, glaze off the heat. Two portions, one tray.
-≈ **45 g protein / 835 kcal / 27 g fibre a portion** — the biggest fibre hit in the vault, and a carb-led lunch by design. Full method and the levers: [[Recipes/First tray bake — sweet potato, tofu and gochujang]].
+≈ **45 g protein / 835 kcal / 27 g fibre a portion** — the biggest fibre hit in the vault, and a carb-led lunch by design. Full method and the levers: [[Recipes/Traybakes and one-pan/First tray bake — sweet potato, tofu and gochujang]].
 
 ## The 40 g+ insurance policy
 - Boiled eggs on standby (+6 g each).

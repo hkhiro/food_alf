@@ -69,7 +69,7 @@ The sausages are not poisonous and they are not a "cheat" — they are simply a 
 
 - [[Products/Plant protein — every option, ranked]] — where every option sits
 - [[Products/Soya — tofu, tempeh, chunks and milk]] — the other anchor
-- [[Recipes/Poke Bowls/Poke and Buddha bowl plan — batch prep]] — swap matrix, Quorn for chicken
+- [[Recipes/Bowls/Poke and Buddha bowl plan — batch prep]] — swap matrix, Quorn for chicken
 - [[Nutrition/Dinner]] — "sausages are flavour, not protein"
 - Standing Principals for Diet — the anchor rule
 

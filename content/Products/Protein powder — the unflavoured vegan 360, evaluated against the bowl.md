@@ -19,7 +19,7 @@ source: >-
   Micronutrients at 15 % NRV per 30 g: vitamin C, D, B1, B2, B3, B5, B6, B12, folic acid, biotin,
   manganese, chromium. Ingredients: soy protein isolate, pea protein isolate, brown rice protein,
   xanthan + guar gum, vitamin and mineral blend, DigeZyme enzymes. Compared against the bowl in
-  [[Recipes/Breakfast/The target yoghurt granola bowl]] (10–15 g powder a serving).
+  [[Recipes/Bowls/The target yoghurt granola bowl]] (10–15 g powder a serving).
 ---
 
 # Protein powder — the unflavoured vegan 360, evaluated against the bowl
@@ -75,6 +75,6 @@ It is a blend of soy, pea and brown rice isolates, so the amino acid profile is 
 
 ## Related
 
-- [[Recipes/Breakfast/The target yoghurt granola bowl]] — the bowl this goes into, and the 10–15 g dose
-- [[Recipes/Breakfast/Besan chilla with salmon or Quorn — the recipe]] — the warm course, and where the day's salt actually goes
-- [[Recipes/Breakfast/index|Breakfast]]
+- [[Recipes/Bowls/The target yoghurt granola bowl]] — the bowl this goes into, and the 10–15 g dose
+- [[Recipes/Breads and wraps/Besan chilla with salmon or Quorn — the recipe]] — the warm course, and where the day's salt actually goes
+- [[Nutrition/Breakfast|Breakfast]]

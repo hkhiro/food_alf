@@ -72,5 +72,5 @@ The box's real lesson is that the sauce is a technique, not a product. The same 
 ## Related
 
 - [[Nutrition/Lidl Veggie Fruit boxes/index]] — the box log
-- [[Recipes/261128 Mexican flavour bomb — the recipe, weighed]] — where the blended tomatoes go
+- [[Recipes/Bases and components/261128 Mexican flavour bomb — the recipe, weighed]] — where the blended tomatoes go
 - Standing Principals for Diet — the ratio and fibre tests

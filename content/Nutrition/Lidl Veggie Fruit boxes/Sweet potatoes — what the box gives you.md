@@ -72,5 +72,5 @@ The box will keep sending roots — celeriac, parsnip, beetroot, turnip. The sam
 ## Related
 
 - [[Nutrition/Lidl Veggie Fruit boxes/index]] — the box log
-- [[Recipes/Tray bakes — the Doctor's Kitchen formula (two recipes)]] — 500 g of sweet potato, and why baby potatoes score better
-- [[Recipes/Broths — the Doctor's Kitchen (two recipes)]] — the 600 g pot
+- [[Recipes/Traybakes and one-pan/Tray bakes — the Doctor's Kitchen formula (two recipes)]] — 500 g of sweet potato, and why baby potatoes score better
+- [[Recipes/Soups and broths/Broths — the Doctor's Kitchen (two recipes)]] — the 600 g pot

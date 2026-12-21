@@ -51,7 +51,7 @@ The applied version — protein before beans, no egg-only breakfasts, whey into 
 
 ## Related
 
-- [[Recipes/Breakfast/The target yoghurt granola bowl]] — #8 in practice, with the numbers
+- [[Recipes/Bowls/The target yoghurt granola bowl]] — #8 in practice, with the numbers
 - 261023 Belly fat loss in three stages — the stage-2 appetite problem this video is answering
 
 General information, not medical advice.

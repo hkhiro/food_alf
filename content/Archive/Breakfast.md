@@ -11,7 +11,7 @@ source: >-
 
 # Breakfast — the target bowl
 
-> [!warning] Superseded 6 Nov 2026 → [[Recipes/Breakfast/The target yoghurt granola bowl]]
+> [!warning] Superseded 6 Nov 2026 → [[Recipes/Bowls/The target yoghurt granola bowl]]
 > That note is the agreed bowl: 2% strained Greek, **soya milk instead of kefir**, whey, pre-soaked chia, granola and a nut-and-fruit mix at **544 kcal / 33.9 g protein / 7.4 g fibre / ratio 6.2**. This page is kept for the reasoning, not the numbers.
 
 **This is the version to make.** Everything else in this folder is history: the 22 Oct bowl is what it looked like before, the 23 Oct bowl the weighed step in between.

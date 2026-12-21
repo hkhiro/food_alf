@@ -38,7 +38,7 @@ source: >-
 - **Extra-firm tofu.** Press 20 minutes under a weighted plate, cube, then **fry without moving it** until each face is golden — that crust is what stops it tasting of nothing. Cornflour dusting helps. Do not stir it early.
 - **Tempeh.** Slice thin, steam or simmer 5 minutes first to remove the bitterness, then fry in a little oil. It holds its shape far better than tofu and takes a glaze.
 - **Edamame.** Straight from frozen into boiling water for 4 minutes, salt, eat. 100 g = 11 g protein and 5 g fibre for 120 kcal.
-- **Soya milk.** Unsweetened, calcium-fortified. It is the milk in [[Recipes/Breakfast/The target yoghurt granola bowl]].
+- **Soya milk.** Unsweetened, calcium-fortified. It is the milk in [[Recipes/Bowls/The target yoghurt granola bowl]].
 
 ## The two claims worth knowing, and the two myths
 
@@ -60,9 +60,9 @@ Soya chunks are roughly **five times the protein per pound of chicken breast**. 
 
 ## Already in the plan
 
-- [[Recipes/Gochujang TVP with chickpeas and apricots]] — 32 g dry TVP, Monday dinner, ~590 kcal / 47 g protein
-- [[Recipes/Poke Bowls/Soya Chunk Chicken Poke]] — 570 kcal / 43 g protein / 17 g fibre, the highest-fibre lunch in the rotation
-- [[Recipes/Poke Bowls/Poke and Buddha bowl plan — batch prep]] — 100 g dry chunks batch-cooked on Sunday
+- [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots]] — 32 g dry TVP, Monday dinner, ~590 kcal / 47 g protein
+- [[Recipes/Bowls/Soya Chunk Chicken Poke]] — 570 kcal / 43 g protein / 17 g fibre, the highest-fibre lunch in the rotation
+- [[Recipes/Bowls/Poke and Buddha bowl plan — batch prep]] — 100 g dry chunks batch-cooked on Sunday
 - Standing Principals for Diet — where soya sits in the anchor list
 
 ## Related

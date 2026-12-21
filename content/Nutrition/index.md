@@ -39,6 +39,7 @@ The measuring stick throughout is **protein per 100 kcal**.
 
 ## The day
 
+- [[Nutrition/Breakfast|Breakfast — the target bowl]] — the yoghurt granola bowl and the batch granola
 - [[Nutrition/Lunch|Lunch — the poke-bowl method]] — 40–50 g protein in ~10 min
 - [[Nutrition/Dinner|Dinner — batch-first]] — 45–55 g protein, ≤15 min active time
 

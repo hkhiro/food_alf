@@ -54,4 +54,4 @@ TVP is a different starting material — defatted flour, already extruded into f
 ## Related
 
 - [[Products/Tiramisu granola — evaluated, and the swaps for the bowl]]
-- [[Recipes/Breakfast/The target yoghurt granola bowl]]
+- [[Recipes/Bowls/The target yoghurt granola bowl]]
