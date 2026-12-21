@@ -3,7 +3,7 @@ tags: [food, products, index]
 status: active
 owner: alf-health
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 public: true
 ---
 
@@ -37,6 +37,10 @@ What to buy. Ranked by protein per 100 kcal, then judged on what it actually tas
 
 - [[Products/Sweeteners — sugar, dates, jaggery, and the artificial ones, rated]]
 - [[Products/Tiramisu granola — evaluated, and the swaps for the bowl]]
+
+## Food store
+
+- [[Products/261221 Emergency food store — dried beans, TVP and the 72-hour gap]] — what a household store should hold, the 72-hour tier, and a 14-day dry cupboard costed
 
 ## Kitchen kit
 
