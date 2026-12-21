@@ -118,6 +118,6 @@ Note: soya chunk weight must be the DRAINED/hydrated weight — 131 g wet = 40 g
 ## Related
 
 - [[Recipes/Bowls/Warm Manchurian soya poke bowl]] — the same chunks in a bowl format, 8.0, and the gravy trap
-- [[Recipes/Bowls/Soya Chunk Chicken Poke]] — the chicken version
+- [[Recipes/Bowls/Soya Chunk Poke]] — the cold, 12-minute version (577 kcal · 43 g protein · 17 g fibre · 7.4)
 - [[Products/Soya — tofu, tempeh, chunks and milk]] — why chunks are the highest-protein soya form
 - Standing Principals for Diet — the ratio and salt frame

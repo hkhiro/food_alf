@@ -26,7 +26,7 @@ modified: 2026-12-21
 - [[Recipes/Bowls/Keema Rice Bowl]]
 - [[Recipes/Bowls/Noodle jars — Dr Rupy's five-element formula]]
 - [[Recipes/Bowls/Poke and Buddha bowl plan — batch prep]]
-- [[Recipes/Bowls/Soya Chunk Chicken Poke]]
+- [[Recipes/Bowls/Soya Chunk Poke]]
 - [[Recipes/Bowls/The target yoghurt granola bowl]]
 - [[Recipes/Bowls/Tinned fish lunches — five builds and the experiment plan]]
 - [[Recipes/Bowls/Warm Manchurian soya poke bowl]]

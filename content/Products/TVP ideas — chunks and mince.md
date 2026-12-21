@@ -121,7 +121,7 @@ Add a **sweet note** (dried apricot, honey, mirin, roast pepper) whenever the sa
 
 | No.| Dish                                                                                                                   | Flavour build                                                     | Method in two lines                                                                              | Serve with                                                                              | Protein |
 | --- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | ------- |
-| 1   | **Teriyaki chunk poke** — [[Recipes/Bowls/Soya Chunk Chicken Poke|already in the vault]]                                             | teriyaki, sesame                                                  | Rehydrate 50 g, toss in teriyaki, pile on rice with cabbage, carrot, cucumber                    | sesame, pickled ginger                                                                  | ~32 g   |
+| 1   | **Teriyaki chunk poke** — [[Recipes/Bowls/Soya Chunk Poke|already in the vault]]                                             | teriyaki, sesame                                                  | Rehydrate 45 g, toss in teriyaki, pile on rice + edamame with cabbage, carrot, cucumber       | sesame, pickled ginger                                                                  | ~43 g   |
 | 2   | **Green curry chunks** — in the [[Nutrition/Dinner|Dinner lineup]]                     | Thai green paste + coconut milk + lime                            | Simmer soaked chunks in paste + 150 ml coconut milk with peppers and green beans, 10 min         | jasmine or brown rice, coriander                                                        | ~40 g   |
 | 3   | **Sindhi chunk curry**                                                                                                 | onion-tomato masala, cumin, coriander, garam masala, curry leaves | Fry onions 8 min, ginger-garlic, tomatoes to a paste, chunks + water, simmer 10 min              | [[Recipes/Bases and components/Banchan|sai bhaji]] or a spoon of yoghurt | ~38 g   |
 | 4   | **Gochujang "fried chicken" chunks**                                                                                   | gochujang + soy + honey, cornflour crust                          | Squeeze dry, toss in 1 tbsp cornflour + 1 tsp gochujang + soy, air-fry 200 °C 12 min, shake once | pickled cucumber, plain rice, spring onion                                              | ~35 g   |
@@ -176,7 +176,7 @@ Pick one from each row and the dish is complete without thinking:
 - [[Products/Quorn mycoprotein — the products worth buying]] — the other high-ratio anchor
 - [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots]] — the worked one-pan recipe
 - [[Recipes/Bowls/Keema Rice Bowl]] — the batch mince
-- [[Recipes/Bowls/Soya Chunk Chicken Poke]] — the 10-minute chunk lunch
+- [[Recipes/Bowls/Soya Chunk Poke]] — the 12-minute chunk lunch
 - [[Recipes/Bases and components/Skyr sauces]] — the sauce layer for most of these
 - [[Nutrition/Dinner]] — the 45–55 g lineup these slot into
 

@@ -61,7 +61,7 @@ Soya chunks are roughly **five times the protein per pound of chicken breast**. 
 ## Already in the plan
 
 - [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots]] — 32 g dry TVP, Monday dinner, ~590 kcal / 47 g protein
-- [[Recipes/Bowls/Soya Chunk Chicken Poke]] — 570 kcal / 43 g protein / 17 g fibre, the highest-fibre lunch in the rotation
+- [[Recipes/Bowls/Soya Chunk Poke]] — 577 kcal / 43 g protein / 17 g fibre, the highest-fibre lunch in the rotation
 - [[Recipes/Bowls/Poke and Buddha bowl plan — batch prep]] — 100 g dry chunks batch-cooked on Sunday
 - Standing Principals for Diet — where soya sits in the anchor list
 

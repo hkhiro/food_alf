@@ -88,7 +88,7 @@ These cook from dry or tinned staples already in the library:
 - [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots|Gochujang TVP with chickpeas and apricots]] — one pan, both staples, ~32 g protein
 - [[Recipes/Bowls/Keema Rice Bowl|Keema Rice Bowl]] — 250 g dry mince makes the week's batch
 - [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks|Sindhi Biryani with TVP chunks]] — rice and chunks, ~31 g protein a portion
-- [[Recipes/Bowls/Soya Chunk Chicken Poke|Soya Chunk "Chicken" Poke]] — 50 g dry chunks, 10 minutes
+- [[Recipes/Bowls/Soya Chunk Poke|Soya chunk poke]] — 45 g dry chunks + 100 g edamame, 12 minutes
 - [[Recipes/Bowls/Warm Manchurian soya poke bowl|Warm Manchurian soya poke bowl]] — chunks and rice
 - [[Recipes/Traybakes and one-pan/261209 Korma from the bomb — Quorn and chickpeas|Korma from the bomb — Quorn and chickpeas]] — the chickpea half comes straight from the store
 - [[Recipes/Traybakes and one-pan/Sai Bhaji|Sai Bhaji]] — chana dal, spinach and root veg, freezes well

@@ -29,7 +29,7 @@ source: >-
 
 > **710 kcal · 57 g protein · 16 g fibre · ratio 8.0** — one bowl, 12 minutes, one tray and one pan.
 > The point: **drain the chunks off the gravy.** Mixed 1:1 as the pan serves it the dish is 5.2; chunks alone are 15.0 and gravy alone is 5.1. Hummus is the dressing because it is a fat, chickpeas are the fibre layer because they are 5.4 — neither is carrying the protein.
-> Related: [[Recipes/Wok/Soya chunk and edamame stir-fry — broccoli, carrot, pak choy|Soya chunk and edamame stir-fry]] · [[Recipes/Bowls/Soya Chunk Chicken Poke|Soya Chunk Chicken Poke]] · [[Recipes/Bowls/Buddha or Poke Bowl|Buddha or Poke Bowl]] · Standing Principals for Diet
+> Related: [[Recipes/Wok/Soya chunk and edamame stir-fry — broccoli, carrot, pak choy|Soya chunk and edamame stir-fry]] · [[Recipes/Bowls/Soya Chunk Poke|Soya Chunk Poke]] · [[Recipes/Bowls/Buddha or Poke Bowl|Buddha or Poke Bowl]] · Standing Principals for Diet
 
 ## Nutrition
 

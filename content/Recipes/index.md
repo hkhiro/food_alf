@@ -85,7 +85,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 
 - [[Recipes/Bowls/Keema Rice Bowl]]
 - [[Recipes/Bowls/Buddha or Poke Bowl]] — the assembly method
-- [[Recipes/Bowls/Soya Chunk Chicken Poke]]
+- [[Recipes/Bowls/Soya Chunk Poke]]
 - [[Recipes/Bowls/261110 Five-element salad bowls — the Doctor's Kitchen formula]] — the formula (core protein + leaf + **fibre booster** + crunch + dressing) and two bowls: trout ~870 kcal / 55 g / 19 g fibre / 6.3, tempeh rainbow 605 / 47 / **22** / 7.7; plus the air-fryer salmon and kale version
 - [[Recipes/Bowls/261110 Japanese Ichiju-sansai 3-2-1 — the starter bowl]] — the Japanese 1-3 tray inverted for Bob's numbers: 3 veg, 2 proteins, 1 staple, 1 soup; 828 kcal / 57 g protein / 16.4 g fibre / ratio 6.9, salt 1.5 g (1.2 without soy)
 - 1. Poke Protein

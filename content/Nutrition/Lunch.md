@@ -45,8 +45,8 @@ Breakfast yoghurt bowl already gives ~35 g. Goal is 120–150 g/day → lunch + 
 **1. Keema Rice Bowl** — [[Recipes/Bowls/Keema Rice Bowl]]: keema + wholegrain rice + kimchi + roasted red peppers + cucumber + gochujang or katsu-mayo drizzle.
 ≈ **35 g**. → 45 g with a boiled egg.
 
-**2. Soya Chunk "Chicken" Poke** — [[Recipes/Bowls/Soya Chunk Chicken Poke]]: rehydrated soya chunks tossed in teriyaki + rice + red cabbage/carrot + cucumber + sesame.
-≈ **32 g** (chunks 25 + rice 6 + veg). → 43 g with edamame (if in freezer).
+**2. Soya Chunk Poke** — [[Recipes/Bowls/Soya Chunk Poke]]: rehydrated soya chunks tossed in teriyaki + edamame + rice + red cabbage/carrot + cucumber + sesame.
+≈ **43 g** and **17 g fibre** (chunks 23 + edamame 12.5 + rice 4 + veg). Edamame is in the build, not an add-on.
 
 **3. Tempeh & Black Bean Bowl** — pan-fried tempeh cubes + black beans + sauerkraut or kimchi + greens + sriracha-peanut drizzle.
 ≈ **38 g** (tempeh 22 + beans 10 + grain salad 6). Most fibre, best for the waist.
