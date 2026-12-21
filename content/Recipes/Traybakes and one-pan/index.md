@@ -33,6 +33,7 @@ modified: 2026-12-21
 - [[Recipes/Traybakes and one-pan/Moroccan chicken stew]]
 - [[Recipes/Traybakes and one-pan/One-pan fish pie — chickpea-cream sauce and pistachio crumb]]
 - [[Recipes/Traybakes and one-pan/Pies — index]]
+- Protein to packet — carbs and fibre
 - [[Recipes/Traybakes and one-pan/Sai Bhaji]]
 - [[Recipes/Traybakes and one-pan/Salmon fillet on stainless steel — the quick-fire method]]
 - [[Recipes/Traybakes and one-pan/Sea bass — three options for the fillets you have]]
