@@ -3,7 +3,7 @@ tags: [personal, health, food, nutrition, index, stir-fry, wok]
 status: active
 owner: alf-health
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-21
 public: true
 ---
 
@@ -18,7 +18,7 @@ public: true
 - [[Recipes/Wok/Soya chunk and edamame stir-fry — broccoli, carrot, pak choy]] — **542 kcal · 45 g protein · 21 g fibre · 2.5 g salt — ratio 8.3** rebuilt (serves 1, 10 minutes). As eaten it was 7.2 with 3.48 g salt. Highest fibre of the three. 40 g dry soya chunks = 131 g hydrated (3.3×) — weigh the dry weight.
 - Fried Asian cabbage — one wok, batch of four — **136 kcal / 3.1 g protein / 5.4 g fibre / 0.81 g salt** a side portion (ratio 2.3, 4-way split). A **vegetable side, not a plate**: one wok, 20 minutes, 4 days in the fridge. Fibre is what it buys (15% of the 35 g day). Oil is half its calories — 1 tbsp for the batch → 108 kcal.
 - [[Recipes/Wok/Stir-fried noodles — udon and thin noodle, one wok]] — **626–652 kcal · 51–54 g protein · ~10 g fibre — ratio 7.8–8.3** a bowl. Serves 2, 20 minutes. The wok alone scores 10.1; the noodle is what drags it down, so 50 g dry or 100 g fresh udon. Six guardrails inside.
-- [[Recipes/Wok/Chicken and egg fried rice — the wok version]] — **674 kcal · 40.9 g protein · 4.2 g fibre · 1.5 g salt — ratio 6.1** a bowl. Serves 2 (an everyday plate), 20 minutes from cold rice. Carbon steel wok: heat dry first, the egg and chicken come out before the rice, soy round the rim. Breast instead of thigh → 626 / 47.6 (7.6).
+- [[Recipes/Wok/Chicken and egg fried rice — the wok version]] — **674 kcal · 40.9 g protein · 4.2 g fibre · 1.5 g salt — ratio 6.1** a bowl. Serves 2 (an everyday plate), 20 minutes from cold rice. Carbon steel wok: heat dry first, the egg and chicken come out before the rice, soy round the rim. Breast instead of thigh → 626 / 47.6 (7.6). Video tips graded in-note: golden rice (yolks into the cold rice), peas before the rice, sesame oil off the heat.
 - **Prawn & edamame stir-fry** — lunch template L3: 100 g prawns, 70 g edamame, mushrooms, broccoli, 1–2 tsp sauce — **461 kcal · 44 g protein · 17 g fibre · ratio 9.5**. No standalone note yet.
 - Related bowl: [[Recipes/Bowls/Warm Manchurian soya poke bowl]] — 710 kcal · 56.8 g protein · 16.1 g fibre, ratio 8.0 — the same soya chunks with a gravy.
 
