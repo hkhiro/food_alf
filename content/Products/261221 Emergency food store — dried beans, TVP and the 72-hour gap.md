@@ -90,7 +90,7 @@ These cook from dry or tinned staples already in the library:
 - [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks|Sindhi Biryani with TVP chunks]] — rice and chunks, ~31 g protein a portion
 - [[Recipes/Bowls/Soya Chunk Chicken Poke|Soya Chunk "Chicken" Poke]] — 50 g dry chunks, 10 minutes
 - [[Recipes/Bowls/Warm Manchurian soya poke bowl|Warm Manchurian soya poke bowl]] — chunks and rice
-- Korma from the bomb — Quorn and chickpeas — the chickpea half comes straight from the store
+- [[Recipes/Traybakes and one-pan/261209 Korma from the bomb — Quorn and chickpeas|Korma from the bomb — Quorn and chickpeas]] — the chickpea half comes straight from the store
 - [[Recipes/Traybakes and one-pan/Sai Bhaji|Sai Bhaji]] — chana dal, spinach and root veg, freezes well
 - [[Recipes/Breads and wraps/Besan chilla with salmon or Quorn — the recipe|Besan chilla]] — gram flour is just dried chickpeas, ground
 
