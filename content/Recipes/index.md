@@ -72,6 +72,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 - [[Recipes/Wok/Black bean chicken stir-fry — broccoli, mushrooms, water chestnuts]] — 20 minutes, one wok: **543 kcal / 56.5 g protein / 8.2 g fibre / 1.67 g salt** a bowl with 150 g rice (ratio 10.4). One tablespoon of Lee Kum Kee is 2.3 g of salt, so no soy, no stock
 - Prawn, five-bean and sweetcorn stir-fry — one wok
 - [[Recipes/Wok/Soya chunk and edamame stir-fry — broccoli, carrot, pak choy]]
+- Fried Asian cabbage — one wok, batch of four — a batch **vegetable side** (4 portions): **136 kcal / 3.1 g protein / 5.4 g fibre / 0.81 g salt** a portion, ratio 2.3. One wok, 20 minutes; low-salt soy halves the salt.
 
 ## Soups and broths
 
