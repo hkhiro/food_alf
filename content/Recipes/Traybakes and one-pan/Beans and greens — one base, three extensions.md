@@ -29,12 +29,12 @@ source_url: https://youtu.be/RQ8sI6NU6HM
 
 Makes 4 portions of base. Tick as you shop.
 
-- [x] **2 × 400 g tins** cannellini beans (or any white bean) — drain one, **keep the liquid from the other**
-- [x] **200 g** cavolo nero (or kale, spring greens, spinach) — leaves stripped off the stalks, roughly chopped
-- [x] **2 tbsp (30 ml)** olive oil
-- [x] **4 cloves** garlic — sliced, not minced (sliced is mellower)
+- [ ] **2 × 400 g tins** cannellini beans (or any white bean) — drain one, **keep the liquid from the other**
+- [ ] **200 g** cavolo nero (or kale, spring greens, spinach) — leaves stripped off the stalks, roughly chopped
+- [ ] **2 tbsp (30 ml)** olive oil
+- [ ] **4 cloves** garlic — sliced, not minced (sliced is mellower)
 - [ ] **1** lemon — zest of ½ in at the start, juice of ½ at the end
-- [x] **1 cube** vegetable stock (Kallo Organic) — dissolved in **300 ml hot water** first, or it clumps
+- [ ] **1 cube** vegetable stock (Kallo Organic) — dissolved in **300 ml hot water** first, or it clumps
 - [ ] **1 tbsp (17 g)** white miso
 - [ ] Black pepper. **No salt until the end** — the stock and miso carry it
 

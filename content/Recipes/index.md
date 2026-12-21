@@ -34,6 +34,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 
 ## Traybakes and one-pan
 
+- TVP chunks in a sauce — garlic, ginger, whatever veg — the 47 g gap-filler: **90 g dry chunks = 46.8 g protein / 302 kcal**; 461 kcal / 51.8 P / 17.6 fibre / 1.0 g salt with 250 g veg, gochujang and oil. Premade sauce options from the pantry, six mix-at-the-pan sauces, salt per spoon
 - Protein to packet — carbs and fibre — the generic pair for a ready-to-eat lentil/bean pouch: **the packet is carbs and fibre, the protein is yours**. Combo 1 (21 Dec 2026): Bonduelle lentil-bulgur half pouch + 50 g dry soya mince = **332 kcal / 32.7 g protein / 4.5 g fibre / 0.95 g salt** a bowl (ratio 9.9), 407 / 33.3 with gochujang and oil. Salt test for buying a packet: 0.91 g half vs 1.82 g whole
 - [[Recipes/Traybakes and one-pan/One-pan fish pie — chickpea-cream sauce and pistachio crumb]] — Doctor's Kitchen one-pan fish pie (video, 18 Dec 2026), rebuilt to 3 portions: **511 kcal / 44.9 g protein / 10.3 g fibre / 1.4 g salt** (ratio 8.8). Chickpea-and-goat's-cheese sauce instead of béchamel, pistachio crumb instead of pastry, 500 g cod. **Freezes before baking.**
 - [[Recipes/Traybakes and one-pan/Sai Bhaji]] — Sindhi spinach-and-lentil pot; dal doubled to 1 cup, 12.5 g protein a serving
