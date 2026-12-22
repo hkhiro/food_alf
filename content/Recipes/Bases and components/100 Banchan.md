@@ -5,6 +5,7 @@ updated: 2026-12-22
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/100-Banchan"
 aliases:
   - Recipes/Bases-and-components/Banchan
 source: >-
@@ -23,7 +24,7 @@ channel: Doobydobap
 
 ![100 healthy & easy Korean dishes — Doobydobap (YouTube)](https://www.youtube.com/watch?v=hCU6nic60-Y)
 
-> The 100-dish banchan catalogue from one video, sorted into the five techniques that make them, the keeping times and what a banchan plate actually scores. For the week's prep built round these, see [[Recipes/Bases and components/100 Banchan|Banchan Meal Prep]] — five dishes, keeping times and swaps.
+> The 100-dish banchan catalogue from one video, sorted into the five techniques that make them, the keeping times and what a banchan plate actually scores. For the week's prep built round these, see [[Recipes/Bases and components/Banchan Meal Prep|Banchan Meal Prep]] — five dishes, keeping times and swaps.
 
 *The video is a catalogue of a hundred dishes, not a meal-prep plan: about 30 seconds a dish, quantities on her site, and the back third is main courses.*
 

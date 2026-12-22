@@ -5,6 +5,7 @@ updated: 2026-12-22
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Banchan-Meal-Prep"
 source: >-
   Lead video: Doobydobap, "How Koreans Meal Prep for Gut Health", uploaded 15 Feb 2026, 31 min,
   https://youtu.be/4bjuA4aRKNw. Quantities are the video description's; per-serving calories and
