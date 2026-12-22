@@ -5,23 +5,24 @@ updated: 2026-12-22
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Banchan-Meal-Prep"
 aliases:
   - Recipes/Bases-and-components/Banchan
 source: >-
   Lead video: Doobydobap, "100 HEALTHY & EASY KOREAN DISHES", uploaded 28 Jun 2025, 53 min,
-  https://youtu.be/hCU6nic60Y. Techniques, ratios and keeping times are read from the
+  https://youtu.be/hCU6nic60-Y. Techniques, ratios and keeping times are read from the
   transcript; gram amounts, the batch hour and every number are mine — calculations from
   USDA per-100 g panels, an estimate, not a lab figure. Instant Pot timings: Kimchimari,
   "Multigrain Rice Instant Pot Recipe (Japgokbap)", kimchimari.com, read 22 Dec 2026.
-source_url: https://youtu.be/hCU6nic60Y
+source_url: https://youtu.be/hCU6nic60-Y
 channel: Doobydobap
 ---
 
 # Banchan Meal Prep
 
-**Video:** *100 HEALTHY & EASY KOREAN DISHES* — Doobydobap, 28 June 2025, 53 min, ~2.5M views. <https://youtu.be/hCU6nic60Y>
+**Video:** *100 HEALTHY & EASY KOREAN DISHES* — Doobydobap, 28 June 2025, 53 min, ~2.5M views. <https://youtu.be/hCU6nic60-Y>
 
-![100 healthy & easy Korean dishes — Doobydobap (YouTube)](https://www.youtube.com/watch?v=hCU6nic60Y)
+![100 healthy & easy Korean dishes — Doobydobap (YouTube)](https://www.youtube.com/watch?v=hCU6nic60-Y)
 
 > Korean side dishes as a week's prep, not a barbecue spread: **4–6 cold vegetable dishes made in one sitting and eaten across the week**. They are the vegetable half of the plate and the fibre, not the protein — the arithmetic at the bottom says the main dish still has to carry the protein.
 
