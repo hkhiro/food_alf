@@ -10,6 +10,7 @@ date: 2026-12-22
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/261222-Coffee-%E2%80%94-what-organic-buys,-and-what-to-buy"
 source: "EU Regulation (EU) 2018/848 organic production; Commission Regulation (EU) 2022/1370 (ochratoxin A maximum levels, from 1 Jan 2023); Commission Regulation (EU) 2017/2158 (acrylamide benchmark levels); UK control body codes (gov.uk, GB-ORG-05 Soil Association); Fairtrade coffee minimum price and organic differential (Fairtrade International, Aug 2023); Smithsonian Migratory Bird Center Bird Friendly norms; Clean Label Project coffee category study (Aug 2025, 57 products); Rosqvist & Landberg, Nutr Metab Cardiovasc Dis 2025 (cafestol in machine coffee); Urgert & Katan 1997; AHA scientific statement on caffeine, Circulation 2026; NHS caffeine figures; Trolley.co.uk and Amazon.co.uk prices read 22 Dec 2026."
 ---
 
