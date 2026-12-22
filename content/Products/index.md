@@ -33,6 +33,10 @@ What to buy. Ranked by protein per 100 kcal, then judged on what it actually tas
 - [[Products/Healthy cheese — ranked, rated and how to cook with it]]
 - [[Products/261213 14 egg brands — what the stamp proves]]
 
+## Coffee
+
+- [[Products/261222 Coffee — what organic buys, and what to buy]] — what the organic code certifies (and what it does not: shade, freshness, a healthier cup), the cafestol/brew-method table, and what to buy at £1.39–2.90 per 100 g
+
 ## Sweeteners and granola
 
 - [[Products/Sweeteners — sugar, dates, jaggery, and the artificial ones, rated]]
