@@ -19,11 +19,13 @@ channel: Doobydobap
 
 # Banchan Meal Prep
 
+**Video:** *100 HEALTHY & EASY KOREAN DISHES* — Doobydobap, 28 June 2025, 53 min, ~2.5M views. <https://youtu.be/hCU6nic60Y>
+
+![100 healthy & easy Korean dishes — Doobydobap (YouTube)](https://www.youtube.com/watch?v=hCU6nic60Y)
+
 > Korean side dishes as a week's prep, not a barbecue spread: **4–6 cold vegetable dishes made in one sitting and eaten across the week**. They are the vegetable half of the plate and the fibre, not the protein — the arithmetic at the bottom says the main dish still has to carry the protein.
 
-![](https://youtu.be/hCU6nic60Y)
-
-*Doobydobap — **100 healthy & easy Korean dishes**, 53 min, Jun 2025, ~2.5M views. A catalogue of a hundred dishes, not a meal-prep plan: about 30 seconds a dish, quantities on her site, and the back third is main courses.*
+*The video is a catalogue of a hundred dishes, not a meal-prep plan: about 30 seconds a dish, quantities on her site, and the back third is main courses.*
 
 ## What the video is good for
 
