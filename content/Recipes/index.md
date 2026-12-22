@@ -154,7 +154,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 - [[Recipes/Bases and components/Refried black beans — the five-way base]] — PlantWhys: the base batch is a **fibre** dish not a protein one (175 kcal / 8.9 g protein / 9.2 g fibre a quarter). Extended plate with chicken, rice and yoghurt: **757 kcal / 65.5 g protein / 19.5 g fibre**, ratio 8.7
 - [[Recipes/Bases and components/Skyr sauces]] — skyr + gochujang and five variants; 17 g protein for ~125 kcal
 - [[Recipes/Bases and components/Harissa — pastes, proteins and combinations]] — the tagine as a method: paste vs dry spice, 12 proteins (chicken, fish, Quorn, TVP), 7 combinations, 18–51 g protein
-- [[Recipes/Bases and components/Banchan]] — Korean side dishes
+- [[Recipes/Bases and components/Banchan Meal Prep]] — Korean cold-side shelf: five techniques, fridge life, a batch hour, the rice-and-barley Instant Pot base, and the plate at 6.3 → 7.5
 - [[Recipes/Bases and components/Spreads — the Doctor's Kitchen (three recipes)]] — three fridge spreads from the video: sardine & white bean **400 kcal / 25 g protein / 11 g fibre a portion (ratio 6.2)**, herby tofu cream cheese **375 / 27 / 7.3**, curried chickpea **308 / 11 / 3.6** with the protein fix; all keep 3 days
 - [[Recipes/Bases and components/261128 Carb sides — what to put under a flavour bomb]]
 - [[Recipes/Bases and components/261128 Flavour bombs — what they score and the protein that fixes them]]

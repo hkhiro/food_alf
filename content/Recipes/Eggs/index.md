@@ -37,7 +37,7 @@ public: true
 ## Same pan, not frittatas
 
 - **Cottage cheese omelette** — Cottage Cheese: 226 kcal · 20 g protein, 10 minutes, 2 eggs + 60 g cottage cheese.
-- **Gyeran mari** — the rolled omelette in [[Recipes/Bases and components/Banchan]].
+- **Gyeran mari** — the rolled omelette in [[Recipes/Bases and components/Banchan Meal Prep]].
 
 ## Related
 
