@@ -19,6 +19,7 @@ modified: 2026-12-22
 - [[Recipes/Bases and components/261128 Indian flavour bomb — the recipe, weighed]]
 - [[Recipes/Bases and components/261128 Italian flavour bomb — the recipe, weighed]]
 - [[Recipes/Bases and components/261128 Mexican flavour bomb — the recipe, weighed]]
+- [[Recipes/Bases and components/100 Banchan]]
 - [[Recipes/Bases and components/Banchan Meal Prep]]
 - [[Recipes/Bases and components/Basmati rice — how to hydrate it]]
 - [[Recipes/Bases and components/Batch cook blocks — three freezer bases and what they actually score]]

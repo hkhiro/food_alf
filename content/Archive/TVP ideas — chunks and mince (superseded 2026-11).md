@@ -60,7 +60,7 @@ Add a **sweet note** (dried apricot, honey, mirin, roast pepper) whenever the sa
 |---|---|---|---|---|---|
 | 1 | **Teriyaki chunk poke** — [[Recipes/Bowls/Soya Chunk Poke|already in the vault]] | teriyaki, sesame | Rehydrate 50 g, toss in teriyaki, pile on rice with cabbage, carrot, cucumber | sesame, pickled ginger | ~32 g |
 | 2 | **Green curry chunks** — in the [[Nutrition/Dinner|Dinner lineup]] | Thai green paste + coconut milk + lime | Simmer soaked chunks in paste + 150 ml coconut milk with peppers and green beans, 10 min | jasmine or brown rice, coriander | ~40 g |
-| 3 | **Sindhi chunk curry** | onion-tomato masala, cumin, coriander, garam masala, curry leaves | Fry onions 8 min, ginger-garlic, tomatoes to a paste, chunks + water, simmer 10 min | [[Recipes/Bases and components/Banchan Meal Prep|sai bhaji]] or a spoon of yoghurt | ~38 g |
+| 3 | **Sindhi chunk curry** | onion-tomato masala, cumin, coriander, garam masala, curry leaves | Fry onions 8 min, ginger-garlic, tomatoes to a paste, chunks + water, simmer 10 min | [[Recipes/Bases and components/100 Banchan|sai bhaji]] or a spoon of yoghurt | ~38 g |
 | 4 | **Gochujang "fried chicken" chunks** | gochujang + soy + honey, cornflour crust | Squeeze dry, toss in 1 tbsp cornflour + 1 tsp gochujang + soy, air-fry 200 °C 12 min, shake once | pickled cucumber, plain rice, spring onion | ~35 g |
 | 5 | **Harissa chunk traybake** | harissa + olive oil + cumin, roast lemon | Chunks + chickpeas + peppers + red onion + 1 tbsp harissa + 1 tbsp oil, 200 °C for 25 min | bulgur, [[Recipes/Bases and components/Skyr sauces|herb skyr]] | ~36 g |
 | 6 | **Tikka chunk skewers** | yoghurt + tikka paste + lemon, 30 min marinade | Marinate squeezed chunks, thread with pepper and onion, grill or air-fry 12 min | salad, mint skyr, lime | ~34 g |
@@ -70,7 +70,7 @@ Add a **sweet note** (dried apricot, honey, mirin, roast pepper) whenever the sa
 | No.| Dish | Flavour build | Method in two lines | Serve with | Protein |
 |---|---|---|---|---|---|
 | 1 | **Gochujang TVP with chickpeas and apricots** — [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots|the existing recipe]] | gochujang, soy, lime, apricot | The one-pan dish already written up | brown rice or bulgur | ~32 g |
-| 2 | **Keema** — [[Recipes/Bowls/Keema Rice Bowl|the batch backbone]] | keema masala, peas, curry leaves | The batch cook the week is built on; 250 g dry makes ~5 servings | rice, kimchi, [[Recipes/Bases and components/Banchan Meal Prep|banchan]] | ~28 g/serving |
+| 2 | **Keema** — [[Recipes/Bowls/Keema Rice Bowl|the batch backbone]] | keema masala, peas, curry leaves | The batch cook the week is built on; 250 g dry makes ~5 servings | rice, kimchi, [[Recipes/Bases and components/100 Banchan|banchan]] | ~28 g/serving |
 | 3 | **TVP ragù** | soffritto, tomato, oregano, bay, a splash of milk or 2 tbsp skyr at the end | Brown the mince, soffritto 10 min, tomatoes + 20 min simmer | wholewheat pasta, bulgur, or courgette ribbons; Parmesan | ~40 g |
 | 4 | **Chipotle chilli** | chipotle paste, cumin, smoked paprika, dark chocolate | Mince + onion + peppers + black beans + tomatoes, 20 min | rice, skyr, lime, coriander | ~42 g |
 | 5 | **Fajita mince** | smoked paprika, chipotle, coriander — the M&S chicken marinade rebuilt | Mince + peppers + onions, high heat, 8 min, lime at the end | lettuce cups or a bean bed, [[Recipes/Bases and components/Skyr sauces|paprika-lime skyr]] | ~38 g |
@@ -85,7 +85,7 @@ Pick one from each row and the dish is complete without thinking:
 | Layer | Options |
 |---|---|
 | **Base** | brown rice · bulgur · wholewheat pasta · cauliflower rice · leaves · lettuce cups · none (soup day) |
-| **Vegetable bulk** | peppers and onions · green beans · spinach · roast cauliflower · red cabbage slaw · [[Recipes/Bases and components/Banchan Meal Prep|banchan]] |
+| **Vegetable bulk** | peppers and onions · green beans · spinach · roast cauliflower · red cabbage slaw · [[Recipes/Bases and components/100 Banchan|banchan]] |
 | **Legume for fibre** | chickpeas · black beans · lentils · edamame |
 | **Sauce / cream** | [[Recipes/Bases and components/Skyr sauces|skyr sauces]] · yoghurt · coconut milk · tomato masala |
 | **Crunch** | toasted seeds · crispy onions · peanuts · fried shallots · raw cabbage |

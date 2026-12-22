@@ -149,6 +149,6 @@ The biryani pairing also reframes the whole note. With 40 g of dry TVP chunks in
 
 - [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks]] — the pot it is eaten with
 - [[Nutrition/Dinner]] — where the plate sits in the week, and the batch strategy
-- [[Recipes/Bases and components/Banchan Meal Prep]] — the other side-dish shelf
+- [[Recipes/Bases and components/100 Banchan]] — the other side-dish shelf
 - [[Recipes/Bases and components/Skyr sauces]] — skyr raita and the cooling spoon on the side
 - [[Products/TVP ideas — chunks and mince]] — the rest of the chunk repertoire

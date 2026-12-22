@@ -15,7 +15,7 @@ public_url: "https://food.mohinika.com/Nutrition/Dinner"
 # Dinner
 
 > Batch-first dinners — built on your **sai bhaji + Sindhi biryani** pair, the batch keema and the larder. Target **45–55 g protein** per dinner, ≤15 min active time (reheat + assemble).
-> Related: [[Recipes/Bowls/Buddha or Poke Bowl]], [[Recipes/Bases and components/Banchan Meal Prep]], [[Nutrition/volume-foods]].
+> Related: [[Recipes/Bowls/Buddha or Poke Bowl]], [[Recipes/Bases and components/100 Banchan]], [[Nutrition/volume-foods]].
 
 ## Why 45–55 g at dinner
 Lunch covers 40–50 g, breakfast 35 g → dinner is the last chunk to hit **120–150 g/day**. Sai Bhaji alone is too low-protein, so it is eaten with the biryani — the two are cooked and frozen as a pair, and **never with keema**.

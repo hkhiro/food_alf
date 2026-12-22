@@ -1,135 +1,110 @@
 ---
-tags: [food, korean, banchan, meal-prep, sides, fermentation, reference]
+tags: [food, korean, banchan, meal-prep, gut-health, fibre, fermentation, reference]
 date: 2026-12-22
 updated: 2026-12-22
 status: active
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Banchan-Meal-Prep"
-aliases:
-  - Recipes/Bases-and-components/Banchan
 source: >-
-  Lead video: Doobydobap, "100 HEALTHY & EASY KOREAN DISHES", uploaded 28 Jun 2025, 53 min,
-  https://youtu.be/hCU6nic60-Y. Techniques, ratios and keeping times are read from the
-  transcript; gram amounts, the batch hour and every number are mine — calculations from
-  USDA per-100 g panels, an estimate, not a lab figure. Instant Pot timings: Kimchimari,
-  "Multigrain Rice Instant Pot Recipe (Japgokbap)", kimchimari.com, read 22 Dec 2026.
-source_url: https://youtu.be/hCU6nic60-Y
+  Lead video: Doobydobap, "How Koreans Meal Prep for Gut Health", uploaded 15 Feb 2026, 31 min,
+  https://youtu.be/4bjuA4aRKNw. Quantities are the video description's; per-serving calories and
+  protein are my estimates from USDA per-100 g values, not the video's. Keeping and freezing
+  times are the video's own where it says them, plus standard fridge/freezer practice.
+source_url: https://youtu.be/4bjuA4aRKNw
 channel: Doobydobap
+duration: 30:57
 ---
 
 # Banchan Meal Prep
 
-**Video:** *100 HEALTHY & EASY KOREAN DISHES* — Doobydobap, 28 June 2025, 53 min, ~2.5M views. <https://youtu.be/hCU6nic60-Y>
+**Video:** *How Koreans Meal Prep for Gut Health* — Doobydobap, 15 February 2026, 31 min, ~2.6M views. <https://youtu.be/4bjuA4aRKNw>
 
-![100 healthy & easy Korean dishes — Doobydobap (YouTube)](https://www.youtube.com/watch?v=hCU6nic60-Y)
+![How Koreans Meal Prep for Gut Health — Doobydobap (YouTube)](https://www.youtube.com/watch?v=4bjuA4aRKNw)
 
-> Korean side dishes as a week's prep, not a barbecue spread: **4–6 cold vegetable dishes made in one sitting and eaten across the week**. They are the vegetable half of the plate and the fibre, not the protein — the arithmetic at the bottom says the main dish still has to carry the protein.
+> The week's prep: **five Korean dishes plus a mixed-grain rice base**, built for fibre and gut health rather than for cutting. This is the practical companion to the 100-dish catalogue — the same kitchen, measured against a container.
 
-*The video is a catalogue of a hundred dishes, not a meal-prep plan: about 30 seconds a dish, quantities on her site, and the back third is main courses.*
+## Executive summary — numbers, fridge, freezer
 
-## What the video is good for
+| Dish | Serves | Per serving (est.) | Fridge | Freeze |
+|---|--:|---|---|---|
+| **Bibimbap** — start here | 5 | **550 kcal · 27 g P** (625 · 33 with a fried egg) | 3 days; components 3–4 | **Yes** — namul and rice; not the assembled bowl |
+| **Hwedupbap** — cured raw salmon bowl | 4 | **760 kcal · 36 g P** (560 · 32 without rice) | **1–2 days** (raw fish) | Cured salmon cubes **yes** (1 month); assembled **no** |
+| **Dak galbi** — chicken, sweet potato and rice cakes | 5 | **1,010 kcal · 50 g P** | 4 days | **Yes**, 2–3 months |
+| **Salmon "sot bap"** — salmon pot rice | 4 | **670 kcal · 40 g P** | 2 days | **Not the cooked dish** — freeze the raw salmon |
+| **Cabbage rolls** — steamed napa wraps | 4 | **380 kcal · 30 g P** | 4 days | **Yes**, 2–3 months ("freezes incredibly well") |
+| **Doenjang guk** — napa cabbage soybean soup | 4 | **50 kcal · 3.3 g P** (120 · 12 with 50 g tofu) | 4 days | **Yes**, 2–3 months |
+| **Mixed-grain rice base** | 5 | **195 kcal · 4.5 g P** per 150 g bowl | 4 days | **Yes**, 1 month |
 
-- **The technique, not the recipes.** Her own line is the point: *so many overlapping ingredients that branch off into endless variations.* One namul dressing seasons five vegetables; one pickling liquid pickles onion, garlic, lotus root, shiitake and tomato.
-- **It is organised by ingredient:** egg → soy and jang → radish → cucumber → kimchi → jeon → tofu → namul → seafood → potato → soups and stews → tteok → meat. Treat the chapters as an index and pick by what is in the fridge.
-- **What to skip:** the jeon (fried fritters) section, and the tteokbokki, bulgogi and pork-belly dishes at the end — those are mains, not banchan. The Squarespace sponsor sits at dish 99, the last three minutes.
-- **Raw soy-marinated crab (ganjang gejang)** is the one dish here I would not make at home from a video — raw crab is a real food-safety risk. General information; leave it out.
+- **Read the numbers as estimates.** The video gives quantities, not nutrition. These are mine from the description's gram amounts and USDA per-100 g panels.
+- **Only one dish clears 7.4 g protein per 100 kcal as written — the cabbage rolls (7.8)**. Bibimbap is 4.9, hwedupbap 4.7, dak galbi 5.0, salmon pot rice 6.0. Add the fried egg (bibimbap → 5.3), swap the mince for chicken (5.8) or tofu (6.4), or accept these as the vegetable-led meals they are.
+- **Two dishes contain red meat:** the bibimbap mince and the cabbage-roll beef. Swaps for both are in the table below — you lose nothing, because neither dish gets its protein from the beef alone.
+- **The doneness rule the video does not spell out:** the assembled bowls do not freeze; freeze the components (namul, cooked rice, raw salmon portions, cooked sauce) and build on the day.
+- **What this prep is and is not, in her words:** *"not a meal prep that's meant to lose weight or gain muscle — one to live a happier and healthier gut life."* It is a fibre-and-variety plan with the protein left to the cook.
 
-## The five techniques — the whole subject in one table
+## Start here — bibimbap
 
-| Technique | What it is | Dishes in the video | Keeps |
+The right first dish: it is the Korean meal formula (rice, vegetable, protein, fermented gochujang, egg) in a single bowl, every component is seasoned separately so it reheats, and it takes **2 minutes in the microwave**.
+
+| Per serving, 5 servings | kcal | Protein | Ratio |
+|---|--:|--:|--:|
+| As written (80 g ground beef, no egg) | 550 | 27 g | 4.9 |
+| Beef + fried egg | 625 | 33 g | 5.3 |
+| **Chicken or turkey mince, 80 g** + egg | 570 | 36 g | 6.2 |
+| **Firm tofu, 150 g** + egg | 655 | 44 g | 6.7 |
+
+**The build (description quantities, 5 servings):** carrots 400 g · green beans 400 g · bean sprouts 400 g · spinach 400 g · beef 400 g · cooked rice 150 g a serving · egg optional · gochujang to taste. Beef seasoning: 1 tbsp neutral oil, 1 tsp sesame oil, 2 tbsp soy, 2 tbsp minced garlic, 1 tbsp ginger, 1 tbsp sugar, 1 tbsp sesame oil.
+
+1. Carrots into matchsticks; green beans into bite-size pieces; blanch the beans a few minutes and drain.
+2. **Bean sprouts in boiling water for a few seconds only** — that keeps the crunch, and it freezes and reheats well.
+3. **Spinach is 400 g that shrinks to about 20% of itself.** Blanch it; it stays green far longer than raw and unlocks micronutrients.
+4. Sauté the carrots in neutral oil with a teaspoon of sesame oil for aroma (the neutral oil raises the smoke point).
+5. **The meat goes into the same pan** — break it up so the moisture can leave, then soy, garlic, ginger and the sugar to caramelise a little.
+6. Season the veg with salt and sesame oil; assemble rice → vegetables → meat → fried egg → gochujang, sesame oil, sesame seeds.
+7. **Fridge:** namul and meat 3–4 days; cook or reheat rice as needed. **Freeze:** the blanched veg and the meat freeze well (1–3 months) — she says the blanched veg "reheat incredibly well if frozen". Freeze in portions; do not freeze the fried egg.
+
+**For your week:** make it with chicken or turkey mince (or tofu) — that is the only change needed to take the beef out, and it adds protein. The veg components also double as side dishes for the rest of the week.
+
+## The mixed-grain rice base
+
+**Start at 80% white rice and 20% mixed grain, and increase it as you go** — her point is that the gut needs to warm up to the fibre. The quantities: 2 cups white rice, ¼ cup each black rice (the purple colour), pearl barley (the texture), millet (clumps and micronutrients), and a bean — black soybeans, or chickpeas, peas, kidney beans.
+
+1. Rinse 5–6 times, then **soak 30 minutes** (evenly plump grains).
+2. **Cook the beans first** — soaked beans simmered in fresh water for about 30 minutes until soft — then add them to the rice. Undercooked beans are the "crunchy and gassy" failure she warns about. Cook a batch and freeze the rest; add a handful from the freezer.
+3. **Water: 1 : 1.1, dry mix to water** in a rice cooker (1 : 1.4 if you forgot to soak — the result is less fluffy). A rice cooker is her top choice; the Instant Pot method on the [[Recipes/Bases and components/100 Banchan|100 Banchan page]] uses less water (1 : 0.9) because the pressure keeps the steam in.
+4. Fluff with a wet spatula. **Leave the lid ajar for 10–15 minutes** so the steam escapes, then cover and refrigerate: 4 days, or portion and freeze (1 month). Reheat 90 seconds covered with a splash of water.
+
+## Every dish — a veg and a non-veg swap
+
+| Dish | As written | Non-veg swap (no red meat) | Veg swap |
 |---|---|---|---|
-| **Namul** | blanch → cold shock → squeeze dry → dress | kongnamul (soybean sprouts), spinach, napa cabbage with doenjang | 3–4 days |
-| **Muchim** | raw, salted, dressed | oi muchim (cucumber), musaengchae (shredded radish), broccoli with cho-gochujang | 1–2 days |
-| **Bokkeum** | quick stir-fry | onion, carrot, zucchini, shiitake, enoki, potato namul | 3–4 days |
-| **Jorim** | braise down to a glaze | gamja jorim (potato), dubu jorim (tofu), jangjorim (beef and egg) | 5–7 days; jangjorim a week or more |
-| **Jangajji** | soy-vinegar pickle | onion, leek, garlic, lotus root, shiitake, tomato, perilla leaf | weeks to months |
-| **Kimchi** | ferment | kkakdugi (cubed radish), dongchimi (water radish), quick kimchi of chives, green onion, leek | weeks to months |
+| **Bibimbap** | ground beef 80 g | chicken or turkey mince 80 g — same seasoning; or chopped prawns | firm tofu 150 g, crumbled and pan-fried; or 30 g dry soya chunks |
+| **Hwedupbap** | cured raw salmon 125 g | salmon (as is), or cooked cold prawns if you would rather not eat raw fish | firm tofu cubes, marinated in soy, sesame oil, vinegar and gochugaru — same bowl, no fish |
+| **Dak galbi** | chicken thigh 250 g | chicken thigh is already the non-veg baseline; turkey thigh also works | firm tofu 200 g, added for the last 5 minutes; or 60 g dry soya chunks |
+| **Salmon "sot bap"** | salmon 150 g | salmon, trout or mackerel fillet; chicken thigh also works | a slab of firm tofu or king oyster mushrooms, pan-fried the same way |
+| **Cabbage rolls** | thin-sliced beef 100 g | chicken or turkey strips, 100 g | firm tofu 150 g cut into fingers; or a mushroom-only filling with an egg on the side (mushrooms alone are 190 kcal and 14 g protein) |
+| **Doenjang guk** | fish sauce 2 tbsp | fish sauce as is; add clams or prawns if you want | swap the fish sauce for soy sauce or a piece of kombu; add tofu cubes |
 
-**The five seasonings that make all of it** — learn these and the recipes become optional:
+**The method wherever the swap is tofu:** press it, cut it into the same shape as the meat it replaces, and pan-fry or bake it until golden — tofu added wet to a bibimbap or a cabbage roll will water the dish out. The seasoning quantities stay the same; add an extra tablespoon of soy if the tofu tastes flat.
 
-- **Namul:** sesame oil + garlic + salt + sesame seeds.
-- **Muchim:** gochugaru + garlic + sugar + vinegar, then sesame oil.
-- **Jangajji liquid:** equal parts **soy : vinegar : sugar : water**. For the crisp pickles — garlic, lotus root — go half vinegar, half liquid.
-- **Quick kimchi paste:** gochugaru + fish sauce + salted shrimp + garlic + sugar.
-- **Cho-gochujang:** equal parts gochujang, vinegar and sugar.
+**Dishes that need no swap at all:** hwedupbap (fish), dak galbi (chicken), salmon pot rice (fish) — the only red meat in the whole prep is the bibimbap's beef and the cabbage rolls' beef.
 
-## Fridge life — the table that decides your batch
+## The rest of the five — the short builds
 
-| Family | Fridge | Note |
-|---|---|---|
-| Raw dressed salad (muchim) | 1–2 days | salt draws water out; it weeps and goes limp — make it on the day, not in the batch |
-| Blanched namul | 3–4 days | squeeze hard before dressing or it waters the bowl |
-| Bokkeum (stir-fried) | 3–4 days | |
-| Jorim (braised) | 5–7 days | jangjorim is the original make-ahead and keeps a week or more |
-| Jangajji (pickle) | weeks–months | the liquid is the preservative: salt, vinegar, sugar |
-| Kimchi | weeks–months | gets sourer over time; dongchimi improves |
-
-- **Kkakdugi** — salt the cubed radish with sugar for 30 minutes, drain, dress, then **1–2 days at room temperature** before the fridge. **Dongchimi** — 2 days at room temperature, no sugar, then fridge. Both are a day-ahead job.
-- **Dry-toasted anchovies (myeolchi muchim) crisp only once they are completely cold.** Bag them warm and they are fishy and soft.
-
-## The batch hour — six banchan, one pot and one jar
-
-1. **Start the ferment the day before** if you want kkakdugi: radish + salt and sugar 30 minutes, drain, dress, leave out a day.
-2. **One pot of water, three namul.** Soybean sprouts 5 minutes → napa cabbage 1 minute → **spinach last, 30 seconds** — spinach turns the water green and colours everything after it.
-3. **The pickle jar.** Heat soy : vinegar : sugar : water 1:1:1:1, pour hot over quartered onions and a garlic bulb, lid on, fridge.
-4. **One hot pan, dry.** Toast the dried anchovies, add a splash of oil, soy and sugar, and leave them to cool uncovered.
-5. **Dress each in its own bowl** — sesame oil, garlic, salt, sesame seeds. One mixing bowl and everything ends up tasting of the last thing.
-6. **Make the raw muchim on the day** (cucumber, radish). Two minutes, and it does not keep.
-
-## The grain base — rice and barley in the Instant Pot
-
-The base under the banchan: **200 g basmati + 100 g pearl barley, dry**. A pressure cooker is the right tool here because on the hob the barley and the rice finish at different times (barley still chalky while the rice is soft).
-
-- **Water: 1 : 0.9, dry mix to water by volume** — less than the hob, because pressure keeps the steam in. That is Kimchimari's Instant Pot rule for Korean multigrain rice. 300 g dry is ~1.6 cups, so **about 1.4 cups / 340 ml** of water.
-- **HIGH pressure 18 minutes, then quick-release.** Do not let it natural-release — rice left sitting in the pot goes wet and mushy.
-- **Barley-heavy mixes** (half or more) take 2–3 minutes more pressure and a splash more water. Under-watered is the only failure that ruins the batch.
-- **Yield ~830 g cooked** from 300 g dry — 4 bowls of ~210 g or 5 of ~165 g. **Fridge 3–4 days**, or portion and freeze; reheat 90 s covered with a splash of water, 2 min from frozen.
-- **What it scores:** the batch is **1,048 kcal, 27 g protein, 17.6 g fibre — ratio 2.6**; a 60 g dry bowl is 210 kcal, 5.4 g protein, 3.5 g fibre. A **fibre and volume base, not a protein food** — which is why the banchan beside it and the main over it have to carry the protein.
-
-## What the plate actually scores
-
-Worked example — a banchan dinner: grain base at 75 g dry · kongnamul 100 g · spinach namul 100 g · tofu kimchi (200 g tofu, 100 g kimchi) · 50 g jarred kimchi.
-
-| Build | kcal | Protein | Fibre | Ratio |
-|---|--:|--:|--:|--:|
-| As built | 696 | 43.6 g | ~10 g | **6.3** |
-| Grain cut to 60 g dry, and the two namul dressed with ½ tsp oil each | 708 | 53.0 g | ~9 g | **7.5** |
-
-- **The grain is the drag; the teaspoon of oil is the surprise.** Spinach namul is 23 kcal and a ratio of 13.0 on its own — one teaspoon of sesame oil takes it to 63 kcal and **4.8**. The dressing outweighs the vegetable, so halve the oil and let sesame seeds carry the aroma.
-- **Four banchan are protein worth counting:** soybean sprouts (10.5 g protein per 100 kcal), tofu (12.0), spinach (13.0, and a 23 kcal mouthful), whole egg (8.8). The rest — cucumber 4.4, radish 3.3 — are volume and crunch.
-- **A two-egg gyeran mari** with a teaspoon of oil and 30 g carrot is ~196 kcal, 13 g protein, **6.6** — the one banchan that is a protein dish, and still not a 7.4 plate alone.
-- **Salt is where the shelf adds up.** Fish sauce, salted shrimp (saeujeot), soy and gochujang all carry it: one teaspoon of soy is **0.8 g salt**, and 50 g of shop kimchi is **0.7–2.4 g** depending on the brand — read the label. Salt the namul lightly and let the pickles provide the salt.
-
-## Banchan, ichiju-sansai and thali — three small-dish systems
-
-What makes banchan work is not Korean — it is the same mechanism as the Japanese tray and the Indian thali: **many small vessels, all on the table at once**, which lowers intake without any counting. The [[Nutrition/Ichiju-sansai — the tray, the bowls, and what goes in each|ichiju-sansai tray]] is one soup, one main and two sides in fixed vessels; the [[Nutrition/Soya - the bad boy on the block|Indian thali plate]] is dal, a vegetable, curd and pickle in small bowls, and its protein comes from pulses and dairy.
-
-| | Korean banchan table | Japanese ichiju-sansai | Indian thali |
-|---|---|---|---|
-| On the table | rice + soup or stew + a main + 3–6 cold sides | rice + soup + 1 main + 2 sides + pickles | roti or rice + dal, sabzi, curd, pickle |
-| When it is made | **ahead; kept in the fridge and refilled** | each dish to order | each dish to order, one sitting |
-| Served | cold or room temperature | warm or room temperature | hot |
-| What preserves it | fermentation and pickling | dashi, soy, mirin, miso | tadka spices, pulses, dairy |
-| Where the protein is | the main, plus tofu, egg, soybean sprouts | the main (fish, meat, tofu, egg) | pulses and dairy — enough below the floor, short above it |
-
-- **The practical difference is keeping.** Only the Korean shelf is built to be cooked once and spooned out for a week; the tray and the thali are assembled fresh per meal. For a batch-cooked week, banchan is the one that fits.
-- **The protein ceiling is the same conversation in all three.** The traditional ichiju-sansai tray lands at **5.9**; the Indian vegetarian plate clears the adequacy floor and fails at a high target; a banchan plate with a full grain bowl lands **6.3**. In each of them the small dishes are vegetables — a 7.4 plate needs a main built for it.
-
-## Make or buy
-
-- **Buy:** a good jar of kimchi (the one banchan nobody batches at home without a second fridge), gochugaru, fish sauce, toasted sesame oil, sesame seeds, gochujang.
-- **Make:** jangajji (one jar lasts months), the namul, the anchovies, the tofu dishes.
-- **Gochugaru is the ingredient worth buying well** — it is the colour and the fruit of most of this shelf, and stale flakes taste of dust.
+- **Hwedupbap (4).** Cure 1,200 g salmon in 3 tbsp salt + 2 tbsp sugar for 1 hour, rinse, cube, and freeze in 125 g portions; thaw one overnight in the fridge. Vegetables: salad greens, red cabbage, carrot, onion (soaked 10 min in water so it bites less), pickled radish (danmuji), wakame rehydrated in cold water for a few minutes. Half the pickled radish is dressed with gochugaru, sesame seeds and sesame oil. **Cho-gochujang: equal parts gochujang, vinegar and sugar**, garlic, sesame seeds. A vacuum container keeps the veg up to a week; otherwise put a paper towel under it.
+- **Dak galbi (5).** Chicken thighs 1 kg, sweet potato 500 g (skin on), rice cakes 500 g, leek 200 g, cabbage 600 g, onion 300 g, lettuce 200 g. **Sauce: ½ cup each gochujang, soy, gochugaru and rice malt syrup**, ¼ cup garlic, 1 tbsp rice wine vinegar. Leek and sweet potato first, then the chicken, onion and cabbage; ~15 minutes, the vegetables give the liquid — no water added. Rice cakes go in for the last stretch; lettuce wraps on the side.
+- **Salmon "sot bap" (4).** Blanch green beans 400 g and warm through rice (50 g dry per serving). **Cut a circle of baking paper and lay it in a cold, oiled stainless-steel pan**, then the salmon — it does not stick and you can bring the heat up gently. Sauce: scallion bottoms, soy, rice vinegar, ginger, sesame seeds, sesame oil, a little sweetener. Finish with citrus; a slice of tamagoyaki on the side is her add.
+- **Cabbage rolls (4 × 4 rolls).** Napa leaves 16, bean sprouts 500 g, enoki 600 g, thin-sliced beef 400 g. Bean-sprout bed, mushroom, meat, roll; **cover with a splash of water and microwave 4–8 minutes** (depends on the wattage). Dipping sauce: ¼ cup soy, ¼ cup rice vinegar, ½ cup water, 2 tbsp sweetener. **Steam them before storing — cooked it lasts longer and freezes "incredibly well".**
+- **Doenjang guk (4).** 1 L water + ¼ cup doenjang, brought to a boil (unlike miso, boiling is fine and takes the edge off the funk); add napa cabbage 200 g, 2 tbsp fish sauce, red chilli. Half the work is the leftover cabbage from the rolls.
 
 ## Where the video is loose
 
-- **A catalogue, not a method.** 100 dishes in 53 minutes cannot carry quantities; they live on her site.
-- **Sugar hides in the pickles.** The cucumber pickle takes a can of Sprite, the braises take sugar and syrup — leave them out, the salt and vinegar do the work.
-- **Fried jeon is the best-looking section and the worst for a waist** — a Saturday dish, not a prep one.
+- **The "cure" does not cook the salmon.** Salt and sugar for an hour tightens the flesh; it is still raw fish. Buy fish sold as sushi-grade, or freeze it to the supplier's instruction (the domestic standard is a week at −20 °C) before you cure it — and skip raw fish altogether if you are pregnant or immunosuppressed.
+- **The sauces carry the sugar.** Cho-gochujang is equal parts sugar, and the dak galbi sauce has ½ cup of syrup — roughly 15–20 g of sugar a serving. Use less syrup, or half the sauce, and let gochugaru and vinegar carry the heat.
+- **"Gut health" is a general claim here, not a measured outcome.** The fibre and the variety are real; the microbiome specifics are not something a video can show. "Good poop = good life" is a slogan, not a finding.
+- **Per-serving numbers are absent from the video.** Everything in the table above is my arithmetic on her quantities.
 
 ## Related
 
-- [[Nutrition/Ichiju-sansai — the tray, the bowls, and what goes in each]] — the Japanese version of the same table, worked to the numbers
-- [[Nutrition/Soya - the bad boy on the block]] — "The Indian plate, measured": where the thali's protein ceiling is argued
+- [[Recipes/Bases and components/100 Banchan]] — the 100-dish catalogue behind this prep: five techniques, keeping times, the Instant Pot grain base
+- [[Nutrition/Ichiju-sansai — the tray, the bowls, and what goes in each]] — the Japanese version of the same "many small dishes" formula
 - [[Recipes/Bases and components/index|Bases and components]] — the rest of the shelf this note sits on
