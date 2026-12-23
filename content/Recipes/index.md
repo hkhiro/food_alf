@@ -97,7 +97,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 - 5. Poke dressing
 - [[Recipes/Bowls/Bibimbap — tofu and mushroom, six portions]]
 - [[Recipes/Bowls/Five bean tuna mayo bowl — one tin, ten minutes]]
-- Red salmon, bean and mayo-yoghurt bowl — one tin, ten minutes — the Sainsbury's sockeye tin, panel read off the label: whole tin (170 g drained) in one bowl **514 kcal / 49.0 g protein / 6.1 g fibre / 0.64 g salt / ratio 9.5**; split two ways 385 / 31.3 / 8.1 (add 2 eggs); label's "serves 2" is net weight, water included
+- Red salmon, bean and mayo-yoghurt bowl — one tin, ten minutes — the Sainsbury's sockeye tin, panel read off the label: whole tin (170 g drained) in one bowl **514 kcal / 49.0 g protein / 6.1 g fibre / 0.64 g salt / ratio 9.5**; split two ways 385 / 31.3 / 8.1; second build scrambled egg + beans + salmon on toast 585 / 45.5 / 7.8; label's "serves 2" is net weight, water included
 - [[Recipes/Bowls/Noodle jars — Dr Rupy's five-element formula]]
 - [[Recipes/Bowls/Poke and Buddha bowl plan — batch prep]]
 - [[Recipes/Bowls/The target yoghurt granola bowl]]

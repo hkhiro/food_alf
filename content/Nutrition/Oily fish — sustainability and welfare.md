@@ -55,7 +55,7 @@ Eat it as a Saturday breakfast, not as a protein staple. Same for smoked mackere
 | Tin | Per 100 g | Why it earns a place |
 |---|---|---|
 | **Pink salmon** | 129 kcal · 22.4 g protein · 3.5 g fat · 1.0 g salt | Wild Alaska, MSC. **Best protein per calorie in the cupboard.** Skin and bones in = calcium. |
-| **Red (sockeye) salmon** | 153 kcal · 20 g protein · 7.1 g fat · 1.0 g salt | Same fishery, richer and more omega-3. Worth the extra pound. |
+| **Red (sockeye) salmon** | 153 kcal · 20 g protein · 7.1 g fat · 1.0 g salt | Same fishery, richer, **same omega-3 as pink** (Sainsbury's tins: 2.0 vs 1.9 g/100 g); no-added-salt tin is 0.13 g salt. Pays for taste and salt, not omega-3. |
 | **Sardines / pilchards in tomato** | 132 kcal · 13.2 g protein · 6.9 g fat · 1.0 g salt | Cornish, MSC, green. Bones give calcium; check for added sugar in the sauce. |
 | **Mackerel in sunflower oil** | ~250 kcal · 19 g protein · high salt | Red-rated fish. Skip it. |
 
@@ -79,7 +79,7 @@ Eat it as a Saturday breakfast, not as a protein staple. Same for smoked mackere
 | **Frozen wild fillets** | 4 Wild Pink Salmon Fillets | Iceland | 400 g · £4.50 | **£1.13** | Wild, MSC, no pen and no lice. The best *frozen* salmon on any shelf. |
 | **Tinned pink — small tin** | Wild Pacific Pink Salmon | Sainsbury's | 212 g · £2.40 | **£1.13** | Same fishery, half the size, same price per gram. |
 | **Tinned pink — the brand premium** | Wild Pacific Pink Salmon MSC | John West | 213 g · £3.50 | **£1.64** | Identical fish, 45% more. This is what the logo costs. |
-| **Tinned red** | Wild Pacific Red Salmon | Sainsbury's | 212 g · £4.25 | **£2.00** | Sockeye: richer, roughly double the omega-3, double the price. A once-a-week tin, not the staple. |
+| **Tinned red** | Wild Pacific Red Salmon, no added salt | Sainsbury's | 212 g · £3.95 | **£1.86** | Sockeye: richer, same omega-3 as pink (2.0 vs 1.9 g/100 g), 65% dearer, but 0.13 g salt vs 0.84. Pays off only if tasted on its own, or you are cutting salt. |
 | **Fresh farmed, certified** | 6 × Boneless Scottish Salmon Fillets (**ASC**) | Sainsbury's | 720 g · £15.00 | **£2.08** | Farmed, ASC named on the pack. Six portions, freezer-ready — the only reason to pay this is texture. |
 
 **On the Lidl frozen fillets you bought.** That is the right shape of buy: portioned, frozen, nothing wasted, so salmon stays a weekly habit instead of a treat that goes off. Lidl GB states that **its fresh, ready-to-eat and frozen farmed salmon lines are certified to Global G.A.P. *or* RSPCA Assured** (corporate policy, November 2026) — and those are not the same badge. **Global G.A.P. is a farming standard, not a welfare scheme.** Prefer the pack that carries RSPCA Assured; if it carries Global G.A.P. only, it is a legal, certified, farmed fish, and it is not a welfare claim. Trolley does not carry Lidl prices, so check the ticket for the number.

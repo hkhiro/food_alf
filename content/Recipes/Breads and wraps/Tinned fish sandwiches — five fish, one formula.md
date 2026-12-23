@@ -46,7 +46,7 @@ As the sandwich above, 110 g drained:
 |---|---|--:|--:|---|
 | **Tuna, spring water** | 109 · 24.9 P | 461 · 43.7 | **9.5** | the reference build |
 | **Salmon, pink** | 131 · 20.4 P | 485 · 38.7 | **8.0** | better still with no mayo — below |
-| **Salmon, red** | 151 · 20.4 P | 507 · 38.7 | 7.6 | same protein, 2× omega-3, £2 dearer |
+| **Salmon, red** | 151 · 20.4 P | 507 · 38.7 | 7.6 | same protein, same omega-3 as pink, £1.55 dearer |
 | **Sardines, tomato** | 146 · 19.2 P* | 502 · 37.4 | 7.5 | the sauce is the dressing; 10 g mayo is enough |
 | **Mackerel, tomato** | 121 · 16.0 P* | 474 · 33.9 | 7.2 | mash it as a pâté rather than slice it |
 | **Pilchards, tomato** | 140 · 17.0 P† | 495 · 35.0 | 7.1 | one slice of toast, not a sandwich |
@@ -57,7 +57,7 @@ As the sandwich above, 110 g drained:
 
 ## Salmon — the one that needs no mayo
 
-Pink (131 kcal · 20.4 P · 5.4 g fat) and red (151 · 20.4 · 7.8) carry **identical protein**. Red is sockeye — firmer, deeper colour, **twice the omega-3**, £2 a tin more. **Pink for the sandwich:** the red's texture is invisible under bread and yoghurt, and 110 g of pink already gives 0.55 g of omega-3, double the daily heart target. **Red when the fish is the dish** — flaked over beans, or on one slice of toast with lemon.
+Pink (131 kcal · 20.4 P · 5.4 g fat) and red (151 · 20.4 · 7.8) carry **identical protein**. Red is sockeye — firmer, deeper colour, £1.55 a tin more. **The omega-3 is not the difference:** the Sainsbury's tins read 1.9 g/100 g for pink and 2.0 g for the red (red has more EPA, 500 vs 350 mg); 110 g of pink gives ~2.1 g of omega-3, eight times the 250 mg daily target. **Pink for the sandwich:** the red's texture is invisible under bread and yoghurt. Red only earns the money where the fish is tasted — a slice of toast with lemon, a warm pan, no mayo; in a cold bean-and-yoghurt bowl it was judged **indifferent** (23 Dec 2026) and the no-added-salt tin (0.13 vs 0.84 g salt/100 g) is its one clear edge.
 
 **The build:** 2 slices + 110 g pink, pressed in a sieve + 80 g 0% Greek + lemon, black pepper, dill.
 **396 kcal · 40.5 g protein · ratio 10.2 · 8.3 g fat · 1.9 g salt.** No mayo — at 5.4 g fat the fish carries its own. If you want it, 5 g is the ceiling. Keep the skin and bones; they vanish in the mash.
