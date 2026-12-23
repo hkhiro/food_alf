@@ -7,7 +7,7 @@ tags:
   - kitchen
   - reference
 date: 2026-11-21
-updated: 2026-11-24
+updated: 2026-12-23
 status: active
 owner: alf-health
 public: true
@@ -121,6 +121,29 @@ So it is not a "we replace it when it stops being non-stick" guarantee. The two 
 - Their own support pages call the coating "ceramic", while the UK shop still headlines "forever chemical–free". The marketing and the support documents are not reading off the same script — which is an argument for trusting the warranty terms over the slogans.
 
 **My assessment (Alf):** buy **one**, at 25 cm, and only if what you want is a pan that sears like stainless and releases like non-stick without you learning technique. You are paying for convenience and looks — not safety (stainless and iron win there) and not coating durability (ceramic valleys are the soft spot). At £149 it costs roughly the same as a Tramontina tri-ply *plus* a good non-stick pan. Buy the set and you have spent £500+ to avoid learning stainless steel, which is the skill you said you wanted — that is the wrong trade. Use it as the bridge pan while you learn heat, then let the stainless and carbon steel take over.
+
+## Tower Geo-Clad 28 cm — the £19 version of the same idea (evaluated 23 Dec 2026)
+
+Hiro's link: [Tower Geo-Clad 28cm Hybrid Frying Pan, T900363](https://amzn.eu/d/00Fx2V4C) (Amazon ASIN B0HD95P14V).
+
+**What it is:** Tower's hybrid pan — tri-ply body (stainless / aluminium core / stainless), laser-etched steel hexagons with a ceramic **CeramiShield** coating in the valleys. 28 cm, 1.14 kg, all hobs incl. induction, oven-safe to 280 °C, metal-utensil-safe (maker claim), made in China. **Amazon £18.75** (25% off £25, 4.6★ from 29 ratings, 3 left in stock on 23 Dec 2026); £25–29 at other retailers. Tower's Ti-Clad is the titanium-infused sibling at £31.
+
+**Why it beats the HexClad above:**
+- Same hybrid idea — steel peaks sear, ceramic valleys release — for about **one-eighth of the price** (£18.75 vs £149).
+- The coating sits on **stainless steel** (the tri-ply top layer), not on aluminium. So when the coating dies, you are cooking on an etched steel pan — not on bare aluminium, the failure mode of a cheap coated-aluminium "ceramic" pan. That is the real health advantage over a £25 PTFE/aluminium pan.
+
+**What the "25-year guarantee" actually is:**
+- **25 years = structure only** (body, base, bonded layers, handle). **The non-stick coating is covered 5 years**, and only for manufacturing defects.
+- **Register within 28 days** at towerhousewares.co.uk or you only have the standard 1 year.
+- Excludes normal wear, overheating, wrong cleaning, misuse, accidental damage.
+- Claims go to **Tower customer service, not Amazon** — Amazon's part is the 30-day return window. The number on the box is not coating life.
+
+**Caveats:**
+- Ceramic non-stick loses its release faster than PTFE, and there is no independent wear data on hybrid pans. Reviews are all since Oct 2026 — too new to judge.
+- Reviews agree: not as slick as a fresh Teflon, needs a little more butter/oil; follow the instructions and don't use high heat.
+- Care: hand-wash, soft sponge (dishwasher-safe, but hand washing is recommended to keep the coating), never preheat empty, fat in first, medium heat.
+
+**My assessment (Alf):** buy it — at £18.75 there is barely a decision. It fills the 28 cm frying-pan / non-stick slot, answers the missus's non-stick request without a £149 HexClad or a permanent PTFE fixture, and is a better-made version of the "cheap non-stick consumable" the minimum set calls for. It does **not** replace the three pans: the carbon steel still does high heat and the wok. Treat the guarantee as marketing, the pan as a £19 consumable that should give 2–5 years, and **register it the day it arrives**.
 
 ## Stainless Steel
 
@@ -249,6 +272,8 @@ EFSA set a tolerable weekly intake of **1 mg per kg of body weight** and conclud
 - HexClad, *Science* (TerraBond coating description) — https://hexclad.com/pages/hexclad-science (accessed 24 Nov 2026)
 - HexClad UK, *Pans* (prices) — https://hexclad.co.uk/collections/pans (accessed 24 Nov 2026)
 - *Cliburn v. One Source to Market, LLC d/b/a Hexclad Cookware, Inc.*, class settlement, $2.5m, claim deadline 14 Nov 2025 — https://hexcladsettlement.com/
+- Tower, *Geo-Clad 28cm Hybrid Frying Pan* — https://towerhousewares.co.uk/frying-pans/geo-clad-28cm-hybrid-frying-pan (accessed 23 Dec 2026)
+- Tower Support, *What does the Tower Ti-Clad and Geo-Clad guarantee cover?* — https://support.towerhousewares.co.uk/hc/en-gb/articles/40698017986962 (accessed 23 Dec 2026); *Hybrid Cookware* — https://towerhousewares.co.uk/pages/hybrid-cookware
 - Tramontina UK and de Buyer UK product pages, for the price benchmarks above (accessed 24 Nov 2026).
 
 ## Videos
@@ -262,5 +287,6 @@ Least useful to most useful is not the order — this is simply where the video 
 
 ## Revision notes
 
+- 23 Dec 2026 — Tower Geo-Clad 28 cm hybrid evaluated (Hiro's Amazon link): the cheap version of the HexClad idea — ceramic valleys on a tri-ply stainless body, £18.75 on Amazon; the 25-year guarantee is structural only, coating 5 years, register within 28 days. Verdict: buy as the bridge pan.
 - 25 Nov 2026 — The cards consolidated into one three-page A4 document (`cookware-cheat-sheet-a4.pdf`): stainless, carbon steel, non-stick. The separate non-stick sheet is gone. The stainless section was rebuilt — Prep/Cooking/Cleaning Do and Don't lists, the four-band water test with the dial-mapping routine, and the oil table with amounts (1 tbsp on 29 cm, 2 tsp on 22 cm, 2–3× non-stick). Linked at the top of the page.
 - 24 Nov 2026 — Restructured for pragmatism at Bob's request: the minimum set, the beginner-to-intermediate path, a rationalisation rule, and the non-stick seasoning/use/cleaning discipline now lead the page. HexClad added as its own section, including its warranty exclusions, the 2025 class settlement, and the shift from a PTFE to a ceramic (TerraBond) valley coating. Video summaries moved to the foot of the page. The safety chemistry and the sources are unchanged in substance.
