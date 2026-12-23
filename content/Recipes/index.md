@@ -97,6 +97,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 - 5. Poke dressing
 - [[Recipes/Bowls/Bibimbap — tofu and mushroom, six portions]]
 - [[Recipes/Bowls/Five bean tuna mayo bowl — one tin, ten minutes]]
+- Red salmon, bean and mayo-yoghurt bowl — one tin, ten minutes — the red tin, checked against the chat's numbers: whole tin in one bowl **467 kcal / 42.2 g protein / 6.1 g fibre / ratio 9.0**; split two ways 362 / 27.9 / 7.7 (add 2 eggs); tin is 28.6 g protein, not 35–40
 - [[Recipes/Bowls/Noodle jars — Dr Rupy's five-element formula]]
 - [[Recipes/Bowls/Poke and Buddha bowl plan — batch prep]]
 - [[Recipes/Bowls/The target yoghurt granola bowl]]

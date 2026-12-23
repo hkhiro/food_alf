@@ -26,6 +26,7 @@ modified: 2026-12-21
 - [[Recipes/Bowls/Keema Rice Bowl]]
 - [[Recipes/Bowls/Noodle jars — Dr Rupy's five-element formula]]
 - [[Recipes/Bowls/Poke and Buddha bowl plan — batch prep]]
+- Red salmon, bean and mayo-yoghurt bowl — one tin, ten minutes
 - [[Recipes/Bowls/Soya Chunk Poke]]
 - [[Recipes/Bowls/The target yoghurt granola bowl]]
 - [[Recipes/Bowls/Tinned fish lunches — five builds and the experiment plan]]
