@@ -18,7 +18,7 @@ source: Bob's ask, 2026-10-29 — he has dates and walnuts and wants something a
 # Protein desserts — after a meal
 
 > Something sweet that earns its place. Every dessert here is scored on **protein and fibre per 100 kcal**, so a slice of cake competes fairly with a pot of yoghurt — and the bakes that fit how he actually eats come out on top: **carrot cake, 178 kcal / 10.1 g protein a slice**.
-> Related: [[Nutrition/Dinner]], [[Recipes/Bases and components/Skyr sauces]], [[Recipes/Desserts/Carrot cake — protein version]], [[Nutrition/volume-foods]]
+> Related: [[Nutrition/Dinner]], [[Recipes/Bases and components/Skyr sauces]], [[Recipes/Desserts/Carrot cake — protein version]], [[Nutrition/Concepts/volume-foods]]
 
 ## What his actual dessert is
 

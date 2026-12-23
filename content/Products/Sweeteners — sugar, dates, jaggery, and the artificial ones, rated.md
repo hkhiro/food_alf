@@ -129,6 +129,6 @@ Yes, date powder works — with three caveats.
 
 ---
 
-**Related:** Protein targets — keeping it real · [[Nutrition/Metabolic flexibility — what it is, whether you have it, and what moves it]] · 261111 Supplements — what Dr Rupy recommends and what he skips · [[Recipes/Desserts/Dessert Date with walnuts]] · [[Recipes/Desserts/Carrot cake — protein version]]
+**Related:** Protein targets — keeping it real · [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] · 261111 Supplements — what Dr Rupy recommends and what he skips · [[Recipes/Desserts/Dessert Date with walnuts]] · [[Recipes/Desserts/Carrot cake — protein version]]
 
 *General information, not medical advice.*

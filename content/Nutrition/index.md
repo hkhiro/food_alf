@@ -3,7 +3,7 @@ tags: [food, nutrition, index]
 status: active
 owner: alf-health
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-23
 public: true
 ---
 
@@ -16,17 +16,23 @@ The measuring stick throughout is **protein per 100 kcal**.
 ## Start here
 
 - Protein targets — keeping it real — how much protein, why the 120 g figure is wrong for most people, and what it looks like spread across the day
-- [[Nutrition/The 1-2-3-4-5 plate — a prompt to remember it]] — the numbers as a plate you can build anywhere
-- [[Nutrition/Metabolic flexibility — what it is, whether you have it, and what moves it]] — the switch between burning fat and handling glucose, and what actually stiffens it
 - [[Nutrition/261027 10 ways to eat more protein — Autumn Bates]] — ten practical swaps, graded
 - Standing Principals for Diet — **the rulebook**: the numbers, the food principles, the three tests, effort tiers, the window and the repair rules
 
+## Concepts — the ideas, and where the evidence stops
+
+Start at [[Nutrition/Concepts/index|Concepts]]. Each page: what the concept claims, what holds up in 2026, and what nobody has measured yet.
+
+- [[Nutrition/Concepts/Satiety — what is known, what is not, and what to do]] — fullness, the two-hour measurement problem, and the levers that hold
+- [[Nutrition/Concepts/Calorie counting — a tool, not a test]] — when the number teaches you and when it starts ruling you
+- [[Nutrition/Concepts/volume-foods]] — energy density: the best-evidenced lever on the plate
+- [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — fuel switching and the tests that answer it
+- [[Nutrition/Concepts/The 1-2-3-4-5 plate — a prompt to remember it]] — the numbers as a plate you can build anywhere
+
 ## The rules
 
-- [[Nutrition/volume-foods]] — high-water, high-fibre foods and why they suppress appetite
 - Protein rich plants — where plant protein actually comes from
 - Carbs - Simple and Complex
-- [[Nutrition/Calorie counting — a tool, not a test]]
 - [[Nutrition/Bread, wraps and rice — the label test, worked]]
 - [[Nutrition/Shopping list and pantry — dish as the parent]]
 - Mediterranean pattern — my delta and how to profile my fat
@@ -53,6 +59,7 @@ The measuring stick throughout is **protein per 100 kcal**.
 
 ## Subfolders
 
+- [[Nutrition/Concepts/index|Concepts]] — the concept explainers, collected
 - [[Nutrition/Eating Out/index|Eating Out]] — venues and orders as sold, plus [[Nutrition/Eating Out/Options not taken|Options not taken]]
 - [[Nutrition/Lidl Veggie Fruit boxes/index|Lidl veggie and fruit boxes]] — the £2 box as an exploration log
 

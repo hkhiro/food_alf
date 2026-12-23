@@ -15,7 +15,7 @@ public_url: "https://food.mohinika.com/Nutrition/Lunch"
 # Lunch
 
 > Quick-assembly lunches — the poke-bowl method, using mostly the larder + batch items. Target **40–50 g protein in ~10 min, no real cooking**.
-> Related: [[Recipes/Bowls/Buddha or Poke Bowl]], [[Nutrition/volume-foods]].
+> Related: [[Recipes/Bowls/Buddha or Poke Bowl]], [[Nutrition/Concepts/volume-foods]].
 
 ## Why 40–50 g at lunch
 Breakfast yoghurt bowl already gives ~35 g. Goal is 120–150 g/day → lunch + dinner need to cover ~85–115 g. Split: lunch 40–50 g, dinner 45–55 g.

@@ -1,11 +1,11 @@
 ---
-tags: [health, food, protein, fibre, plate-method, memory, prompt]
+tags: [health, food, protein, fibre, plate-method, memory, prompt, concept]
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-23
 status: active
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Nutrition/The-1-2-3-4-5-plate-%E2%80%94-a-prompt-to-remember-it"
+public_url: "https://food.mohinika.com/Nutrition/Concepts/The-1-2-3-4-5-plate-%E2%80%94-a-prompt-to-remember-it"
 source: >-
   Dominique Ludwig's "1 2 3 4 5 principle" for composing a plate, from her interview with
   Dr Rupy Aujla, The Doctor's Kitchen, 11 Aug 2026 (https://youtu.be/A_kETOxjeWQ). Numbers
@@ -99,4 +99,4 @@ olive and plum, thin olive outline, generous margins, portrait 4:5.
 ## Related
 
 - Protein targets — keeping it real — where 30 g a meal comes from, and why the total matters more than the split
-- [[Nutrition/Metabolic flexibility — what it is, whether you have it, and what moves it]] — what the fibre and the slower carbs are doing underneath
+- [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — what the fibre and the slower carbs are doing underneath
