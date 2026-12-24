@@ -35,12 +35,12 @@ source: >-
 
 | Out | Its protein | What replaces it |
 |---|---|---|
-| **Meat, poultry** — chicken breast 11.5 g per 100 kcal, DIAAS 1.08 | animal-grade | Quorn pieces **16**, soya chunks **15.5**, seitan **16–18** |
-| **Fish, seafood** — mackerel, salmon, prawns | animal-grade, plus EPA/DHA | edamame **9.2** + an algae-oil capsule for the fat (§2) |
-| **Eggs** — 8.8 per 100 kcal, DIAAS 1.13 | animal-grade | tofu **11**, chickpea flour |
-| **Dairy** — milk 1.18, whey isolate 1.09, yoghurt, cheese, casein | the easy route to 40 g a sitting | fortified soya drink **10**, soya yoghurt, tofu |
+| **Meat, poultry** — chicken breast 11.5 g per 100 kcal, DIAAS 1.08 | — | Quorn pieces **16**, soya chunks **15.5**, seitan **16–18** |
+| **Fish, seafood** — mackerel, salmon, prawns | EPA/DHA | edamame **9.2** + an algae-oil capsule for the fat (§2) |
+| **Eggs** — 8.8 per 100 kcal, DIAAS 1.13 | — | tofu **11**, chickpea flour |
+| **Dairy** — milk 1.18, whey isolate 1.09, yoghurt, cheese, casein | the easy 40 g a sitting | fortified soya drink **10**, soya yoghurt, tofu |
 | **Paneer** — about 18 g protein per 100 g | dairy, dense | pressed firm tofu, oiled and browned (tofu **11** per 100 kcal) |
-| **Honey, gelatin, lard, fish sauce, rennet, lanolin D3** | not protein | syrup or dates; pectin or agar; vegetable oil; soy; microbial rennet; lichen D3 |
+| **Honey, gelatin, lard, fish sauce, rennet, lanolin D3** | not protein | syrup or dates; pectin or agar; oil; soy; microbial rennet; lichen D3 |
 
 **In — the families:**
 
@@ -60,7 +60,7 @@ source: >-
 
 ## 2 · The gaps — and what closes each
 
-Ten nutrients and one quality problem — only the last is about the protein itself.
+Ten nutrients and one quality problem.
 
 | Gap | Why it opens | The fix |
 |---|---|---|
@@ -78,9 +78,7 @@ Ten nutrients and one quality problem — only the last is about the protein its
 
 **Transitioning — the order that closes them**
 
-Moving across over weeks rather than overnight costs nothing, if each swap brings its nutrients.
-
-1. **The drink first.** Fortified unsweetened soya drink replaces milk everywhere: 250 ml = 300 mg calcium, 0.95 µg B12, 1.9 µg vitamin D, plus iodine if the carton states it. UK fortification is voluntary — no legal standard (SACN/COT 2025): ~88 % of lines carry calcium, 71 % B12, under half iodine; organic lines usually none. Pick the carton by its numbers.
+1. **The drink first.** Fortified unsweetened soya drink replaces milk everywhere: 250 ml = 300 mg calcium, 0.95 µg B12, 1.9 µg vitamin D, plus iodine if the carton states it. UK fortification is voluntary — no legal standard (SACN/COT 2025): ~88 % of lines carry calcium, 71 % B12, under half iodine; organic lines usually none.
 2. **The anchor next, one meal at a time.** Swap the egg, chicken or fish for 50 g dry soya chunks, 150 g tofu, 100 g tempeh or 100 g Quorn pieces. The meal keeps its ratio, and soya brings the iron and zinc the drink does not.
 3. **The three that are not food, from day one.** 10 µg B12; 250 mg algae EPA+DHA; 150 µg iodine if no carton states it. B12 is stored for years — early is cheap.
 4. **One bowl a week closes the rest in a single plate.**
@@ -96,7 +94,7 @@ Moving across over weeks rather than overnight costs nothing, if each swap bring
 | Fortified soya drink | 250 ml | calcium 300 mg, B12 0.95 µg, vitamin D 1.9 µg |
 | Red pepper or lemon | to taste | vitamin C, for the iron |
 
-Every gap nutrient except B12 and EPA/DHA is on that one plate. Those two stay tablets.
+Every gap nutrient except B12 and EPA/DHA is on that one plate. **Food-only routes:** B12 works if it comes in two or three doses a day — the Vegan Society's line is 3 µg a day from fortified foods: 250 ml fortified soya drink plus 5 g B12-fortified nutritional yeast (2.2 µg) does it; Marmite adds 2 µg per 8 g at 0.86 g salt; 4 g dried nori is a real B12 food. EPA/DHA has no food route: flax, chia, hemp and walnuts are ALA, conversion to DHA is under 1 %, and seaweed carries too little — algae oil is the one thing you cannot eat your way to.
 
 **Costs that are not nutrients**
 
@@ -118,16 +116,14 @@ Every gap nutrient except B12 and EPA/DHA is on that one plate. Those two stay t
 
   Legumes nearly pay for themselves — the right base carbohydrate. Fruit, bread and rice ride on an anchor in the same meal: a placement rule, not a ban.
 - **Every meal needs an anchor** — soya, Quorn, tempeh, tofu, seitan or the powder — because only foods at 10+ g per 100 kcal carry a meal to a high ratio. The vegan day is no tighter on the ratio than a dairy one; it is tighter on the **choice of anchor** — skyr, whey, eggs and fish are gone.
-- **Eating out narrows.** Tofu and bean dishes translate; a vegan burger is a carb-and-salt decision.
-- **Taste.** Unflavoured powder needs berries or cocoa; 0.68 g salt per 30 g scoop.
-- **Cost is not the problem.** 50 g dry soya chunks is 26 g protein for 15p; Quorn and edamame are the priced items.
+- **Eating out, taste, cost.** Tofu and bean dishes translate; a vegan burger is a carb-and-salt decision; unflavoured powder needs berries or cocoa (0.68 g salt per 30 g scoop); 50 g dry soya chunks is 26 g protein for 15p — Quorn and edamame are the priced items.
 - **What you gain:** fibre, potassium, polyphenols, no cholesterol, less saturated fat.
 
 ## 3 · The why — three arguments, not equally good
 
 **Animal farming.** FAO data put the global slaughter of land animals for meat above **80 billion a year** — 83 billion in 2022, mostly chickens. The Sentience Institute estimates **over 90 % of farmed animals live on factory farms** (about 74 % of farmed land animals, virtually all farmed fish). The system, not the exception, is the subject.
 
-- *What it needs:* not every farm cruel, only the industrial system being the default — and it is. "Humane" labels and pasture are the harder case: argued farm by farm.
+- *What it needs:* not every farm cruel — only the system being the default, and it is. "Humane" labels and pasture are the harder case: argued farm by farm.
 - Practical end, in this vault: [[Nutrition/Ethical and sustainable poultry farming]] · [[Nutrition/Oily fish — sustainability and welfare]] · [[Nutrition/Non-oily fish — sustainability and welfare]].
 - **Watch the record yourself:** *Dominion* (2018, Farm Transparency Project, 2 h) — <https://youtu.be/LQRAfJyEsko>. Undercover footage from Australian farms and abattoirs; a hard watch, and the standard reference for what the system looks like.
 
@@ -140,7 +136,7 @@ Every gap nutrient except B12 and EPA/DHA is on that one plate. Those two stay t
 
 **Health.** The weakest, and where claims outrun the data. Mostly observational and confounded. What survives is modest: more plants, more fibre, less processed meat, better saturated fat. At 1.6–1.7 g/kg it is the harder way to eat.
 
-**My read:** the animal case stands on its own; sentientism is why it applies to a chicken and not a potato; health is a bonus, real at the edges and oversold at the centre. The answer to "where do you get your protein" is this page.
+**My read:** the animal case stands on its own; sentientism is why it reaches a chicken and not a potato; health is a bonus, real at the edges and oversold at the centre. The answer to "where do you get your protein" is this page.
 
 ## 4 · What to watch — and what to leave
 
@@ -151,7 +147,7 @@ Every gap nutrient except B12 and EPA/DHA is on that one plate. Those two stay t
 **Further watching**
 
 - *Secrets Of Top VEGAN Athletes* — Natalie Matthews, 2024, 22 min — <https://youtu.be/KJtJSJgqfXs>. Vegan athletes eating tofu, tempeh, seitan, lentil pasta, powder, creatine, vitamin D — sponsored throughout, **inspiration, not evidence**.
-- *You Will Never Look at Your Life in the Same Way Again* — Earthling Ed, 2018, 32 min, 6.1M views — <https://youtu.be/Z3u7hXpOm58>. The animal case as a speech, no footage.
+- *You Will Never Look at Your Life in the Same Way Again* — Earthling Ed, 2018, 32 min, 6.1M views — <https://youtu.be/Z3u7hXpOm58>. The animal case as a speech.
 
 ## 5 · Confidence, in one table
 
@@ -160,20 +156,20 @@ Every gap nutrient except B12 and EPA/DHA is on that one plate. Those two stay t
 | A vegan day can hit 1.6–1.7 g/kg at a high ratio; soya and mycoprotein are near animal-grade | High |
 | B12 must be supplemented or fortified | High — settled |
 | Iodine needs a deliberate source; 250 mg algae EPA+DHA closes the fat gap | Moderate–high / Moderate |
-| Farmed animals number in the tens of billions a year, mostly in industrial systems | High — FAO, Sentience Institute |
+| Tens of billions of farmed animals a year, mostly industrial | High — FAO, Sentience Institute |
 | The tier list's rankings · the athlete video as evidence | Moderate · Low |
 
 ## What would change my mind
 
-- **The crop-deaths argument** — harvesting kills field animals (mice, birds, insects). Contested numbers and unsettled sentience, but it could move the calculus.
-- **If "humane" farming became the default** — the farming argument weakens, the sentientist one does not. That is why both are here.
-- **If the gaps did not close** — if B12, iodine, iron or bone markers moved on a well-built vegan diet, the engineering would need redoing.
+- **Crop deaths** — harvesting kills field animals (mice, birds, insects). Contested numbers, unsettled sentience, but it could move the calculus.
+- **"Humane" farming becoming the default** — weakens the farming case, not the sentientist one. That is why both are here.
+- **Markers that move** — B12, iodine, iron or bone on a well-built vegan diet would send the engineering back to the drawing board.
 
 ## Where this sits
 
-- [[Products/Plant protein — every option, ranked]] — the ranked table and DIAAS data
+- [[Products/Plant protein — every option, ranked]]
 - [[Products/Soya — tofu, tempeh, chunks and milk]] · [[Products/Seitan — what it is, and what to buy]] · [[Products/Quorn mycoprotein — the products worth buying]] · [[Products/TVP ideas — chunks and mince]] · [[Products/Soya protein crisps vs TVP — and what to use instead]]
-- [[Products/Protein powder — the unflavoured vegan 360, evaluated against the bowl]] · [[Products/Yoghurt choice]] — the fortified drink
+- [[Products/Protein powder — the unflavoured vegan 360, evaluated against the bowl]]
 - [[Nutrition/Soya - the bad boy on the block]] · [[Nutrition/Sentience — what the word means, whether it comes in degrees, and where a single cell lands]]
 - [[Nutrition/Ethical and sustainable poultry farming]] · [[Nutrition/Oily fish — sustainability and welfare]] · [[Nutrition/Non-oily fish — sustainability and welfare]]
 - [[Recipes/Bowls/Soya Chunk Poke]] · [[Recipes/Shakes/The veg-day shake — pea, chia and hemp]] · [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots]] · [[Recipes/Traybakes and one-pan/261209 Korma from the bomb — Quorn and chickpeas]]
