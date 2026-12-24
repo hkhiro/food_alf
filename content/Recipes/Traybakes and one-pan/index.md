@@ -47,3 +47,4 @@ modified: 2026-12-21
 - [[Recipes/Traybakes and one-pan/Tray bakes — the Doctor's Kitchen formula (two recipes)]]
 - [[Recipes/Traybakes and one-pan/Turkey meatball, sundried tomato and cannellini bake]]
 - TVP chunks in a sauce — garlic, ginger, whatever veg
+- [[Recipes/Traybakes and one-pan/Vegan lasagne — soya mince, red lentils and tofu ricotta]]

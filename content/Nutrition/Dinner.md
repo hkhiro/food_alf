@@ -57,6 +57,8 @@ Lunch covers 40–50 g, breakfast 35 g → dinner is the last chunk to hit **120
 
 **11. Bibimbap, six portions** — tofu and oyster mushroom roasted on three trays, rice at **40 g dry** a portion, gochujang sauce cut to a third for salt. **562 kcal · 37.7 g protein · 11.3 g fibre · 2.1 g salt · ratio 6.7**; add 100 g of chicken breast and it is **668 kcal · 61.6 g · ratio 9.2**. Freezes in 493 g blocks. Method: [[Recipes/Bowls/Bibimbap — tofu and mushroom, six portions]].
 
+**12. Vegan lasagne — soya mince, red lentils and tofu ricotta** — Jessica in the Kitchen's vegan lasagne rebuilt: tofu ricotta for the mozzarella and ricotta, dried soya mince and red lentils for the plant crumbles, passata for the two jars. **579 kcal · 44.7 g protein · 13.5 g fibre · 1.2 g salt — ratio 7.7** a portion (6 portions, cut 2 × 3). 30 minutes hands-on, 50 in the oven; freezes. Full method: [[Recipes/Traybakes and one-pan/Vegan lasagne — soya mince, red lentils and tofu ricotta]].
+
 **Sai Bhaji + Sindhi Biryani (with TVP chunks)** ≈ **43 g** (biryani 31 + bhaji 12.5), 786 kcal, 23 g fibre — still the highest-fibre plate in the vault, just at midday. Both batch, both freeze, both reheat in minutes. Methods: [[Recipes/Traybakes and one-pan/Sai Bhaji]] and [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks]].
 
 ### Egg white — the arithmetic
