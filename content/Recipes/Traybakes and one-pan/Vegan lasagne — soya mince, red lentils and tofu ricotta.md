@@ -5,6 +5,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Vegan-lasagne-%E2%80%94-soya-mince,-red-lentils-and-tofu-ricotta"
 portion: "1 of 6"
 protein_ratio: 7.7
 source: "Jessica Hylton, 'The Best Vegan Lasagna Recipe', jessicainthekitchen.com, published 5 Jul 2021, read 24 Dec 2026 — sent as the Samsung Food share link https://s.samsungfood.com/5F5Wh . Source as written (12 slices): 16 lasagne sheets, 1½ tbsp olive oil, 1 onion, 5 cloves garlic, 1 large aubergine (14 oz), ¾ tsp salt, 9–12 oz plant crumbles, 42 oz jarred tomato sauce, 2 cups vegan ricotta, 3 cups vegan mozzarella; 350 °F/180 °C, covered 30 min, low broil 3–5 min, rest 10 min. Rebuilt to 6 portions; weights are Alf's. Figures from ingredient-label panels (wholewheat sheets 345 kcal / 13.3 g protein / 9.1 g fibre per 100 g; soya mince 338 / 53.6 / 2.8; firm tofu 106 / 11.3; nutritional yeast 349 / 47 / 20), not lab measurements."
