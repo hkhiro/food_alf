@@ -1,7 +1,7 @@
 ---
 tags: [health, food, nutrition, concepts, index]
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 status: active
 owner: alf-health
 public: true
@@ -16,6 +16,7 @@ The ideas behind the food rules: what each one says, what the evidence supports 
 - [[Nutrition/Concepts/volume-foods]] — energy density, the most reliable lever on the plate
 - [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — fuel switching, the tests, and what actually stiffens it
 - [[Nutrition/Concepts/The 1-2-3-4-5 plate — a prompt to remember it]] — the plate method as a thing you can build anywhere
+- [[Nutrition/Concepts/Veganism — the proteins in and out, the gaps, and the why]] — what comes out, what carries the protein, the gaps and their fixes, and the animal case
 
 ## Related
 
