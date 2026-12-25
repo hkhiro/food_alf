@@ -1,7 +1,7 @@
 ---
 tags: [health, nutrition, vegan, protein, concepts, ethics, evidence, food]
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 status: active
 owner: alf-health
 public: true
@@ -10,7 +10,8 @@ source: >-
   Written 24 Dec 2026 from two videos shared — "High Protein Vegan Foods Tier List (BEST &
   WORST SOURCES)" (Simnett Nutrition, 30 Mar 2024, 22:21, https://youtu.be/2sKc32_KFBQ) and
   "Secrets Of Top VEGAN Athletes" (Natalie Matthews, 14 Oct 2024, 21:40,
-  https://youtu.be/KJtJSJgqfXs, sponsored). Protein per 100 kcal, DIAAS and the leucine
+  https://youtu.be/KJtJSJgqfXs, sponsored). Watching list added 25 Dec 2026: PB with J,
+  "Plant-Based for Beginners" (3 Jan 2026, 19:29, https://youtu.be/mWqWVbhRzTA). Protein per 100 kcal, DIAAS and the leucine
   thresholds: Plant protein — every option, ranked (pack panels read Nov–Dec 2026).
   Fortification figures and the powder label: Yoghurt choice; Protein powder — the
   unflavoured vegan 360, evaluated against the bowl (label 11 Dec 2026). The why: Dominion
@@ -148,6 +149,7 @@ Every gap nutrient except B12 and EPA/DHA is on that one plate. **Food-only rout
 
 - *Secrets Of Top VEGAN Athletes* — Natalie Matthews, 2024, 22 min — <https://youtu.be/KJtJSJgqfXs>. Vegan athletes eating tofu, tempeh, seitan, lentil pasta, powder, creatine, vitamin D — sponsored throughout, **inspiration, not evidence**.
 - *You Will Never Look at Your Life in the Same Way Again* — Earthling Ed, 2018, 32 min, 6.1M views — <https://youtu.be/Z3u7hXpOm58>. The animal case as a speech.
+- *Plant-Based for Beginners: The TRUTH About Protein, Cheese Cravings & Staying Healthy* — PB with J, 3 Jan 2026, 19:29, 8k views — <https://youtu.be/mWqWVbhRzTA>. The beginner FAQ: protein, cheese cravings, cost, eating out, plus a three-step start (one plant meal a day, stock the staples, learn 3–5 go-to meals). **Take:** the non-judgemental framing — one meal at a time, not perfection. **Leave:** "B12 is the only supplement" (this page lists ten gaps), "most meat-eaters are B12-deficient", "the protein takes care of itself", the casomorphin "addiction" and the blue-zones line — and it sells his cookbook and membership throughout.
 
 ## 5 · Confidence, in one table
 
