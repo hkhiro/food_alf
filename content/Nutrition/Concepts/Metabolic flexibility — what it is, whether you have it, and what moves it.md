@@ -188,6 +188,7 @@ That last block is the thing no watch, ring or strap can give you, and it is the
 
 ## Related
 
+- [High intensity in the gym — six options, what counts, how often](https://news.mohinika.com/Lifestyle/Health/261116-High-intensity-in-the-gym-%E2%80%94-six-options,-what-counts,-how-often) — what the intensity argument in §2 looks like in practice
 - Protein targets — keeping it real — the protein and fibre numbers this rests on
 - 261118 Longevity — the five systems, the evidence, and the people selling it — the repair systems this feeds into, graded
 - 260813 Chrononutrition Dinner Timing — why the window is early, not just short
