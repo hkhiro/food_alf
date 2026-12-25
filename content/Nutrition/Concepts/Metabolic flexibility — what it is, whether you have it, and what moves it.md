@@ -1,7 +1,7 @@
 ---
 tags: [health, food, metabolism, metabolic-flexibility, fasting, cold, reference, concept]
 date: 2026-11-15
-updated: 2026-12-23
+updated: 2026-12-25
 status: active
 owner: alf-health
 public: true
@@ -10,23 +10,42 @@ source: >-
   Written from the metabolic-flexibility literature and from Storoschuk's own reviews:
   "Much Ado About Zone 2" (Sports Med 2025) on training intensity, and "Impact of fasting
   on the AMPK and PGC-1α axis in rodent and human skeletal muscle" (Metabolism 2024) on
-  the human-versus-rodent gap. Cold-exposure points from van Marken Lichtenbelt's BAT work
-  and Roberts 2015 on cold water immersion after resistance training.
+  the human-versus-rodent gap. Time-restricted-eating trials: TREAT (Lowe et al., JAMA
+  Intern Med 2020) and Liu et al. (NEJM 2022). Cold-exposure points from van Marken
+  Lichtenbelt's BAT work and Roberts 2015 on cold water immersion after resistance training.
 ---
 
 # Metabolic flexibility — what it is, whether you have it, and what moves it
 
 **In one line:** the body's ability to switch fuel — burning fat when insulin is low, handling glucose when it is high — and that switch gets stiff with inactivity, poor sleep, too much refined carbohydrate and too little muscle.
 
-> **In a hurry?** §2 is what to do. §5 is the video, if you would rather watch twelve minutes than read four.
+> **In a hurry?** §2 is what to do. §6 is the video, if you would rather watch twelve minutes than read four.
 
 ## 1 · What the term means
 
-Muscle and liver run on two fuels. After a meal, insulin rises, glucose goes in, and fat oxidation drops. Hours later insulin falls and fat oxidation climbs. A flexible system does both sharply. An inflexible one stays stuck: it burns less fat when it should, and handles a glucose load worse.
+Your body runs on two fuels: **sugar** (glucose — from food, and stored as glycogen) and **fat**.
 
-The measurable version is the **respiratory quotient (RQ)** — 0.7 is almost pure fat, 1.0 almost pure carbohydrate. A healthy fasting person sits near 0.8 and moves cleanly in both directions. Someone with insulin resistance often sits higher at rest and barely moves after a meal: the switch is blunted.
+- **After a meal**, insulin rises. It is the hormone that says *fuel is arriving, use it now*. Blood sugar is handled, and fat burning is switched off.
+- **Between meals**, insulin falls. Fat burning switches back on.
 
-That is the whole idea. It is a **capacity**, not a state of virtue — and it is the same capacity, measured differently, that shows up as insulin resistance when it fails.
+Moving between those two is **metabolic flexibility**. Think of a gearbox: a flexible system changes gear cleanly — it handles the sugar when it arrives and runs on body fat when there is no food. An inflexible one stays stuck in one gear: it deals with sugar badly and burns little fat in the gaps.
+
+The measured version is the **respiratory quotient (RQ)** — the ratio of carbon dioxide you breathe out to oxygen you take in. It tells you which fuel you are actually burning. **0.7** is almost pure fat; **1.0** almost pure sugar. A healthy fasting person sits near 0.8 and moves easily both ways. Someone with insulin resistance often sits **higher** at rest and barely shifts after a meal — the switch is blunted.
+
+That is the whole idea. It is a **capacity**, like being able to change gear — not a moral quality. And it is the same thing, measured differently, that shows up as insulin resistance when it fails.
+
+### What it feels like from the inside
+
+You cannot feel your RQ. But a stiff system has a familiar pattern:
+
+- **Hunger comes too soon.** Hungry again two or three hours after a meal, especially a carb-heavy one. Blood sugar rises fast, then drops fast — and the drop is what you feel.
+- **The dip.** Sleepy or foggy an hour or two after eating, or a mid-morning / mid-afternoon slump that food fixes.
+- **Being without food feels awful.** A few hours in and you are shaky, irritable, unable to think. Getting hungry between meals is normal; being unable to function is not.
+- **Full but not finished.** The meal ends and you are still looking for something — usually something sweet.
+- **Energy only works after eating.** Training fasted leaves you flat or dizzy, and you hit the wall early for the effort you are putting in.
+- **Waking at night to eat**, or hunger the moment your head hits the pillow.
+
+**The caveat that matters:** every one of these overlaps with short sleep, stress, alcohol, caffeine, thyroid problems and some medicines. They are **clues, not a diagnosis**, and none of them measures anything. What actually measures it is in §7.
 
 ## 2 · What moves it, in order
 
@@ -38,10 +57,31 @@ That is the whole idea. It is a **capacity**, not a state of virtue — and it i
 3. **Lift — three or four times a week.** Muscle is the glucose sink. More of it means more sites clearing glucose and a smaller insulin response to the same meal.
 4. **Protein and fibre to target.** Protein protects the muscle doing the work; fibre flattens the glucose curve and feeds the gut. See Protein targets — keeping it real for the numbers.
 5. **Sleep 7 h+.** One bad night measurably worsens next-day insulin sensitivity. It is the most under-rated item on this list and the one most people have least of.
-6. **A shorter, earlier eating window.** Worth keeping — it reduces total intake, lowers the number of insulin spikes a day, and suits most people's appetite. But the fasting evidence is weaker than the internet suggests: in a 2024 systematic review of 34 studies — only 7 in humans — Storoschuk and colleagues found fasting-induced activation of the AMPK–PGC-1α axis in human muscle is **largely absent**, and concluded that fasting's metabolic benefits in humans track **caloric restriction, not mitochondrial biogenesis**. Training fasted is fine and pleasant; it is not, by itself, a mitochondrial stimulus. The work does the adapting.
-7. **Cold, and heat, at the margin.** See §3.
+6. **A shorter, earlier eating window.** Worth keeping — it reduces total intake, lowers the number of insulin spikes a day, and suits most people's appetite. But the fasting evidence is weaker than the internet suggests: in a 2024 systematic review of 34 studies — only 7 in humans — Storoschuk and colleagues found fasting-induced activation of the AMPK–PGC-1α axis in human muscle is **largely absent**, and concluded that fasting's metabolic benefits in humans track **caloric restriction, not mitochondrial biogenesis**. Training fasted is fine and pleasant; it is not, by itself, a mitochondrial stimulus. The work does the adapting. See §3.
+7. **Cold, and heat, at the margin.** See §4.
 
-## 3 · Cold showers and steam rooms — the honest accounting
+## 3 · The fasting-and-autophagy myth
+
+The story doing the rounds: go without food long enough to switch on **autophagy** — the cell's recycling system — and metabolic flexibility follows. It bundles two claims, and they come apart under examination.
+
+**Autophagy is real, but nobody has measured it at 16 hours in a person.**
+
+- It is genuine cell biology — the 2016 Nobel Prize was for working out the mechanism, in **yeast**.
+- There is no agreed way to measure it in a living human. No blood test, no scan — only proxies that could mean several things.
+- The numbers quoted online ("autophagy starts at 16 hours", "peak at 24") come from **rodent and cell** work, scaled up by guesswork. The human timing is unknown.
+- So "a 16-hour fast switches on autophagy" is a claim about the mechanism nobody has shown, used to sell a schedule.
+
+**Time-restricted eating works — but not through the clock.**
+
+- **TREAT, 2020** — 116 adults, 12 weeks, 16:8 versus three normal meals, no calorie target: no difference between groups. Weight fell 0.94 kg on TRE against 0.68 kg on three meals, and in the subgroup measured by DXA a large share of that small loss was lean tissue.
+- **NEJM, 2022** — 139 adults, 12 months, TRE *plus* calorie restriction versus calorie restriction alone: −8.0 kg against −6.3 kg, no significant difference, and no difference in waist, body fat, blood pressure or metabolic risk factors.
+- **The 2024 review** (§2, item 6): the muscle adaptation fasting produces in rodents is largely absent in humans; what benefit appears tracks the calories eaten, not the fast.
+
+So the window is a **bookkeeping device, not a treatment**. It works because it removes meals, so fewer calories go in and there are fewer insulin spikes in a day. It is a perfectly good way to run an eating day — but if the protein, the training and the sleep are not there, no amount of fasting will build the ability to switch fuel.
+
+Keep a window if it makes your day easier to control. Just don't count it as the workout.
+
+## 4 · Cold showers and steam rooms — the honest accounting
 
 Both are pleasant, both are oversold, neither is a fat-loss lever.
 
@@ -56,14 +96,14 @@ Both are pleasant, both are oversold, neither is a fat-loss lever.
 - The cost is fluid: 0.5–1.5 kg of sweat in fifteen minutes is normal, and losing 1% of body mass in fluid is enough to degrade next-day strength and endurance.
 - **So:** 10–15 minutes, not 25; rehydrate 500–750 ml with electrolytes afterwards; do not go in already fasted and dry. Come out if you feel light-headed — heat syncope happens on standing, not sitting.
 
-## 4 · What does not move it
+## 5 · What does not move it
 
 - Detoxes, "metabolic reset" programmes, alkaline water.
 - Berberine, chromium, cinnamon capsules and the rest of the glucose-supplement shelf — small effects at best, no substitute for the list above.
 - Extended fasting as a lifestyle. Occasional stressor, poor weekly habit: it costs muscle and adherence.
 - Any wearable "readiness" score claiming to measure metabolic flexibility. They estimate recovery, not substrate use.
 
-## 5 · Watch this
+## 6 · Watch this
 
 **Video:** ![Exercise and Metabolic Flexibility — Kristi Storoschuk](https://youtu.be/DLIasvOO6XA)
 
@@ -100,20 +140,20 @@ This is the follow-up to watch if the intensity question is the one that nags. T
 
 That list is the honest state of the field, and it is more useful than a confident number.
 
-## 6 · How to know whether it is working
+## 7 · How to know whether it is working
 
 Ranked by what the data is worth:
 
 1. **RQ by indirect calorimetry** — the real test, in a lab, at rest and after a glucose load. Expensive, not repeatable often, but direct.
 2. **Fasting blood ketones** — β-hydroxybutyrate after a 16–18 hour fast; 0.5–3.0 mmol/L says fat oxidation is running. Finger-prick meter, around £30. Crude, honest, responds within weeks.
 3. **A 14-day CGM** — not flexibility itself, but its consequence: how high glucose goes after a meal, how fast it returns, how variable the day is.
-4. **Free proxies:** can you train fasted without dizziness; do you get hungry two hours after a high-carb breakfast and not after a protein-and-fibre one; does a 16-hour fast feel ordinary by the third week.
+4. **Free proxies:** the felt signs in §1 — hunger arriving late rather than early, no dip after a meal, a fast feeling ordinary by the third week, training fasted without dizziness.
 
 Wearables give you none of this directly. Sleep, HRV and resting heart rate are second-order signals — worth watching, not worth over-reading.
 
 **The 30-day test:** hold the pattern for four weeks — two Zone 2 sessions, three or four lifts, window closed early, protein and fibre at target — and measure ketones at both ends. If they rise while training quality holds, it is working.
 
-## 7 · VO2max — the engine, not the fuel gauge
+## 8 · VO2max — the engine, not the fuel gauge
 
 Two different numbers, often spoken of as one:
 
