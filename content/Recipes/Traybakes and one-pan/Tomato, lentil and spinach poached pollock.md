@@ -74,6 +74,7 @@ Label and standard-composition figures, not measurements. **Ratio 8.8** (protein
 | One fillet only | 578 kcal · **41 g** — under the floor; add 100 g 0% Greek yoghurt (+10 g P, +57 kcal) |
 | Swell it for a light-lunch day: +50 g dry lentils | **831 kcal · 70 g** |
 | Swap the lentils for **150 g frozen edamame** | **626 kcal · 61 g · ratio 9.7** — the highest-ratio version, and edamame is the only legume that carries real protein of its own |
+| **Soup-tin base:** ½ tin Heinz cream of tomato soup (200 g) + 120 g drained five bean salad instead of the tomato tin and lentils, beans roughly mashed to thicken | **428 kcal · 46 g protein · 10.1 g fibre · 2.4 g salt · ratio 10.8** — **no oil and no aromatics needed**; the soup is already seasoned and carries 4.3 g fat. **No stock cube, no added salt** (the soup is 0.5 g salt/100 g, ten times the chopped tomatoes). Finish with vinegar or lemon and black pepper |
 
 ## The 12-minute grill — no pot, no lentils
 
