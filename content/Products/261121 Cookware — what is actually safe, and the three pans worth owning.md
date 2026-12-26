@@ -145,6 +145,16 @@ Hiro's link: [Tower Geo-Clad 28cm Hybrid Frying Pan, T900363](https://amzn.eu/d/
 
 **My assessment (Alf):** buy it — at £18.75 there is barely a decision. It fills the 28 cm frying-pan / non-stick slot, answers the missus's non-stick request without a £149 HexClad or a permanent PTFE fixture, and is a better-made version of the "cheap non-stick consumable" the minimum set calls for. It does **not** replace the three pans: the carbon steel still does high heat and the wok. Treat the guarantee as marketing, the pan as a £19 consumable that should give 2–5 years, and **register it the day it arrives**.
 
+### The £8 shelf alternative — Salter Megastone (seen 23 Dec 2026)
+
+In-store: Salter Megastone fry pans, **20 cm £8 and 28 cm £12** (Salter RRP £19.99 for the 28 cm). Forged aluminium, speckled "stone" non-stick, soft-touch handle, dishwasher-safe and metal-utensil-safe (maker claim), **10-year guarantee**.
+
+- **The coating is still PTFE.** Salter only claims "PFOA-free". Their own PFAS-free guide lists the separate **Earth** range (PTFE-free titanium ceramic) — Megastone is not on it. So this is the conventional coated-aluminium pan, not the PFAS-free hybrid above.
+- **"15x tougher" is unaudited.** The sleeve says 15×; Salter's own product page says "10 times tougher when tested against a leading homeware retailer's own-brand pan" — no method published, and the two numbers disagree. Treat as marketing.
+- **10-year guarantee, same shape as Tower's:** first 12 months honoured by the **retailer**, the remaining 9 years only if you **register within 30 days** at guarantee.upplc.com/salter. Excludes accident, misuse and **normal wear and tear** — so a coating that wears out is excluded.
+- **Not oven-safe** (handle), not for deep-frying; hand-wash recommended.
+- **My assessment (Alf):** buy the **20 cm at £8** for eggs — cheap enough to be a consumable, and 20 cm is the right size for the missus's non-stick job. **Skip the 28 cm Megastone** and put the £12 toward the Tower Geo-Clad 28 cm: for £7 more you get PFAS-free ceramic on stainless steel instead of PTFE on aluminium. The 10-year guarantee is a refund promise, not a coating-life promise.
+
 ## Stainless Steel
 
 **Buy once, cook everything.** An 18/10 tri-ply pan is inert — the metal gives nothing to the food and takes no damage from it. It does not need seasoning, rituals or babying. It needs **heat control**, which is the only skill this pan actually teaches.
@@ -274,6 +284,7 @@ EFSA set a tolerable weekly intake of **1 mg per kg of body weight** and conclud
 - *Cliburn v. One Source to Market, LLC d/b/a Hexclad Cookware, Inc.*, class settlement, $2.5m, claim deadline 14 Nov 2025 — https://hexcladsettlement.com/
 - Tower, *Geo-Clad 28cm Hybrid Frying Pan* — https://towerhousewares.co.uk/frying-pans/geo-clad-28cm-hybrid-frying-pan (accessed 23 Dec 2026)
 - Tower Support, *What does the Tower Ti-Clad and Geo-Clad guarantee cover?* — https://support.towerhousewares.co.uk/hc/en-gb/articles/40698017986962 (accessed 23 Dec 2026); *Hybrid Cookware* — https://towerhousewares.co.uk/pages/hybrid-cookware
+- Salter, *Megastone 28cm Frying Pan* (spec, guarantees, FAQ) — https://salter.com/megastone-collection-non-stick-forged-aluminium-frying-pan-28-cm-silver/ (accessed 23 Dec 2026); *Delivery & Returns — Warranties* — https://salter.com/delivery-returns; *PFAS free cookware guide* — https://salter.com/eie/guides/pfas-free-cookware-guide/
 - Tramontina UK and de Buyer UK product pages, for the price benchmarks above (accessed 24 Nov 2026).
 
 ## Videos
@@ -287,6 +298,7 @@ Least useful to most useful is not the order — this is simply where the video 
 
 ## Revision notes
 
+- 23 Dec 2026 — Salter Megastone 20 cm (£8) and 28 cm (£12) shelf buy evaluated: forged aluminium with a PFOA-free (PTFE) coating, "15× tougher" claim unaudited and contradicted by Salter's own "10×" page, 10-year guarantee needs registration within 30 days and excludes wear. Verdict: take the 20 cm, skip the 28 cm.
 - 23 Dec 2026 — Tower Geo-Clad 28 cm hybrid evaluated (Hiro's Amazon link): the cheap version of the HexClad idea — ceramic valleys on a tri-ply stainless body, £18.75 on Amazon; the 25-year guarantee is structural only, coating 5 years, register within 28 days. Verdict: buy as the bridge pan.
 - 25 Nov 2026 — The cards consolidated into one three-page A4 document (`cookware-cheat-sheet-a4.pdf`): stainless, carbon steel, non-stick. The separate non-stick sheet is gone. The stainless section was rebuilt — Prep/Cooking/Cleaning Do and Don't lists, the four-band water test with the dial-mapping routine, and the oil table with amounts (1 tbsp on 29 cm, 2 tsp on 22 cm, 2–3× non-stick). Linked at the top of the page.
 - 24 Nov 2026 — Restructured for pragmatism at Bob's request: the minimum set, the beginner-to-intermediate path, a rationalisation rule, and the non-stick seasoning/use/cleaning discipline now lead the page. HexClad added as its own section, including its warranty exclusions, the 2025 class settlement, and the shift from a PTFE to a ceramic (TerraBond) valley coating. Video summaries moved to the foot of the page. The safety chemistry and the sources are unchanged in substance.
