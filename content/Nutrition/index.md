@@ -3,7 +3,7 @@ tags: [food, nutrition, index]
 status: active
 owner: alf-health
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-26
 public: true
 ---
 
@@ -62,6 +62,7 @@ Start at [[Nutrition/Concepts/index|Concepts]]. Each page: what the concept clai
 - [[Nutrition/Concepts/index|Concepts]] — the concept explainers, collected
 - [[Nutrition/Eating Out/index|Eating Out]] — venues and orders as sold, plus [[Nutrition/Eating Out/Options not taken|Options not taken]]
 - [[Nutrition/Lidl Veggie Fruit boxes/index|Lidl veggie and fruit boxes]] — the £2 box as an exploration log
+- [[Nutrition/Vegan and Vegetarianism/index|Vegan and vegetarianism]] — the concept, the gaps, and the claim-by-claim check of the anti-vegan case
 
 ## Related
 
