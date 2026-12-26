@@ -5,7 +5,7 @@ updated: 2026-12-25
 status: active
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Nutrition/Concepts/Veganism-%E2%80%94-the-proteins-in-and-out,-the-gaps,-and-the-why"
+public_url: "https://food.mohinika.com/Nutrition/Vegan-and-Vegetarianism/Veganism-%E2%80%94-the-proteins-in-and-out,-the-gaps,-and-the-why"
 source: >-
   Written 24 Dec 2026 from two videos shared — "High Protein Vegan Foods Tier List (BEST &
   WORST SOURCES)" (Simnett Nutrition, 30 Mar 2024, 22:21, https://youtu.be/2sKc32_KFBQ) and

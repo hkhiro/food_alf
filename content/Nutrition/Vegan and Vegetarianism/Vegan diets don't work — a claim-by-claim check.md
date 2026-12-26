@@ -5,6 +5,7 @@ updated: 2026-12-26
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Vegan-and-Vegetarianism/Vegan-diets-don't-work-%E2%80%94-a-claim-by-claim-check"
 source: >-
   Critiqued 26 Dec 2026 from "Vegan diets don't work. Here's why" (Joseph Everett, What I've
   Learned, 19 Mar 2023, 37:37, 1.75M views, https://youtu.be/MpxgZGnEF7E) with his annotated
