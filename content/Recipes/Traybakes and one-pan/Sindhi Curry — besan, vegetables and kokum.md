@@ -9,18 +9,17 @@ tags:
   - besan
   - soya
   - curry
-  - public-false
 date: 2026-12-26
 status: active
 state: Seed
 owner: alf-health
 public: true
-source: "Hiro's sister's recipe, shared 26 Dec 2026 as an Apple Pages document (\"Sindhi curry.pages\", one page). Her method is the spine and is kept intact: the besan fried in oil before any water, the saucer of curry leaves, hing and ginger, water added slowly mashing the lumps, tomato then kokum then vegetables, tamarind last. The gram weights are mine — the source says \"a generous amount of oil\", \"a handful\", \"a whole pot of water\". Added: 250 g dry soya chunks (protein anchor). Panels: soya chunks from Hiro's pack (336 kcal / 47.2 g protein / 10.0 g fibre / 0.1 g salt per 100 g dry, 21 Dec 2026); besan USDA 387 / 22.4 / 10.8; vegetables from the Aldi pantry rows and USDA. Every figure is a calculation from labels, not a laboratory measurement."
+source: "A Sindhi family recipe, shared December 2026 as an Apple Pages document (\"Sindhi curry.pages\", one page). The original method is kept intact: the besan fried in oil before any water, the saucer of curry leaves, hing and ginger, water added slowly mashing the lumps, tomato then kokum then vegetables, tamarind last. The gram weights are mine — the original says \"a generous amount of oil\", \"a handful\", \"a whole pot of water\". Added: 250 g dry soya chunks (protein anchor). Panels: soya chunks from the pack (336 kcal / 47.2 g protein / 10.0 g fibre / 0.1 g salt per 100 g dry, 21 Dec 2026); besan USDA 387 / 22.4 / 10.8; vegetables from supermarket pantry rows and USDA. Every figure is a calculation from labels, not a laboratory measurement."
 ---
 
 # Sindhi Curry — besan, vegetables and kokum
 
-> **: 337 kcal and 10.2 g protein a bowl — ratio 3.0.** Add 250 g dry soya chunks to the same pot: **547 kcal · 39.7 g protein · 16.3 g fibre · 1.63 g salt · ratio 7.2** a bowl. Serves 4 · ~50 min · freezes.
+> **As written: 337 kcal and 10.2 g protein a bowl — ratio 3.0.** Add 250 g dry soya chunks to the same pot: **547 kcal · 39.7 g protein · 16.3 g fibre · 1.63 g salt · ratio 7.2** a bowl. Serves 4 · ~50 min · freezes.
 > Related: [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks]] · [[Recipes/Traybakes and one-pan/Sai Bhaji]] · [[Recipes/Breads and wraps/Besan, farinata and socca — one flour, three countries, and the protein it hasn't got]]
 
 ## Ingredients
@@ -101,7 +100,7 @@ source: "Hiro's sister's recipe, shared 26 Dec 2026 as an Apple Pages document (
 - **Oil measured at 3 tbsp (45 g).** "A generous amount" is the one line that decides the calorie count: every extra tablespoon is 133 kcal and 33 kcal a bowl. 3 tbsp fries the besan properly; 2 tbsp is the lever below.
 - **Gram weights for the source's handfuls** — vegetables 890 g, ginger 15 g, besan 1 cup = 100 g, kokum 8 g, tamarind 15 g.
 - **Salt counted once: 1 tsp in the pot.** The salted-water soak the source gives the vegetables is rinsed off, so it adds no sodium and can be skipped.
-- **Everything else is hers:** the besan fried to pale gold before any liquid, the saucer added to the hot besan, room-temperature water first mashing the lumps then a pot of hot water, tomato then kokum then vegetables, tamarind at the end.
+- **Everything else is the original's:** the besan fried to pale gold before any liquid, the saucer added to the hot besan, room-temperature water first mashing the lumps then a pot of hot water, tomato then kokum then vegetables, tamarind at the end.
 
 ## Swaps — the four levers, each recomputed against the bowl
 

@@ -59,6 +59,8 @@ Lunch covers 40–50 g, breakfast 35 g → dinner is the last chunk to hit **120
 
 **12. Vegan lasagne — soya mince, red lentils and tofu ricotta** — Jessica in the Kitchen's vegan lasagne rebuilt: tofu ricotta for the mozzarella and ricotta, dried soya mince and red lentils for the plant crumbles, passata for the two jars. **579 kcal · 44.7 g protein · 13.5 g fibre · 1.2 g salt — ratio 7.7** a portion (6 portions, cut 2 × 3). 30 minutes hands-on, 50 in the oven; freezes. Full method: [[Recipes/Traybakes and one-pan/Vegan lasagne — soya mince, red lentils and tofu ricotta]].
 
+**13. Sindhi Curry — besan, vegetables and kokum** — a shared family recipe rebuilt: besan fried to pale gold, tomato, kokum and vegetables, tamarind last; **250 g dry soya chunks** soak into it for the protein. **547 kcal · 39.7 g protein · 16.3 g fibre · 1.63 g salt — ratio 7.2** a bowl (4 bowls, freezes). Optional 80 g cooked rice at reheat = 651 kcal · 41.9 g · ratio 6.4. Full method: [[Recipes/Traybakes and one-pan/Sindhi Curry — besan, vegetables and kokum]].
+
 **Sai Bhaji + Sindhi Biryani (with TVP chunks)** ≈ **43 g** (biryani 31 + bhaji 12.5), 786 kcal, 23 g fibre — still the highest-fibre plate in the vault, just at midday. Both batch, both freeze, both reheat in minutes. Methods: [[Recipes/Traybakes and one-pan/Sai Bhaji]] and [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks]].
 
 ### Egg white — the arithmetic

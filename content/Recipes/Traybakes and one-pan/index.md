@@ -37,6 +37,7 @@ modified: 2026-12-24
 - [[Recipes/Traybakes and one-pan/Sai Bhaji]]
 - [[Recipes/Traybakes and one-pan/Salmon fillet on stainless steel — the quick-fire method]]
 - [[Recipes/Traybakes and one-pan/Sea bass — three options for the fillets you have]]
+- [[Recipes/Traybakes and one-pan/Sindhi Curry — besan, vegetables and kokum]]
 - [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks]]
 - [[Recipes/Traybakes and one-pan/Spicy chicken traybake with quick flatbread]]
 - [[Recipes/Traybakes and one-pan/Sticky miso chicken — one tray, rice and broccoli]]
