@@ -14,6 +14,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Sindhi-Curry-%E2%80%94-besan,-vegetables-and-kokum"
 source: "A Sindhi family recipe, shared December 2026 as an Apple Pages document (\"Sindhi curry.pages\", one page). The original method is kept intact: the besan fried in oil before any water, the saucer of curry leaves, hing and ginger, water added slowly mashing the lumps, tomato then kokum then vegetables, tamarind last. The gram weights are mine — the original says \"a generous amount of oil\", \"a handful\", \"a whole pot of water\". Added: 250 g dry soya chunks (protein anchor). Panels: soya chunks from the pack (336 kcal / 47.2 g protein / 10.0 g fibre / 0.1 g salt per 100 g dry, 21 Dec 2026); besan USDA 387 / 22.4 / 10.8; vegetables from supermarket pantry rows and USDA. Every figure is a calculation from labels, not a laboratory measurement."
 ---
 
