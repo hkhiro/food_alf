@@ -111,7 +111,7 @@ source: "A Sindhi family recipe, shared December 2026 as an Apple Pages document
 | Protein | 200 g soya chunks | 505 | 33.8 | 15.0 | 1.62 | 6.7 | falls under the 7.0 per-meal floor — do not go lower |
 | Protein | 300 g soya chunks | 589 | 45.6 | 17.5 | 1.65 | 7.7 | the best ratio, at the 45 g ceiling |
 | Protein | 480 g chickpeas (2 × 400 g tins) instead | 490 | 18.9 | 18.7 | 1.62 | 3.9 | a legume, not an anchor — fibre up, protein collapses |
-| Protein | 400 g Quorn pieces instead | 431 | 25.2 | 16.9 | 2.07 | 5.8 | fails on protein and adds 0.4 g salt a bowl |
+| Protein | 400 g Quorn vegan pieces instead | 432 | 25.1 | 17.0 | 1.97 | 5.8 | 60 g protein in the pot, not 118 — fails the anchor and adds 0.3 g salt a bowl |
 | **Carb** | no carb — the dish as built | 547 | 39.7 | 16.3 | 1.63 | 7.2 | besan, corn and potato are already the carbs |
 | Carb | + 80 g cooked basmati at reheat | 651 | 41.9 | 16.6 | 1.63 | 6.4 | fills the 640 kcal dinner slot; the rice is what drops the ratio |
 | Carb | + 150 g cooked basmati at reheat | 742 | 43.8 | 16.9 | 1.63 | 5.9 | a training-day plate — the ratio is what you pay |
