@@ -29,6 +29,19 @@ duration: 30:57
 
 **The base per serving — 439 kcal · 19.5 g protein (4.4):** the video's veg, 80 g each of carrot, green beans, bean sprouts and spinach; the pan seasoning (2.6 g neutral oil, 3.5 g sesame oil, 6 g soy, 3.6 g garlic, 1.2 g ginger, 2.5 g sugar), 1 tbsp gochujang and 5 g sesame seeds; and **150 g cooked grain as 100 g cooked black beans + 50 g cooked rice**.
 
+**Swapping spinach (oxalates).** Spinach is the one high-oxalate item on the plate — roughly 600–900 mg per 100 g, against 1–8 mg for pak choi and ~2 mg for kale. If it has been a heavy spinach week, swap the spinach namul 1:1 for any of these, same blanch-and-season method:
+
+| 80 g swap | kcal | Protein | Base plate after swap | Chicken breast mince for 7.0 | TVP dry for 7.0 |
+|---|--:|--:|--:|--:|--:|
+| **Pak choi (bok choy)** | 10 | 1.2 g | 431 kcal · 18.4 g P | 81 g | 44 g |
+| Kale (cooked weight) | 22 | 1.5 g | 443 · 18.7 | 84 g | 46 g |
+| Napa or green cabbage | 13–20 | 1.0 g | 433–441 · 18.2 | 84–86 g | 45–47 g |
+| Courgette, ribbons | 14 | 1.0 g | 434 · 18.1 | 84 g | 46 g |
+| Watercress | 9 | 1.8 g | 429 · 19.0 | 76 g | 41 g |
+| Broccoli florets | 27 | 2.2 g | 448 · 19.4 | 82 g | 44 g |
+
+At the build's 77 g of mince most swaps land at 6.7–7.0; **round up to 90 g of mince (or 47 g dry TVP) and every swap clears 7.0**. **Blanching in plenty of boiling water and draining** removes 30–87% of the soluble oxalate — it makes spinach better but it stays well above these greens. Sesame seeds are oxalate-rich too — this plate carries 5 g of them.
+
 | Protein for 7.0 | Amount per serving | kcal | Protein | Ratio |
 |---|--:|--:|--:|--:|
 | **Chicken or turkey breast mince** | 77 g (80 g → 7.1) | 532 | 37 g | 7.0 |
