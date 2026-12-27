@@ -21,3 +21,4 @@ modified: 2026-12-21
 - [[Recipes/Breads and wraps/Tinned fish sandwiches — five fish, one formula]]
 - [[Recipes/Breads and wraps/Tuna Sandwich]]
 - [[Recipes/Breads and wraps/Tuna wrap — mayo, Greek yoghurt and sweetcorn]]
+- [[Recipes/Breads and wraps/Sushi rolls — rice mix, fillings and the numbers]]

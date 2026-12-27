@@ -98,6 +98,7 @@ Sindhi khichdi is **rice and moong dal**, and it can be anywhere on a spectrum f
 - **Cook it drier than the bowl rice**, cool to warm (not hot, not fridge-cold), and keep the fillings dry: drain kimchi, tuna, cucumber.
 - **The vinegar cure is optional here:** sushi seasoning — per 300 g cooked rice, 2 tbsp rice vinegar, 1 tbsp sugar, ½ tsp salt — adds flavour, not glue.
 - **Nori is iodine-dense** — normal use is a sheet or two a roll, but it is not a food to eat by the pack.
+- **The rolls themselves are written up in [[Recipes/Breads and wraps/Sushi rolls — rice mix, fillings and the numbers|Sushi rolls]]** — the sticky rice mix and the fillings that take a roll to 7.0.
 
 ## Related
 

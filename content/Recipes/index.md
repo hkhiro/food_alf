@@ -116,6 +116,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 - [[Recipes/Breads and wraps/Tinned fish sandwiches — five fish, one formula]]
 - [[Recipes/Breads and wraps/Tuna Sandwich]]
 - [[Recipes/Breads and wraps/Tuna wrap — mayo, Greek yoghurt and sweetcorn]]
+- [[Recipes/Breads and wraps/Sushi rolls — rice mix, fillings and the numbers]] — the rice mix that sticks (70% short-grain, 20% wholegrain basmati, 10% glutinous) and the fillings that take a roll to 7.0: tuna, chicken, prawn, TVP or tofu; salmon needs 145 g and avocado is the ratio killer
 
 ## Shakes
 
