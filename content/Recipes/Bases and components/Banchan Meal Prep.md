@@ -42,45 +42,9 @@ duration: 30:57
 - **The doneness rule the video does not spell out:** the assembled bowls do not freeze; freeze the components (namul, cooked rice, raw salmon portions, cooked sauce) and build on the day.
 - **What this prep is and is not, in her words:** *"not a meal prep that's meant to lose weight or gain muscle — one to live a happier and healthier gut life."* It is a fibre-and-variety plan with the protein left to the cook.
 
-## Start here — bibimbap, at ratio 7.0
+## Start here — bibimbap
 
-The right first dish: it is the Korean meal formula (rice, vegetable, protein, fermented gochujang, egg) in one bowl, every component is seasoned separately so it reheats, and it takes **2 minutes in the microwave**. The build below is the version that hits **7.0 g protein per 100 kcal**: beans up in the rice, then the right amount of mince.
-
-**The base (per serving):** the video's veg — carrots, green beans, bean sprouts and spinach, 80 g each — plus the pan seasoning (2.6 g neutral oil, 3.5 g sesame oil, 6 g soy, 3.6 g garlic, 1.2 g ginger, 2.5 g sugar), 1 tbsp gochujang and 5 g sesame seeds; and **150 g cooked grain as 100 g cooked black beans + 50 g cooked rice**. That is **439 kcal · 19.5 g P**.
-
-| Protein for 7.0 | Amount per serving | kcal | Protein | Ratio |
-|---|--:|--:|--:|--:|
-| **Chicken or turkey breast mince** | 77 g (80 g → 7.1) | 532 | 37 g | 7.0 |
-| Chicken/turkey breast mince + fried egg | 68 g | 592 | 42 g | 7.0 |
-| **TVP soya mince, dry** | 42 g (45 g → 7.1) | 577 | 40 g | 7.0 |
-| TVP soya mince + fried egg | 37 g | 633 | 44 g | 7.0 |
-
-Assumed: breast mince 120 kcal / 23 g P per 100 g; dry TVP 330 kcal / 50 g P per 100 g ([[Products/Soya — tofu, tempeh, chunks and milk|the soya comparison]]); one fried egg 71 kcal / 6.3 g P. **Check the pack** — the mince weight that lands 7.0 moves with it: lean turkey at 125 / 22 → 85 g; turkey 5% at 140 / 20 → 110 g; thigh mince at 185 / 18 → 175 g. The rule: **grams = (7 × base kcal − base protein) ÷ (protein per gram − 0.07 × kcal per gram)**.
-
-**How the beans move the mince:** the grain part is 150 g cooked either way — the more beans, the less protein you add.
-
-| Cooked beans + cooked rice per serving | Base plate | Chicken breast mince for 7.0 | TVP dry for 7.0 |
-|---|--:|--:|--:|
-| 0 + 150 g | 437 kcal · 13.3 g P (3.1) | 118 g | 64 g |
-| 50 + 100 g | 438 · 16.4 (3.8) | 98 g | 53 g |
-| 75 + 75 g | 439 · 18.0 (4.1) | 87 g | 47 g |
-| **100 + 50 g** | 439 · 19.5 (4.4) | **77 g** | **42 g** |
-| 125 + 25 g | 440 · 21.1 (4.8) | 66 g | 36 g |
-| 150 + 0 g | 440 · 22.6 (5.1) | 56 g | 30 g |
-
-**For the 5-serving batch:** 500 g cooked beans + 250 g cooked rice; 400 g chicken or turkey mince (80 g each); or 210 g dry TVP. **TVP method:** rehydrate 10 minutes in hot stock, **squeeze it hard**, then brown it in the fat before it meets the veg — wet, unbrowned TVP tastes of water.
-
-**The build (description quantities, 5 servings):** carrots 400 g · green beans 400 g · bean sprouts 400 g · spinach 400 g · mince or TVP as above · cooked rice and beans as above · egg optional · gochujang to taste. Seasoning for the protein: 1 tbsp neutral oil, 1 tsp sesame oil, 2 tbsp soy, 2 tbsp minced garlic, 1 tbsp ginger, 1 tbsp sugar, 1 tbsp sesame oil.
-
-1. Carrots into matchsticks; green beans into bite-size pieces; blanch the beans a few minutes and drain.
-2. **Bean sprouts in boiling water for a few seconds only** — that keeps the crunch, and it freezes and reheats well.
-3. **Spinach is 400 g that shrinks to about 20% of itself.** Blanch it; it stays green far longer than raw and unlocks micronutrients.
-4. Sauté the carrots in neutral oil with a teaspoon of sesame oil for aroma (the neutral oil raises the smoke point).
-5. **The protein goes into the same pan** — break it up so the moisture can leave, then soy, garlic, ginger and the sugar to caramelise a little.
-6. Season the veg with salt and sesame oil; assemble rice and beans → vegetables → protein → fried egg → gochujang, sesame oil, sesame seeds.
-7. **Fridge:** namul and protein 3–4 days; cook or reheat the grain as needed. **Freeze:** the blanched veg and the browned mince or TVP freeze well (1–3 months) — she says the blanched veg "reheat incredibly well if frozen". Freeze in portions; do not freeze the fried egg.
-
-The veg components also double as side dishes for the rest of the week.
+The first dish to make, and the one worked to **7.0 g protein per 100 kcal**: beans up in the rice, then the right amount of chicken or turkey mince, TVP or tempeh. The full build — the base, the bean ladder, batch quantities, method and keeping — is its own note: [[Recipes/Bases and components/Bibimbap|Bibimbap]].
 
 ## The mixed-grain rice base
 
