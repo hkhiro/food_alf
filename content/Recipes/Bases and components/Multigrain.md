@@ -5,6 +5,7 @@ updated: 2026-12-22
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Multigrain"
 source: >-
   Korean mixed-grain rice: Doobydobap, "How Koreans Meal Prep for Gut Health" (15 Feb 2026,
   31 min), https://youtu.be/4bjuA4aRKNw. Rice-and-barley Instant Pot base: the 100 Banchan note
