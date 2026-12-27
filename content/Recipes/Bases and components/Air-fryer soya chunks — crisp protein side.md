@@ -14,6 +14,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Air-fryer-soya-chunks-%E2%80%94-crisp-protein-side"
 source: >-
   Our Food Lab, "Try This Crispy Air Fryer Soya Recipe | Healthy Protein Snack in 15 Minutes" (YouTube,
   22 Oct 2025, 2:00, https://youtu.be/IxTOPBP7lPU). The video is written for whole soya beans: a little
