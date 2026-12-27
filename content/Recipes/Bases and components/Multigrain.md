@@ -88,6 +88,17 @@ Sindhi khichdi is **rice and moong dal**, and it can be anywhere on a spectrum f
 - **If the oats run out, pearl millet (bajra) is the same job:** 364 kcal, 12.7 g protein, 8.7 g fibre per 100 g dry.
 - **The one grain you can skip:** chana dal is the slowest to soften (soak it and give the pot the extra 5 minutes); if you drop it, move the 10% to moong dal.
 
+## Rolling it — kimbap and sushi
+
+**Yes for kimbap; only with a short-grain base for sushi.** Rice sticks when it is short-grained and starchy (high amylopectin); basmati — especially wholegrain — is long-grained and stays separate, which is exactly what makes it a good bowl grain and a bad roll grain.
+
+- **Kimbap is the natural home for a multigrain rice** — Korean recipes roll it with mixed-grain rice routinely. Season the warm rice with **1 tsp toasted sesame oil and a pinch of salt per bowl**, spread it thin on the nori and press hard with the mat. Do not use the sushi vinegar mix for kimbap.
+- **Keep the 80/20 law for a roll** — a 20% mixed fraction rolls, a 50% one crumbles. **Use a short-grain base**: sushi rice, pudding rice from a UK supermarket, or idli / sona masoori rice. With wholegrain basmati in the 50% mix, the roll is loose — press it on cling film, or make **hand cones (temaki)** and **pressed blocks** instead, which only need the rice to clump.
+- **The trick if you want 50% wholegrain and it must hold:** add **10–20% glutinous (sweet) rice** to the dry mix — 1 tbsp per cup — or 1 tbsp rice flour whisked into the water. Sweet rice is the stick.
+- **Cook it drier than the bowl rice**, cool to warm (not hot, not fridge-cold), and keep the fillings dry: drain kimchi, tuna, cucumber.
+- **The vinegar cure is optional here:** sushi seasoning — per 300 g cooked rice, 2 tbsp rice vinegar, 1 tbsp sugar, ½ tsp salt — adds flavour, not glue.
+- **Nori is iodine-dense** — normal use is a sheet or two a roll, but it is not a food to eat by the pack.
+
 ## Related
 
 - [[Recipes/Bases and components/Banchan Meal Prep]] — the week's prep this grain base sits under: five dishes, fridge and freezer times, swaps
