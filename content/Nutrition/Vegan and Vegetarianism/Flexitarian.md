@@ -7,7 +7,7 @@ owner: alf-health
 public: true
 public_url: "https://food.mohinika.com/Nutrition/Vegan-and-Vegetarianism/Flexitarian"
 source: >-
-  Brave Ask (Leo) thread, 27 Dec 2026 — "what is flexitarian", "i would like to hit 100-130g protein and keep my kcal
+  Brave Ask thread with Leo (Brave's search assistant), 27 Dec 2026 — "what is flexitarian", "i would like to hit 100-130g protein and keep my kcal
   to 2000 in a day", "is there an ideal level of animal vs plant protein from a health / longevity basis for a 56 year
   old man". source_url: https://search.brave.com/ask?q=what+is+flexitarian
   Video: The Proof with Simon Hill — "Harvard Research: How Much Plant-to-Animal Protein Ratio You Need For Healthy
