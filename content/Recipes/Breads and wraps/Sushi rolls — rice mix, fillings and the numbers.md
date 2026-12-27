@@ -6,6 +6,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Breads-and-wraps/Sushi-rolls-%E2%80%94-rice-mix,-fillings-and-the-numbers"
 source: >-
   Written 27 Dec 2026 from the rice-and-ratio work on the Multigrain note. Per-100 g figures: USDA
   and typical UK pack values — estimates, not lab values. Rice: 100 g dry makes about 250 g cooked;
