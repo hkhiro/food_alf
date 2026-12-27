@@ -26,6 +26,10 @@ source: >-
 
 # Bibimbap — tofu and mushroom, six portions
 
+**Video:** *How I make enough Bibimbap for the Whole Family (or Meal Prep)!* — Yeung Man Cooking, 15 Nov 2026, 15:16, ~319k views. <https://youtu.be/a4TnxEi_fBg>
+
+![](https://www.youtube.com/watch?v=a4TnxEi_fBg)
+
 > **Per portion: 493 g · 562 kcal · 37.7 g protein · 11.3 g fibre · 2.1 g salt · ratio 6.7.**
 > Six portions from one tray session and one pot of rice. **It is a 38 g protein bowl, not a 50 g one** — the tofu carries it and the rice dilutes it, so an add-on is what makes it a dinner that closes the day (table below).
 > The video's own version, at his 3 cups of rice and the full cup of gochujang, is **850 kcal and 4.9 g of salt a portion**. Related: [[Nutrition/Dinner]]

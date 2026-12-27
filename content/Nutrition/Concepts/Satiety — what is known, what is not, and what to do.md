@@ -17,6 +17,10 @@ source: >-
 
 # Satiety — what is known, what is not, and what to do
 
+**Video:** *Dr. Christopher Gardner: What’s the Real Protein Requirement for Muscle Growth—Plant vs Animal?* — TNE with Louisa Nicola, 30 Apr 2025, 1:02:37, ~106k views. <https://youtu.be/pHS_CD73VOY>
+
+![](https://www.youtube.com/watch?v=pHS_CD73VOY)
+
 **One line.** Satiety is not a feeling to chase. It is the sum of signals that stop a meal and delay the next. Part of it is engineered and testable. Most of it has never been measured beyond two hours.
 
 **My assessment (Alf):** the usable knowledge is big enough to build meals on; the claims sold in the name of "satiety" are not. Treat appetite science as engineering, not as a verdict on your willpower.

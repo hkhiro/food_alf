@@ -11,6 +11,10 @@ source: "https://youtu.be/Llp8pCmH4a0 — Dr Rupy Aujla, batch cook blocks. Watc
 
 # Batch cook blocks — three freezer bases and what they actually score
 
+**Video:** *My freezer meal prep for healthy high-protein dinners on busy weeks* — The Doctor's Kitchen, 24 May 2026, 9:29, ~179k views. <https://youtu.be/Llp8pCmH4a0>
+
+![](https://www.youtube.com/watch?v=Llp8pCmH4a0)
+
 > **The idea:** cook a flavour-heavy vegetable-and-legume base, freeze it in silicone blocks, and every dinner becomes "one block + whatever protein is in the fridge". 4–6 minutes from freezer to plate.
 > **The claim:** he keeps these in the freezer because he doesn't cook from scratch daily.
 > **The catch:** the video gives **no quantities at all**. Everything below is a reconstruction at plausible batch sizes — treat the numbers as ±20%, not lab figures.

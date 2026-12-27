@@ -15,6 +15,10 @@ source: >-
 
 # Seitan — what it is, and what to buy
 
+**Video:** *Best Proteins for Vegans and Vegetarians* — Healthline, 28 Nov 2023, 6:15, ~156k views. <https://youtu.be/mzJPiuEMh60>
+
+![](https://www.youtube.com/watch?v=mzJPiuEMh60)
+
 > [!note] Decision, 10 Nov 2026 — not buying it
 > Bob skipped seitan: on a veg day he will take his protein from soya, legumes and a pea-protein shake. Kept as reference: the numbers and the product list below are still right, and the vital-wheat-gluten route (72p per 100 g protein) stays the cheapest protein in the vault if he ever revisits it.
 

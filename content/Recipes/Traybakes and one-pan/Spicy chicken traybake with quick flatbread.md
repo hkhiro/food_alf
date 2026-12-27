@@ -23,6 +23,10 @@ source: >-
 
 # Spicy chicken traybake with quick flatbread
 
+**Video:** *Easy Chicken Traybake Dinners | Jamie Oliver* — Jamie Oliver, 13 Jul 2026, 32:10, ~262k views. <https://youtu.be/MGNZcHm3ZIo>
+
+![](https://www.youtube.com/watch?v=MGNZcHm3ZIo)
+
 > **With flatbread: 707 kcal · 37.9 g protein · 5.0 g fibre · ratio 5.36** at four portions. **Without: 444 kcal · 30.4 g · 2.8 g fibre · ratio 6.84.**
 > This is the weakest of the four and it is not the bread's fault: **37.9 g of protein fails his 45 g bar even with the bread**, and dropping the bread takes it to 30.4. Six thighs, or a tin of chickpeas, or both — otherwise this is a side dish with a chicken on it.
 > Related: [[Recipes/index]]

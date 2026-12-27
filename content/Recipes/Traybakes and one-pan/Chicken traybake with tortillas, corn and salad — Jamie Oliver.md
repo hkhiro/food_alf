@@ -25,6 +25,10 @@ source: >-
 
 # Chicken traybake with tortillas, corn and salad — Jamie Oliver
 
+**Video:** *Easy Chicken Traybake Dinners | Jamie Oliver* — Jamie Oliver, 13 Jul 2026, 32:10, ~262k views. <https://youtu.be/MGNZcHm3ZIo>
+
+![](https://www.youtube.com/watch?v=MGNZcHm3ZIo)
+
 **Two things in one segment, and they are costed apart below:** the **tray** (chicken, onions, tomatoes, smoked paprika) and the **plate** built round it (corn, tortillas, gem lettuce, yoghurt). Jamie cooks them together and serves them together, but they are separate jobs with separate numbers.
 
 > **The tray on its own: 487 kcal · 44.0 g protein · 2.1 g fibre · ratio 9.05** a portion at four. **Add the plate — corn, gem, yoghurt — and it is 561 kcal · 50.5 g · 3.7 g fibre · ratio 9.01. Add 1½ wholemeal tortillas and it is 830 kcal · 59.4 g · 9.2 g fibre · ratio 7.15.**

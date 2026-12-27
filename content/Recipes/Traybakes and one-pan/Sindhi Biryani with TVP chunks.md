@@ -17,6 +17,10 @@ source: >-
 
 # Sindhi Biryani with TVP chunks
 
+**Video:** *soya biryani recipe | soya chunks biryani recipe | meal maker biryani* — Hebbars Kitchen, 16 Sep 2017, 2:14, ~3.47M views. <https://youtu.be/QA7j19Rwess>
+
+![](https://www.youtube.com/watch?v=QA7j19Rwess)
+
 The other half of the batch day. Sindhi biryani is the layered one — potato in the masala, dried plums for sour-sweet, rice parboiled with whole spices, then finished sealed over low heat. Swap the meat for rehydrated TVP chunks and it becomes **31 g of protein a portion for 560 kcal**, which is the version worth keeping.
 
 > **Serves it with [[Recipes/Traybakes and one-pan/Sai Bhaji]]**, a spoon of raita and nothing else. The two pots together are the heritage plate: **786 kcal · 43 g protein · 23 g fibre** a serving.

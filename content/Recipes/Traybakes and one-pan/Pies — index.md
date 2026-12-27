@@ -10,6 +10,10 @@ public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Pies-%E2%80
 
 # Pies
 
+**Video:** *The One Pan Fish Meal To Feel Incredible & Heal The Body | Dr. Rupy Aujla* — The Doctor's Kitchen, 8 Oct 2024, 8:13, ~84k views. <https://youtu.be/c3Z6VcVEVA0>
+
+![](https://www.youtube.com/watch?v=c3Z6VcVEVA0)
+
 > A hot pie here is a dish with a top, not a shortcrust case: vegetables and a protein in a sauce, then a measured crumb or a mash. Pastry is the one ingredient that breaks the ratio, so it is not in the default. The bar is ratio ≥6 and 45–55 g protein a dinner portion; the numbers are first-pass calculations from standard composition tables (±15%).
 > Related: [[Recipes/index]] · [[Recipes/Eggs/index]] · [[Recipes/Breads and wraps/Pizza that clears 6 — three versions]]
 

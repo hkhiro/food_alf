@@ -11,6 +11,10 @@ source: "https://youtu.be/a4XwIQRBqCY — 'My easiest high-protein lunch for bus
 
 # Noodle jars — Dr Rupy's five-element formula
 
+**Video:** *My easiest high-protein lunch for busy days (ready in 5 minutes)* — The Doctor's Kitchen, 11 Oct 2026, 9:38, ~909k views. <https://youtu.be/a4XwIQRBqCY>
+
+![](https://www.youtube.com/watch?v=a4XwIQRBqCY)
+
 > **The idea:** build a cold jar the night before, pour boiling water on it at work, eat in 5 minutes. Three jars = three lunches.
 > **The formula:** flavour base → quick carb → fibre booster → three vegetables → core protein. Swap anything inside a slot and it still works.
 

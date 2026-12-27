@@ -18,6 +18,10 @@ channel: The Doctor's Kitchen
 
 # Broths — the Doctor's Kitchen (two recipes)
 
+**Video:** *My mum’s anti-inflammatory broth for immunity and gut health* — The Doctor's Kitchen, 22 Nov 2026, 9:49, ~522k views. <https://youtu.be/3hFkKXIOxvI>
+
+![](https://www.youtube.com/watch?v=3hFkKXIOxvI)
+
 > **One batch pot, one 30-minute pot.** The chicken broth is a real batch cook: 10 minutes of hands-on, 45 minutes simmering, **598 kcal · 54 g protein · 10.8 g fibre · 1.8 g salt a bowl (ratio 9.0)**, four bowls. The Spanish garlic broth is a 30-minute base that scores **4.6 on its own** and needs a protein dropped in the bowl — with hake it is **379 kcal · 36.6 g protein · 9.5 g fibre · 1.8 g salt (9.6)**.
 > Both freeze. Both are one pot, no chopping skill required.
 

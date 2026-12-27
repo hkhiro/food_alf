@@ -24,6 +24,9 @@ source: >-
 # Vegan diets don't work — a claim-by-claim check
 
 **Video:** *Vegan diets don't work. Here's why* — Joseph Everett (What I've Learned), 19 Mar 2023, 37:37, 1.75M views. <https://youtu.be/MpxgZGnEF7E>
+
+![](https://www.youtube.com/watch?v=MpxgZGnEF7E)
+
 **His sources, linked sentence by sentence:** <https://josepheverettwil.substack.com/p/vegan-diets-dont-work-heres-why> · **the B12 follow-up:** <https://josepheverettwil.substack.com/p/was-i-wrong-about-vegans-and-b12>
 
 **One line.** A well-built 38-minute case against veganism: about a third of it is sound, a third is real but oversold, and a third is the weakest corner of nutrition evidence. Take the list of gaps. Don't take the verdict.

@@ -23,6 +23,10 @@ source_url: https://youtu.be/R61fSdFEntE
 
 # Spreads — the Doctor's Kitchen (three recipes)
 
+**Video:** *3 quick high-protein lunches for better energy and gut health* — The Doctor's Kitchen, 19 Jul 2026, 9:08, ~405k views. <https://youtu.be/R61fSdFEntE>
+
+![](https://www.youtube.com/watch?v=R61fSdFEntE)
+
 > Three fridge spreads from one video · each makes **2 generous portions** · 8–15 min hands-on
 > **Sardine & white bean: 25 g protein, ratio 6.2** · **chickpea: 11 g, ratio 3.6** · **tofu cream cheese: 27 g, ratio 7.3**
 > Serve on one slice of [[Recipes/Breads and wraps/Doctor's Daily Bread|Doctor's Daily Bread]], in a wrap, or spooned over a bowl.

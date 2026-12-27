@@ -14,6 +14,10 @@ source: >-
 
 # The 1-2-3-4-5 plate — a prompt to remember it
 
+**Video:** *A nutritionist’s guide to 30g of protein and 10g of fibre in every meal with Dominique Ludwig* — The Doctor's Kitchen, 11 Aug 2026, 1:00:59, ~53k views. <https://youtu.be/A_kETOxjeWQ>
+
+![](https://www.youtube.com/watch?v=A_kETOxjeWQ)
+
 ![](https://media.mohinika.com/photos/Food/Nutrition/assets/one-two-three-four-five-plate.png?v=d02f88b7)
 
 *Generated from the prompt further down. The picture is the memory aid; the wording in it is the model's weakest part — check every label before you print one.*

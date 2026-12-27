@@ -17,6 +17,10 @@ source: https://youtu.be/yfZjmbrn1m8
 
 # Besan, farinata and socca — one flour, three countries, and the protein it hasn't got
 
+**Video:** *High-protein breakfast for energy and gut health | With chef Nina Parker* — The Doctor's Kitchen, 21 Feb 2025, 10:06, ~65k views. <https://youtu.be/yfZjmbrn1m8>
+
+![](https://www.youtube.com/watch?v=yfZjmbrn1m8)
+
 **Verdict: buy the flour, cook the Indian version, and stop calling any of these a protein breakfast.** Gram flour is 22 g protein per 100 g, which sounds like a lot and becomes 3–5 g per 100 kcal once water and oil are in the pan. It is a good *base*. The protein has to come from beside it.
 
 Source: *High-protein breakfast for energy and gut health*, Dr Rupy Aujla with chef Nina Parker, The Doctor's Kitchen, 9 m 12 s. The dish in the video is a courgette-and-tomato one-tray **farinata**.

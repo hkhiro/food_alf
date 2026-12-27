@@ -22,6 +22,10 @@ source_url: https://youtu.be/RQ8sI6NU6HM
 
 # Beans and greens — one base, three extensions
 
+**Video:** *1 Can of Beans and Some Greens Is All You Need* — Earthy Goodness Kitchen, 28 Oct 2026, 15:23, ~225k views. <https://youtu.be/RQ8sI6NU6HM>
+
+![](https://www.youtube.com/watch?v=RQ8sI6NU6HM)
+
 > One 30-minute white-bean-and-greens pot, then five extra minutes to turn it Thai-green, harissa, or pesto. **Base alone: 246 kcal / 12.7 g protein / 9.6 g fibre** a portion (ratio 5.2).
 > **With prawns it becomes dinner: 396 kcal / 34 g protein / 10.5 g fibre (ratio 8.6).** The pot is a carrier — the protein is what you put in it.
 

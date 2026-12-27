@@ -22,6 +22,10 @@ source: >-
 
 # Sticky miso chicken — one tray, rice and broccoli
 
+**Video:** *Easy Chicken Traybake Dinners | Jamie Oliver* — Jamie Oliver, 13 Jul 2026, 32:10, ~262k views. <https://youtu.be/MGNZcHm3ZIo>
+
+![](https://www.youtube.com/watch?v=MGNZcHm3ZIo)
+
 > **With rice: 824 kcal · 57.9 g protein · 4.4 g fibre · 2.5 g salt · ratio 7.02** at four portions. **Without: 556 kcal · 52.2 g · 3.4 g fibre · ratio 9.40.**
 > The best recipe in the set on protein — 1 kg of chicken legs does the work — and the worst on salt, because miso and soy are both salt bombs. **Rice is 269 kcal of the 824**; drop it and the ratio jumps to 9.4 with almost no protein lost.
 > Related: [[Recipes/index]]

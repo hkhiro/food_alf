@@ -20,6 +20,10 @@ source: >-
 
 # Plant protein — every option that exists, ranked the way that matters
 
+**Video:** *Best Proteins for Vegans and Vegetarians* — Healthline, 28 Nov 2023, 6:15, ~156k views. <https://youtu.be/mzJPiuEMh60>
+
+![](https://www.youtube.com/watch?v=mzJPiuEMh60)
+
 **Read this table by protein per 100 kcal, not protein per 100 g.** Per 100 g rewards dry weight and added gluten; per 100 kcal tells you what the food does to your ratio. Anything at 10+ is an anchor. Anything under 7 is a filler.
 
 | Food | Protein /100 g | kcal /100 g | **P per 100 kcal** | Fibre /100 g | Salt /100 g | Verdict |

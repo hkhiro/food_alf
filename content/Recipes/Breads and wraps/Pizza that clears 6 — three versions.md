@@ -23,6 +23,10 @@ protein_ratio: 9.2
 
 # Pizza that clears 6 — three versions
 
+**Video:** *$1 Pizza INSANE for Weight Loss* — Rahul Kamat, 20 Oct 2024, 5:33, ~305k views. <https://youtu.be/U9afqBWUTFo>
+
+![](https://www.youtube.com/watch?v=U9afqBWUTFo)
+
 > Pizza normally fails the ratio for one reason: **dough plus cheese is about 3.5 g protein per 100 kcal**, and no scattering of topping rescues it. Change the base and the same pizza lands at **8.1** (TVP keema), **9.2** (prawn) or **9.8** (chicken tikka). No cauliflower crust, no compromise on taste.
 > Three separate recipes below, one shared base. Numbers are per **whole pizza = two servings**.
 

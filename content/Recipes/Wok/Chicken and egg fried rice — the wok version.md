@@ -31,6 +31,10 @@ source: >-
 
 # Chicken and egg fried rice — the wok version
 
+**Video:** *Chinese 33 Clever Fried Rice Tricks That Will BLOW YOUR MIND & MAKE LIFE EASIER!!!* — Asian Solutions, 16 Jun 2026, 22:54, ~408k views. <https://youtu.be/Gey7TBA_aDI>
+
+![](https://www.youtube.com/watch?v=Gey7TBA_aDI)
+
 > **Serves 2 · 20 minutes from cold rice · one carbon steel wok.**
 > **A bowl (½ the wok): 674 kcal · 40.9 g protein · 4.2 g fibre · 1.5 g salt — ratio 6.1.**
 > The everyday plate, not the 7.4 bar: chicken thigh, three eggs, peas and spring onion. Breast instead of thigh takes it to 7.6.

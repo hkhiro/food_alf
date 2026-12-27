@@ -22,6 +22,10 @@ source: >-
 
 # Chicken and mushroom traybake — one tin of rice
 
+**Video:** *Easy Chicken Traybake Dinners | Jamie Oliver* — Jamie Oliver, 13 Jul 2026, 32:10, ~262k views. <https://youtu.be/MGNZcHm3ZIo>
+
+![](https://www.youtube.com/watch?v=MGNZcHm3ZIo)
+
 > **With rice: 720 kcal · 44.7 g protein · 6.5 g fibre · 1.16 g salt · ratio 6.21** at four portions. **Without: 451 kcal · 39.0 g · 5.5 g fibre · ratio 8.66.**
 > The best-engineered recipe of the four — one tin as the measure for water, rice and sauce, and it works. But **44.7 g protein is under his 45 g bar before the rice is even discussed**, and 39 g without it. The fix is a fifth thigh, not more rice.
 > Related: [[Recipes/index]]

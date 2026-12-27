@@ -17,6 +17,10 @@ source: >-
 
 # Bread, wraps and rice — the label test, worked
 
+**Video:** *The most harmful foods you should never eat - 6 foods to eat instead* — ZOE, 24 Sep 2026, 1:01:52, ~228k views. <https://youtu.be/17qzVH0Sbpc>
+
+![](https://www.youtube.com/watch?v=17qzVH0Sbpc)
+
 **Three staples, one division: carbohydrate ÷ fibre.** Bread, wraps and Indian rotis can pass it. Rice cannot — and that is the most useful thing on this page, because brown rice is sold as the healthy choice.
 
 ## The rule, as one sum

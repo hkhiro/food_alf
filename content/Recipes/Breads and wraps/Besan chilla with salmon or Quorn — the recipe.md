@@ -23,6 +23,10 @@ source: >-
 
 # Besan chilla with salmon or Quorn — the recipe
 
+**Video:** *High-protein breakfast for energy and gut health | With chef Nina Parker* — The Doctor's Kitchen, 21 Feb 2025, 10:06, ~65k views. <https://youtu.be/yfZjmbrn1m8>
+
+![](https://www.youtube.com/watch?v=yfZjmbrn1m8)
+
 > **Breakfast · 12 minutes · one pan · 34–40 g protein · no yoghurt.** The chilla is the **carb-and-fibre base** (legume flour, like a flatbread); the protein is salmon or Quorn; the kimchi does the job the yoghurt used to — acid, salt and live culture. Related: [[Recipes/Breads and wraps/Besan, farinata and socca — one flour, three countries, and the protein it hasn't got]]
 
 ## Ingredients

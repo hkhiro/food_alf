@@ -15,6 +15,10 @@ channel: Samurai Matcha
 
 # Ichiju-sansai 3-2-1 — the starter bowl
 
+**Video:** *WHY JAPANESE MEALS KEEP YOU THIN?* — Samurai Matcha, 24 Jan 2026, 18:40, ~612k views. <https://youtu.be/WDSs9Zrgj58>
+
+![](https://www.youtube.com/watch?v=WDSs9Zrgj58)
+
 > The Japanese 1-3 system, rebuilt for his numbers: **3 vegetable dishes, 2 proteins, 1 staple, 1 soup.** Same tray, same small plates, rice cut in half and a second protein put in its place. ~825 kcal, 57 g protein, 16 g fibre, **ratio 6.9 — 0.5 short of his current 7.4 bar** (see the correction at the end).
 
 ## Why 3-2-1 and not 1-3

@@ -24,6 +24,10 @@ source: >-
 
 # No-bake peanut, date and chocolate protein bars
 
+**Video:** *18g protein, 6g fibre, no bake protein bars* — The Doctor's Kitchen, 7 Sep 2026, 1:08, ~114k views. <https://youtu.be/Fa1RuyNf6U0>
+
+![](https://www.youtube.com/watch?v=Fa1RuyNf6U0)
+
 > **252 kcal · 14.7 g protein · 4.9 g fibre a bar** — 12 bars, 68 g each, no oven, 20 minutes of work and an hour in the fridge. **Protein score 5.8** — the top of "a treat", not a protein food, because the whey in the cupboard is 61 % protein.
 > With a 90 % isolate the same bar is **251 kcal · 19 g protein · score 7.5**. The recipe is fine; the powder is the variable.
 > Related: [[Recipes/Desserts/Protein desserts — after a meal]], [[Recipes/Desserts/Chocolate whey, walnut and date loaf]], [[Recipes/Bases and components/Skyr sauces]]
