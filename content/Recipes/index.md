@@ -152,6 +152,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 
 ## Bases and components
 
+- [[Recipes/Bases and components/Air-fryer soya chunks — crisp protein side]] — Our Food Lab's 15-minute air-fryer soya, rebuilt for dry chunks: **100 g dry = 468 kcal / 50.9 g protein / 10.3 g fibre / 1.76 g salt (ratio 10.9)**, one basket, 2 portions of **234 kcal / 25.4 g protein**. 180 °C, 15 min, shake at 7; the ¼ tsp salt in the rub is the only thing to watch
 - [[Recipes/Bases and components/Basmati rice — how to hydrate it]] — the method: rinse until the water runs clear, oil the base of the pan, 1 : 1½ water, lid on 10 min, rest 10 min. **150 g dry → ~350 g cooked**; 525 kcal / 11.3 g protein. For fried rice use 1 : 1¼ and cool it.
 - [[Recipes/Bases and components/261110 Dukkah — the protein topper]] — the crust for the fish, one jar, ~150 g, ten 15 g portions at 90 kcal and 3 g protein
 - [[Recipes/Bases and components/Refried black beans — the five-way base]] — PlantWhys: the base batch is a **fibre** dish not a protein one (175 kcal / 8.9 g protein / 9.2 g fibre a quarter). Extended plate with chicken, rice and yoghurt: **757 kcal / 65.5 g protein / 19.5 g fibre**, ratio 8.7

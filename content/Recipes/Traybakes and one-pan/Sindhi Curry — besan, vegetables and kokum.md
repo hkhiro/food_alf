@@ -127,6 +127,20 @@ source: "A Sindhi family recipe, shared December 2026 as an Apple Pages document
 | Vegetable | + 150 g spinach | 556 | 40.7 | 17.1 | 1.66 | 7.3 | free fibre, stir in for the last 3 min |
 | Vegetable | corn out | 519 | 38.8 | 15.2 | 1.63 | 7.5 | if you want the carbs lower still |
 
+## Two ways to plate it
+
+| Build | What it is | kcal | Protein | Fibre | Salt | Ratio |
+|---|---|---:|---:|---:|---:|---:|
+| **A — the dish above** | 250 g dry soya chunks soaked into the pot, 4 bowls | **548** | **39.7** | **16.3** | **1.63** | **7.2** |
+| B — the kadhi in its own right | the original pot, no soya, 4 bowls | 337 | 10.2 | 10.0 | 1.57 | 3.0 |
+| **B — the plate** | that bowl + a 50 g-dry [[Recipes/Bases and components/Air-fryer soya chunks — crisp protein side|air-fried soya side]], rub at ⅛ tsp, kadhi salt at ¾ tsp | **571** | **35.6** | **15.2** | **1.71** | **6.2** |
+| B + rice | the same with 80 g cooked basmati | 675 | 37.8 | 15.5 | 1.71 | 5.6 |
+| A + rice | the pot version with 80 g cooked basmati | 652 | 41.9 | 16.6 | 1.63 | 6.4 |
+
+- **The pot still wins the arithmetic** — 7.2 against 6.2, one pan, and no second salt decision.
+- **The side is for when the kadhi is the point**: a clean besan-and-vegetable curry with crisp chunks beside it. It only works if the kadhi's own salt drops to ¾ tsp and the rub is ⅛ tsp — at the full measures the plate is 2.1 g salt and loses its ratio.
+- **The deep-fried kachori that used to go with it stays in the past.** The air-fried side is the crunch now: 25 g of protein for 234 kcal, and no frying oil.
+
 ## Fridge / freezer
 
 - **Fridge 3 days**, lidded. It thickens as it sits; loosen with a splash of water and stir from the base — the besan settles.
@@ -155,6 +169,7 @@ Meal total with rice:                      651 kcal | 41.9 P | 16.6 fib | 1.63 s
 
 ## Related
 
+- [[Recipes/Bases and components/Air-fryer soya chunks — crisp protein side]] — the crisp protein side, 15 minutes at 180 °C
 - [[Recipes/Traybakes and one-pan/Sindhi Biryani with TVP chunks]] — the other half of a Sindhi plate
 - [[Recipes/Traybakes and one-pan/Sai Bhaji]] — the greens pot it sits beside
 - [[Recipes/Breads and wraps/Besan, farinata and socca — one flour, three countries, and the protein it hasn't got]] — why gram flour is a base, not a protein

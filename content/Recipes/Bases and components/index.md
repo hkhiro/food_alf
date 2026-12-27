@@ -13,6 +13,7 @@ modified: 2026-12-22
 
 ## Notes
 
+- [[Recipes/Bases and components/Air-fryer soya chunks — crisp protein side]]
 - [[Recipes/Bases and components/261110 Dukkah — the protein topper]]
 - [[Recipes/Bases and components/261128 Carb sides — what to put under a flavour bomb]]
 - [[Recipes/Bases and components/261128 Flavour bombs — what they score and the protein that fixes them]]
