@@ -48,12 +48,7 @@ The first dish to make, and the one worked to **7.0 g protein per 100 kcal**: be
 
 ## The mixed-grain rice base
 
-**Start at 80% white rice and 20% mixed grain, and increase it as you go** — her point is that the gut needs to warm up to the fibre. The quantities: 2 cups white rice, ¼ cup each black rice (the purple colour), pearl barley (the texture), millet (clumps and micronutrients), and a bean — black soybeans, or chickpeas, peas, kidney beans.
-
-1. Rinse 5–6 times, then **soak 30 minutes** (evenly plump grains).
-2. **Cook the beans first** — soaked beans simmered in fresh water for about 30 minutes until soft — then add them to the rice. Undercooked beans are the "crunchy and gassy" failure she warns about. Cook a batch and freeze the rest; add a handful from the freezer. **For the bibimbap build the beans are two-thirds of the cooked grain** — 100 g beans to 50 g rice a serving.
-3. **Water: 1 : 1.1, dry mix to water** in a rice cooker (1 : 1.4 if you forgot to soak — the result is less fluffy). A rice cooker is her top choice; the Instant Pot method on the [[Recipes/Bases and components/100 Banchan|100 Banchan page]] uses less water (1 : 0.9) because the pressure keeps the steam in.
-4. Fluff with a wet spatula. **Leave the lid ajar for 10–15 minutes** so the steam escapes, then cover and refrigerate: 4 days, or portion and freeze (1 month). Reheat 90 seconds covered with a splash of water.
+Her mixed-grain rice (japgokbap) — 80% white rice to 20% black rice, pearl barley, millet and a bean, soaked 30 minutes, 1 : 1.1 water — is its own note, with the rice-cooker and Instant Pot methods and a Sindhi dry khichdi: [[Recipes/Bases and components/Multigrain|Multigrain]].
 
 ## Every dish — a veg and a non-veg swap
 

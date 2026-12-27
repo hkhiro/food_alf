@@ -25,6 +25,7 @@ modified: 2026-12-27
 - [[Recipes/Bases and components/Basmati rice — how to hydrate it]]
 - [[Recipes/Bases and components/Batch cook blocks — three freezer bases and what they actually score]]
 - [[Recipes/Bases and components/Bibimbap]]
+- [[Recipes/Bases and components/Multigrain]]
 - [[Recipes/Bases and components/Dressings and sauces — the bowl book (pp. 22-27)]]
 - [[Recipes/Bases and components/Harissa — pastes, proteins and combinations]]
 - [[Recipes/Bases and components/Refried black beans — the five-way base]]

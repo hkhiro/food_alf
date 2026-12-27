@@ -87,6 +87,8 @@ The veg components also double as side dishes for the rest of the week, and the 
 ## Related
 
 - [[Recipes/Bases and components/Banchan Meal Prep]] — the full week's prep this bowl comes from: the other four dishes, fridge and freezer times, swaps
-- [[Recipes/Bases and components/100 Banchan]] — the 100-dish banchan catalogue and the mixed-grain rice method
+- [[Recipes/Bases and components/Multigrain]] — the grain base: Korean mixed-grain rice, Instant Pot rice and barley, and dry Sindhi khichdi
+- [[Recipes/Bases and components/100 Banchan]] — the 100-dish banchan catalogue and the plate it scores
+- [[Recipes/Bowls/Bibimbap — tofu and mushroom, six portions]] — the other bibimbap: a tofu-and-mushroom tray bake from the Yeung Man Cooking video (6.7)
 - [[Products/TVP ideas — chunks and mince]] — rehydrating, squeezing and browning soya mince
 - [[Recipes/Bases and components/index|Bases and components]] — the rest of the shelf this note sits on

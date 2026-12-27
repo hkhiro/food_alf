@@ -77,15 +77,9 @@ channel: Doobydobap
 5. **Dress each in its own bowl** — sesame oil, garlic, salt, sesame seeds. One mixing bowl and everything ends up tasting of the last thing.
 6. **Make the raw muchim on the day** (cucumber, radish). Two minutes, and it does not keep.
 
-## The grain base — rice and barley in the Instant Pot
+## The grain base
 
-The base under the banchan: **200 g basmati + 100 g pearl barley, dry**. A pressure cooker is the right tool here because on the hob the barley and the rice finish at different times (barley still chalky while the rice is soft).
-
-- **Water: 1 : 0.9, dry mix to water by volume** — less than the hob, because pressure keeps the steam in. That is Kimchimari's Instant Pot rule for Korean multigrain rice. 300 g dry is ~1.6 cups, so **about 1.4 cups / 340 ml** of water.
-- **HIGH pressure 18 minutes, then quick-release.** Do not let it natural-release — rice left sitting in the pot goes wet and mushy.
-- **Barley-heavy mixes** (half or more) take 2–3 minutes more pressure and a splash more water. Under-watered is the only failure that ruins the batch.
-- **Yield ~830 g cooked** from 300 g dry — 4 bowls of ~210 g or 5 of ~165 g. **Fridge 3–4 days**, or portion and freeze; reheat 90 s covered with a splash of water, 2 min from frozen.
-- **What it scores:** the batch is **1,048 kcal, 27 g protein, 17.6 g fibre — ratio 2.6**; a 60 g dry bowl is 210 kcal, 5.4 g protein, 3.5 g fibre. A **fibre and volume base, not a protein food** — which is why the banchan beside it and the main over it have to carry the protein.
+Rice and pearl barley in the Instant Pot — 200 g basmati + 100 g barley, 1 : 0.9 water, 18 minutes high, quick-release — has its own note with the Korean mixed-grain rice and a dry Sindhi khichdi: [[Recipes/Bases and components/Multigrain|Multigrain]].
 
 ## What the plate actually scores
 
