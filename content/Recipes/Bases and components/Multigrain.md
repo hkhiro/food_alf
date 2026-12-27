@@ -31,7 +31,7 @@ duration: 30:57
 | **Korean mix** (video: rice, black rice, barley, millet, a bean) | 372 kcal · 10.2 g P · 4.1 g fibre | 223 kcal · 6.1 g P · 2.5 g fibre | 2.7 |
 | **Rice + barley** (Instant Pot base) | ~350 kcal · ~9 g P · 5.9 g fibre | 210 kcal · 5.4 g P · 3.5 g fibre | 2.6 |
 | **Sindhi khichdi, dry** (rice + moong dal + ghee) | 389 kcal · 10.9 g P · 5.0 g fibre | 233 kcal · 6.5 g P · 3.0 g fibre | 2.8 |
-| **Indian-pantry multigrain** (recommended — rice, moong, chana, barley, oats) | 364 kcal · 13.1 g P · 7.8 g fibre | 218 kcal · 7.9 g P · 4.7 g fibre | 3.6 |
+| **Indian-pantry multigrain** (recommended — wholegrain basmati, moong, chana, barley, oats) | 365 kcal · 13.3 g P · 8.9 g fibre | 219 kcal · 8.0 g P · 5.3 g fibre | 3.6 |
 
 All four are **fibre and volume bases, not protein foods** (ratios 2.6–3.6 — the bibimbap build at [[Recipes/Bases and components/Bibimbap|7.0]] gets its protein from the mince, TVP or tempeh on top). What the mix buys you is fibre per calorie: the Indian-pantry mix is the best of the four, at 7.8 g fibre per 100 g dry against 4.1–5.9 for the others.
 
@@ -71,20 +71,21 @@ Sindhi khichdi is **rice and moong dal**, and it can be anywhere on a spectrum f
 
 ## 4. The recommendation — the Indian-pantry multigrain
 
-**50% rice · 20% moong dal · 10% chana dal · 10% pearl barley · 10% rolled oats.**
+**50% wholegrain basmati · 20% moong dal · 10% chana dal · 10% pearl barley · 10% rolled oats.**
 
 **Why mix your own:** UK supermarkets sell the grains separately (pearl barley, brown rice, porridge oats) but no Korean mixed-grain bag — and an Indian kitchen already has the two ingredients that make a mix worth eating, the dals. Why this one: the rice is the volume; the two dals are the only ingredients with real protein and fibre; the barley keeps the grains separate and gives chew; the oats soften. Every part is either in an Indian kitchen or a standard UK supermarket (pearl barley and porridge oats are in the grains aisle — no Asian grocery needed). No black rice, no millet.
 
-**Make a 1 kg jar:** 500 g rice (sona masoori or basmati), 200 g moong dal, 100 g chana dal, 100 g pearl barley, 100 g rolled oats. **364 kcal, 13.1 g protein, 7.8 g fibre per 100 g dry — ratio 3.6.**
+**Make a 1 kg jar:** 500 g wholegrain basmati (the bag you are finishing), 200 g moong dal, 100 g chana dal, 100 g pearl barley, 100 g rolled oats. **365 kcal, 13.3 g protein, 8.9 g fibre per 100 g dry — ratio 3.6.**
 
-1. **Soak 30 minutes**, rinse.
+1. **Soak 30–60 minutes**, rinse — wholegrain rice needs the soak more than white.
 2. **A tadka first:** 1 tbsp ghee or oil, 1 tsp cumin seeds, a bay leaf, 4–5 black peppercorns. Let them sizzle.
 3. Add the drained mix and stir-fry 1 minute; add salt.
-4. **Water 1 : 2 by volume** (200 ml per 100 g dry) in a pot: bring to the boil, cover, lowest heat **12–15 minutes**, then **rest 10 minutes off the heat**. Pressure cooker: 1 : 1.75, HIGH **8–10 minutes**, 10 minutes natural release. If the chana dal is still firm, add a splash of water and give it 5 more minutes.
+4. **Water 1 : 2 by volume** (200 ml per 100 g dry) in a pot: bring to the boil, cover, lowest heat **20–25 minutes** — wholegrain basmati is the slow grain now — then **rest 10 minutes off the heat**. Pressure cooker: 1 : 1.6, HIGH **15 minutes**, 10 minutes natural release. If the grains are still chalky, add a splash of water and give it 5 more minutes.
 5. Fork through. **Fridge 4 days**, freeze 1 month; reheat 90 s covered, 2 min from frozen.
 
-- **If you want it closer to her Korean mix:** use brown rice in place of half the white, and pearl millet (bajra) in place of the oats — 364 kcal, 12.7 g protein, 8.7 g fibre per 100 g dry.
-- **The two grains you can skip:** chana dal is the slowest to soften (soak it and give the pot the extra 5 minutes); if you drop it, move the 10% to moong dal.
+- **The same mix with white rice** (sona masoori or basmati): 364 kcal, 13.1 g protein, 7.8 g fibre per 100 g dry — the wholegrain costs one extra gram of fibre, not much.
+- **If the oats run out, pearl millet (bajra) is the same job:** 364 kcal, 12.7 g protein, 8.7 g fibre per 100 g dry.
+- **The one grain you can skip:** chana dal is the slowest to soften (soak it and give the pot the extra 5 minutes); if you drop it, move the 10% to moong dal.
 
 ## Related
 

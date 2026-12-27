@@ -161,7 +161,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 - [[Recipes/Bases and components/100 Banchan]] — the 100-dish banchan catalogue from one video: five techniques, fridge life, a batch hour, and the plate at 6.3 → 7.5
 - [[Recipes/Bases and components/Banchan Meal Prep]] — five gut-health meal-prep dishes with per-serving numbers, fridge and freezer times, and a veg and non-veg swap for each
 - [[Recipes/Bases and components/Bibimbap]] — the bibimbap at 7.0 g protein per 100 kcal: 100 g beans + 50 g rice per serving, 77 g chicken mince or 42 g dry TVP (tempeh option with the 200 g pack)
-- [[Recipes/Bases and components/Multigrain]] — four multigrain bases: Korean mixed-grain rice, Instant Pot rice and barley, dry Sindhi khichdi, and an Indian-pantry mix (rice, moong, chana, barley, oats) with no Asian grocery needed
+- [[Recipes/Bases and components/Multigrain]] — four multigrain bases: Korean mixed-grain rice, Instant Pot rice and barley, dry Sindhi khichdi, and an Indian-pantry mix (wholegrain basmati, moong, chana, barley, oats) with no Asian grocery needed
 - [[Recipes/Bases and components/Spreads — the Doctor's Kitchen (three recipes)]] — three fridge spreads from the video: sardine & white bean **400 kcal / 25 g protein / 11 g fibre a portion (ratio 6.2)**, herby tofu cream cheese **375 / 27 / 7.3**, curried chickpea **308 / 11 / 3.6** with the protein fix; all keep 3 days
 - [[Recipes/Bases and components/261128 Carb sides — what to put under a flavour bomb]]
 - [[Recipes/Bases and components/261128 Flavour bombs — what they score and the protein that fixes them]]
