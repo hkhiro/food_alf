@@ -27,6 +27,10 @@ source: >-
 
 # Air-fryer soya chunks — crisp, 180 °C, 15 minutes
 
+**Video:** *Try This Crispy Air Fryer Soya Recipe | Healthy Protein Snack in 15 Minutes* — Our Food Lab, 22 Oct 2025, 2:00, ~104k views. <https://youtu.be/IxTOPBP7lPU>
+
+![](https://www.youtube.com/watch?v=IxTOPBP7lPU)
+
 > **100 g dry chunks, one basket, 15 minutes: 50.9 g protein for 468 kcal — ratio 10.9.** Half of that (50 g dry) is **234 kcal · 25.4 g protein · 5.2 g fibre · 0.88 g salt** — the protein side that turns a besan kadhi bowl into a 36 g dinner.
 > Related: [[Recipes/Traybakes and one-pan/Sindhi Curry — besan, vegetables and kokum]] · TVP chunks in a sauce — garlic, ginger, whatever veg · [[Products/TVP ideas — chunks and mince]]
 
