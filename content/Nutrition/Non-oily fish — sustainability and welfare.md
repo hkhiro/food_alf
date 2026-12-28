@@ -44,7 +44,7 @@ Back to the labels and farming detail: Ethical and sustainable fish farming. Oil
 | **Sole** | Amber, improving | Stocks recovering after reduced pressure. | Occasional. |
 | **Seabass — wild, UK/France** | **Green** since 2025 | Slow-growing, late-maturing — recovery is fragile. Compliance has improved. | Good choice now, but don't make it weekly. |
 | **Farmed seabass / bream** | Good choice when ASC | Crowded pens, lice treatments, slaughter. | Fine with **ASC**. |
-| **Tilapia / pangasius** | Good choice when ASC | Warm-water ponds and cages; density and water quality are the issues. Plant-fed, so no wild-fish dependency. | Cheap protein; **ASC only**. |
+| **Tilapia / pangasius** | Good choice when ASC | Warm-water ponds and cages; density and water quality are the issues. Plant-fed, so no wild-fish dependency. | Cheap protein; **ASC only** — or an M&S own-label pack, whose published standard requires certified farms even when the logo is not printed. |
 | **Mussels** | **Green** — rope-grown | Farmed, **no feed at all**, filters the water. The lowest-impact animal protein there is. | **Best buy on the counter.** |
 | **Oysters** | **Green** | Same as mussels. | Best buy. |
 | **Prawns — ASC farmed** | Good choice | Tropical ponds: mangrove loss, effluent, chemicals — the ASC standard mitigates most of it. | Acceptable with **ASC**. |
