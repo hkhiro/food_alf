@@ -5,7 +5,7 @@ status: active
 owner: alf-health
 public: true
 public_url: "https://food.mohinika.com/Products/Plant-protein-%E2%80%94-every-option,-ranked"
-updated: 2026-12-23
+updated: 2026-12-25
 source: >-
   Product nutrition from Open Food Facts panels (UK listings, accessed 2026-11-08) and
   pack data; prices and links from Trolley.co.uk, same date. Protein density is protein
@@ -78,6 +78,8 @@ source: >-
 **Video checked — [Healthline's top-10 protein-rich plant foods](https://youtu.be/mzJPiuEMh60)** (Lisa, RD, 6 min). Two of its ten survive the maths here: **seitan** (their number one, now with its own page) and **soya**. One doesn't — **sprouted grain bread**, tested on [[Nutrition/Bread, wraps and rice — the label test, worked|the bread page]]. The rest of their list — lentils, hemp seeds, nutritional yeast, quinoa, nuts, beans, chia — are 3 to 8 per 100 kcal: real food, fillers by this metric, exactly as ranked below.
 
 **Second video — [DW News, why everybody is worked up about tofu](https://youtu.be/CRd2HXvlMTU)** (9 min). It explains the culture war and the subsidy economics rather than the numbers, and it raises the testosterone myth without producing the meta-analysis that kills it — both handled on [[Nutrition/Soya - the bad boy on the block]].
+
+**Third video — [Mark Stache, what the HECK is textured protein](https://youtu.be/sKQohYtA4K8)** (8:46, 17 Jun 2024, ~112k views). A home cook's TVP primer: single ingredient, steam-and-pressure extrusion, 80 kcal / 14 g protein / 7 g fibre a serving, and a Mongolian-beef-style plate at 314 kcal and 24 g. Checked line by line on [[Products/261225 Textured protein — the TVP video, checked]] — take the method and the price, drop the "same as your protein powder" comparison. Sponsored mid-roll by Lumen.
 
 ## The eight families, and what each is actually for
 

@@ -18,7 +18,12 @@ What to buy. Ranked by protein per 100 kcal, then judged on what it actually tas
 - [[Products/Seitan — what it is, and what to buy]]
 - [[Products/Soya — tofu, tempeh, chunks and milk]]
 - [[Products/TVP ideas — chunks and mince]]
+- [[Products/261225 Textured protein — the TVP video, checked]] — the Mark Stache TVP video, checked line by line
 - [[Products/Soya protein crisps vs TVP — and what to use instead]]
+
+## Devices and testing
+
+- [[Products/261225 Lumen — what one breath can and cannot tell you]] — the one-breath "fat or carbs" device: the validation numbers, the price, and what to spend the money on instead
 
 ## Protein powder
 
