@@ -56,7 +56,7 @@ The useful map is the **satiety cascade** (Blundell): sensory → cognitive → 
 
 ## What to do — the usable version
 
-1. **Protein at every meal: 25–40 g** — the arithmetic is in Protein targets — keeping it real.
+1. **Protein at every meal: 25–40 g** — the arithmetic is in [[Nutrition/Protein targets — keeping it real]].
 2. **Fibre 30–40 g a day**, mostly from legumes, oats and barley, vegetables, fruit, nuts and seeds; psyllium if a meal cannot deliver it.
 3. **Half the plate as vegetables; open with soup or salad.** Energy density first. Nuts, oils and cheese are the dense ones — measure them.
 4. **Do not drink the calories.** Water, tea, coffee, unsweetened soya or almond. A smoothie is a meal, not a drink.

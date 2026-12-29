@@ -81,7 +81,7 @@ The video is better than most of its genre: the mechanism is correct, the ratio 
 
 The practical takeaway is smaller than the video implies: **soak in water, not yoghurt; two days, not five.** Everything else is already right.
 
-**Related:** Protein targets — keeping it real · [[Products/Sweeteners — sugar, dates, jaggery, and the artificial ones, rated]]
+**Related:** [[Nutrition/Protein targets — keeping it real]] · [[Products/Sweeteners — sugar, dates, jaggery, and the artificial ones, rated]]
 
 ---
 

@@ -9,7 +9,7 @@ public_url: "https://food.mohinika.com/Nutrition/Concepts/The-1-2-3-4-5-plate-%E
 source: >-
   Dominique Ludwig's "1 2 3 4 5 principle" for composing a plate, from her interview with
   Dr Rupy Aujla, The Doctor's Kitchen, 11 Aug 2026 (https://youtu.be/A_kETOxjeWQ). Numbers
-  as she states them; the arithmetic check is in Protein targets — keeping it real.
+  as she states them; the arithmetic check is in [[Nutrition/Protein targets — keeping it real]].
 ---
 
 # The 1-2-3-4-5 plate — a prompt to remember it
@@ -102,5 +102,5 @@ olive and plum, thin olive outline, generous margins, portrait 4:5.
 
 ## Related
 
-- Protein targets — keeping it real — where 30 g a meal comes from, and why the total matters more than the split
+- [[Nutrition/Protein targets — keeping it real]] — where 30 g a meal comes from, and why the total matters more than the split
 - [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — what the fibre and the slower carbs are doing underneath

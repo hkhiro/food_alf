@@ -55,7 +55,7 @@ You cannot feel your RQ. But a stiff system has a familiar pattern:
 
 2. **One genuinely hard session a week.** The classic protocol with the best mitochondrial evidence is 4 × 4 minutes hard with 3 minutes easy between — hard enough that you can say a sentence, not a paragraph. On a trampoline or a bike, that is a real block of work, not a spike when you get carried away.
 3. **Lift — three or four times a week.** Muscle is the glucose sink. More of it means more sites clearing glucose and a smaller insulin response to the same meal.
-4. **Protein and fibre to target.** Protein protects the muscle doing the work; fibre flattens the glucose curve and feeds the gut. See Protein targets — keeping it real for the numbers.
+4. **Protein and fibre to target.** Protein protects the muscle doing the work; fibre flattens the glucose curve and feeds the gut. See [[Nutrition/Protein targets — keeping it real]] for the numbers.
 5. **Sleep 7 h+.** One bad night measurably worsens next-day insulin sensitivity. It is the most under-rated item on this list and the one most people have least of.
 6. **A shorter, earlier eating window.** Worth keeping — it reduces total intake, lowers the number of insulin spikes a day, and suits most people's appetite. But the fasting evidence is weaker than the internet suggests: in a 2024 systematic review of 34 studies — only 7 in humans — Storoschuk and colleagues found fasting-induced activation of the AMPK–PGC-1α axis in human muscle is **largely absent**, and concluded that fasting's metabolic benefits in humans track **caloric restriction, not mitochondrial biogenesis**. Training fasted is fine and pleasant; it is not, by itself, a mitochondrial stimulus. The work does the adapting. See §3.
 7. **Cold, and heat, at the margin.** See §4.
@@ -190,6 +190,6 @@ That last block is the thing no watch, ring or strap can give you, and it is the
 
 - [[Products/261225 Lumen — what one breath can and cannot tell you]] — the one-breath "fat or carbs" device reviewed: £279, R²≈0.2, no oxygen sensor
 - [High intensity in the gym — six options, what counts, how often](https://news.mohinika.com/Lifestyle/Health/261116-High-intensity-in-the-gym-%E2%80%94-six-options,-what-counts,-how-often) — what the intensity argument in §2 looks like in practice
-- Protein targets — keeping it real — the protein and fibre numbers this rests on
+- [[Nutrition/Protein targets — keeping it real]] — the protein and fibre numbers this rests on
 - 261118 Longevity — the five systems, the evidence, and the people selling it — the repair systems this feeds into, graded
 - 260813 Chrononutrition Dinner Timing — why the window is early, not just short

@@ -15,7 +15,7 @@ The measuring stick throughout is **protein per 100 kcal**.
 
 ## Start here
 
-- Protein targets — keeping it real — how much protein, why the 120 g figure is wrong for most people, and what it looks like spread across the day
+- [[Nutrition/Protein targets — keeping it real]] — how much protein, why the 120 g figure is wrong for most people, and what it looks like spread across the day
 - [[Nutrition/261027 10 ways to eat more protein — Autumn Bates]] — ten practical swaps, graded
 - Standing Principals for Diet — **the rulebook**: the numbers, the food principles, the three tests, effort tiers, the window and the repair rules
 
@@ -61,7 +61,7 @@ Start at [[Nutrition/Concepts/index|Concepts]]. Each page: what the concept clai
 
 - [[Nutrition/Concepts/index|Concepts]] — the concept explainers, collected
 - [[Nutrition/Eating Out/index|Eating Out]] — venues and orders as sold, plus [[Nutrition/Eating Out/Options not taken|Options not taken]]
-- [[Nutrition/Lidl Veggie Fruit boxes/index|Lidl veggie and fruit boxes]] — the £2 box as an exploration log
+- [[Products/Lidl Veggie Fruit boxes/index|Lidl veggie and fruit boxes]] — the £2 box as an exploration log
 - [[Nutrition/Vegan and Vegetarianism/index|Vegan and vegetarianism]] — the concept, the gaps, and the claim-by-claim check of the anti-vegan case
 
 ## Related
