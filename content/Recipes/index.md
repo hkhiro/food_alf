@@ -4,7 +4,7 @@ status: active
 owner: alf-health
 public: true
 created: 2026-12-20
-modified: 2026-12-28
+modified: 2026-12-29
 ---
 
 # Recipes
@@ -72,7 +72,7 @@ Filed by **format** — what the dish is, not the meal slot (an omelette is brea
 ## Wok
 
 - [[Recipes/Wok/TVP Mongolian beef — the rice-cooker soak and the pan version]] — Mark Stache's TVP Mongolian beef, rebuilt: **640 kcal / 50 g protein / 12.7 g fibre / 1.14 g salt** a plate (ratio 7.8), serves 1, 20 minutes. Both routes in one note — **rice-cooker soak (20 min, hands-off) and the kettle-and-bowl version (15 min)** — because the cooker only rehydrates; the squeeze and the hard sear do the work. Sauce without the commercial steak sauce: soy + teriyaki + honey + vinegar + cornflour, 1.14 g salt against ~3 g in the video.
-- [[Recipes/Wok/Soya fried multigrain rice — the wok version]] — two servings in the wok: **569 kcal / 40.7 g protein / 14.8 g fibre / 1.6 g salt** a bowl (ratio 7.1). Soya chunks 100 g dry carry the protein, multigrain rice the fibre; two eggs in; white rice drops it to 6.9, TVP mince swaps in at 7.2.
+- [[Recipes/Wok/Soya mince fried multigrain rice — the wok version]] — FEATR's "3 Ways To Make Your Rice Healthier" fried rice, rebuilt with soya mince: **538 kcal / 40.5 g protein / 15.7 g fibre / 1.65 g salt** a bowl (ratio 7.5). 90 g dry soya mince carries the protein, multigrain rice the fibre; 2 eggs, mushrooms, onion, carrot, spinach; 1 tbsp oil.
 - [[Recipes/Wok/Chicken and egg fried rice — the wok version]] — for Bob, two servings in the carbon steel wok: **674 kcal / 40.9 g protein / 4.2 g fibre / 1.5 g salt** a bowl (ratio 6.1). Chicken thigh, 3 eggs, peas, spring onion; day-old rice. Breast instead of thigh → 626 / 47.6 (7.6).
 - [[Recipes/Wok/Stir-fried noodles — udon and thin noodle, one wok]] — one wok, one sauce, two noodles with their own guardrails: **626–652 kcal / 51–54 g protein / ~10 g fibre** a bowl (ratio 7.8–8.3); the wok alone scores 10.1, so the noodle portion is 50 g dry or 100 g udon — chicken, soft egg and edamame; wholewheat noodles instead of the fried instant block: **528 kcal / 54.1 g protein / 9.2 g fibre** a bowl (rate 10.2), salt 2.5 g against 5–6 g in the packet version
 - [[Recipes/Wok/Black bean chicken stir-fry — broccoli, mushrooms, water chestnuts]] — 20 minutes, one wok: **543 kcal / 56.5 g protein / 8.2 g fibre / 1.67 g salt** a bowl with 150 g rice (ratio 10.4). One tablespoon of Lee Kum Kee is 2.3 g of salt, so no soy, no stock

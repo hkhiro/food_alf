@@ -150,7 +150,7 @@ Sindhi khichdi is **rice and moong dal**, and it can be anywhere on a spectrum f
 
 ## Related
 
-- [[Recipes/Wok/Soya fried multigrain rice — the wok version]] — the fried-rice plate built on this mix: 569 kcal · 40.7 g protein · 14.8 g fibre a bowl, ratio 7.1
+- [[Recipes/Wok/Soya mince fried multigrain rice — the wok version]] — the fried-rice plate built on this mix (FEATR's fried rice, soya mince in place of the chicken): 538 kcal · 40.5 g protein · 15.7 g fibre a bowl, ratio 7.5
 - [[Recipes/Bases and components/Banchan Meal Prep]] — the week's prep this grain base sits under: five dishes, fridge and freezer times, swaps
 - [[Recipes/Bases and components/Bibimbap]] — the bowl built to 7.0 g protein per 100 kcal
 - [[Recipes/Bases and components/100 Banchan]] — the 100-dish banchan catalogue and the plate it scores
