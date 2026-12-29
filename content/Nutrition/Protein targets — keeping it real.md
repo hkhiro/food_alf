@@ -11,6 +11,7 @@ updated: 2026-12-28
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Nutrition/Protein-targets-%E2%80%94-keeping-it-real"
 source: "Response to \"I stopped chasing 120g protein after learning this\" (Sparkle Bowl Journal, 13 Nov 2026, https://youtu.be/WyuUz8LZinA), with \"Stop Trying To Lose Weight & DO THIS Instead\" (Dr Rupy Aujla, The Doctor's Kitchen, 11 Sep 2024, https://youtu.be/H2Z50liVgio) as the closer fit. Checked against Morton et al. 2018 (BJSM meta-analysis), Levine et al. 2014 (Cell Metabolism, NHANES III), and the PROT-AGE / ESPEN protein recommendations for older adults. Added 23 Nov 2026: \"Why you can stop stressing about protein\" (Dr Christopher Gardner, TEDxBoston, https://youtu.be/mhJDUqZ3ZKc), with Helms et al. 2014 and Longland et al. 2016 for the deficit band. Added 2 Dec 2026: \"A nutritionist's guide to 30g of protein and 10g of fibre in every meal\" (Dominique Ludwig with Dr Rupy Aujla, The Doctor's Kitchen, 11 Aug 2026, https://youtu.be/A_kETOxjeWQ), and the plate method she teaches in it. Added 28 Dec 2026: \"The Health Advice Slowly Destroying Your Hormones, Youth & Longevity\" (Valter Longo with Mike Thurston, Hack You Media, 15 Apr 2026, https://youtu.be/rd6_pstl2cA), checked against Morton et al. 2018, Kazemi et al. 2020 (IGF-1 meta-analysis), Zhu et al. 2011 (2-year whey RCT, JBMR) and Guevara-Aguirre et al. 2011 (Laron cohort, n=99)."
 ---
 
