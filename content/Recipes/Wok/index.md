@@ -3,7 +3,7 @@ tags: [personal, health, food, nutrition, index, stir-fry, wok]
 status: active
 owner: alf-health
 created: 2026-12-15
-updated: 2026-12-25
+updated: 2026-12-29
 public: true
 ---
 
@@ -14,6 +14,7 @@ public: true
 
 ## The recipes
 
+- [[Recipes/Wok/Soya fried multigrain rice — the wok version]] — **569 kcal · 40.7 g protein · 14.8 g fibre · 1.6 g salt — ratio 7.1** a bowl (serves 2, 20 minutes from cold rice, plus a 20-minute soak). Soya chunks 100 g dry (336 kcal / 47.2 g P / 10 g fibre) are the protein; the multigrain rice is the fibre — white rice drops it to 6.9. Two eggs in or the plate is 6.9; TVP mince 90 g dry swaps in at 7.2.
 - [[Recipes/Wok/TVP Mongolian beef — the rice-cooker soak and the pan version]] — **640 kcal · 50 g protein · 12.7 g fibre · 1.1–1.6 g salt — ratio 7.8** a plate (serves 1, 20 minutes). Soya chunks soaked 20 min in a rice cooker, or 15 min in a bowl; **the soak is all the cooker does** — the squeeze and the hard sear still happen in the pan. Sauce rebuilt without commercial steak sauce: 1 tsp soy + 1 tsp teriyaki + honey + vinegar + cornflour, salt 1.1 g against ~3 g in the video.
 - [[Recipes/Wok/Black bean chicken stir-fry — broccoli, mushrooms, water chestnuts]] — **543 kcal · 56.5 g protein · 8.2 g fibre · 1.67 g salt — ratio 10.4** a bowl with 150 g cooked rice. Serves 2, 20 minutes. The best of the three. One tablespoon of black bean garlic sauce is 2.3 g salt — no soy, no stock. Do not marinate overnight.
 - [[Recipes/Wok/Soya chunk and edamame stir-fry — broccoli, carrot, pak choy]] — **542 kcal · 45 g protein · 21 g fibre · 2.5 g salt — ratio 8.3** rebuilt (serves 1, 10 minutes). As eaten it was 7.2 with 3.48 g salt. Highest fibre of the three. 40 g dry soya chunks = 131 g hydrated (3.3×) — weigh the dry weight.

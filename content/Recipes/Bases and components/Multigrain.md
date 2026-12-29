@@ -1,31 +1,38 @@
 ---
 tags: [food, grains, multigrain, rice, khichdi, sindhi, fibre, base, reference]
 date: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-29
 status: active
 owner: alf-health
 public: true
 public_url: "https://food.mohinika.com/Recipes/Bases-and-components/Multigrain"
 source: >-
-  Korean mixed-grain rice: Doobydobap, "How Koreans Meal Prep for Gut Health" (15 Feb 2026,
-  31 min), https://youtu.be/4bjuA4aRKNw. Rice-and-barley Instant Pot base: the 100 Banchan note
-  (Kimchimari rule, 1 : 0.9, 18 min high). Sindhi khichdi ("chhuri" / dry): Maryzkitchen and the
-  Sindhi family recipe at fuelingwithflavour.com (bay leaf, cumin, peppercorn, cardamom, cinnamon).
-  Per-100 g grain figures: USDA; estimates, not lab values.
-source_url: https://youtu.be/4bjuA4aRKNw
-channel: Doobydobap
-duration: 30:57
+  Lead video: Fiber China, "Rice But Make It HIGH FIBER (3 Simple Recipes)" (12 Apr 2026,
+  8:15), https://youtu.be/deqHJG49alU — white rice + green lentils + quinoa; white rice + pearled
+  barley; purple rice + black lentils + white rice + peas. Per-100 g grain figures added here
+  (USDA-style estimates). Korean mixed-grain rice: Doobydobap, "How Koreans Meal Prep for Gut
+  Health" (15 Feb 2026, 31 min), https://youtu.be/4bjuA4aRKNw. Rice-and-barley Instant Pot base:
+  the 100 Banchan note (Kimchimari rule, 1 : 0.9, 18 min high). Sindhi khichdi ("chhuri" / dry):
+  Maryzkitchen and the Sindhi family recipe at fuelingwithflavour.com (bay leaf, cumin,
+  peppercorn, cardamom, cinnamon). Grain figures: USDA; estimates, not lab values.
+source_url: https://youtu.be/deqHJG49alU
+channel: Fiber China
+duration: 08:15
 ---
 
 # Multigrain
 
-**Video:** *How Koreans Meal Prep for Gut Health* — Doobydobap, 15 February 2026, 31 min, ~2.6M views. <https://youtu.be/4bjuA4aRKNw>
+**Lead video:** *Rice But Make It HIGH FIBER (3 Simple Recipes)* — Fiber China, 12 April 2026, 8 min, ~95k views. <https://youtu.be/deqHJG49alU>
+
+![Rice But Make It HIGH FIBER — Fiber China (YouTube)](https://www.youtube.com/watch?v=deqHJG49alU)
+
+**The Korean meal-prep video:** *How Koreans Meal Prep for Gut Health* — Doobydobap, 15 February 2026, 31 min, ~2.6M views. <https://youtu.be/4bjuA4aRKNw>
 
 ![How Koreans Meal Prep for Gut Health — Doobydobap (YouTube)](https://www.youtube.com/watch?v=4bjuA4aRKNw)
 
 > Korean mixed-grain rice (japgokbap) from the meal-prep video, the rice-and-barley Instant Pot base from the [[Recipes/Bases and components/100 Banchan|100 Banchan]] set, the dry Sindhi khichdi — and one Indian-pantry mix that needs no trip to an Asian grocery.
 
-## The four mixes — 60 g dry a bowl
+## The mixes — 60 g dry a bowl
 
 | Mix | Per 100 g dry | 60 g dry bowl | Ratio |
 |---|--:|--:|--:|
@@ -33,8 +40,11 @@ duration: 30:57
 | **Rice + barley** (Instant Pot base) | ~350 kcal · ~9 g P · 5.9 g fibre | 210 kcal · 5.4 g P · 3.5 g fibre | 2.6 |
 | **Sindhi khichdi, dry** (rice + moong dal + ghee) | 389 kcal · 10.9 g P · 5.0 g fibre | 233 kcal · 6.5 g P · 3.0 g fibre | 2.8 |
 | **Indian-pantry multigrain** (recommended — wholegrain basmati, moong, chana, barley, oats) | 365 kcal · 13.3 g P · 8.9 g fibre | 219 kcal · 8.0 g P · 5.3 g fibre | 3.6 |
+| **Fiber China multigrain** (white rice, green lentils, quinoa) | 362 kcal · 13.4 g P · 5.1 g fibre | 217 kcal · 8.0 g P · 3.1 g fibre | 3.7 |
+| **Fiber China barley rice** (white rice, pearled barley) | 358 kcal · 8.6 g P · 8.8 g fibre | 215 kcal · 5.1 g P · 5.3 g fibre | 2.4 |
+| **Fiber China purple** (purple rice, black lentils, white rice — plus 75 g frozen peas at the cook) | 362 kcal · 13.3 g P · 5.5 g fibre | 217 kcal · 8.0 g P · 3.3 g fibre | 3.7 |
 
-All four are **fibre and volume bases, not protein foods** (ratios 2.6–3.6 — the bibimbap build at [[Recipes/Bases and components/Bibimbap|7.0]] gets its protein from the mince, TVP or tempeh on top). What the mix buys you is fibre per calorie: the Indian-pantry mix is the best of the four, at 7.8 g fibre per 100 g dry against 4.1–5.9 for the others.
+All of these are **fibre and volume bases, not protein foods** (ratios 2.4–3.7 — the bibimbap build at [[Recipes/Bases and components/Bibimbap|7.0]] gets its protein from the mince, TVP or tempeh on top). What the mix buys you is fibre per calorie: the Indian-pantry mix is still the pick, at **8.9 g fibre per 100 g dry with 13.3 g protein**; the Fiber China barley rice ties it on fibre (8.8 g) at half the protein.
 
 ## 1. The Korean mixed-grain rice — the video's recipe
 
@@ -88,6 +98,44 @@ Sindhi khichdi is **rice and moong dal**, and it can be anywhere on a spectrum f
 - **If the oats run out, pearl millet (bajra) is the same job:** 364 kcal, 12.7 g protein, 8.7 g fibre per 100 g dry.
 - **The one grain you can skip:** chana dal is the slowest to soften (soak it and give the pot the extra 5 minutes); if you drop it, move the 10% to moong dal.
 
+## 5. The Fiber China three — the lead video
+
+**White rice, three ways to add fibre and protein; two of them in a rice cooker, and none needing anything beyond a supermarket** (green lentils, quinoa, pearled barley, frozen peas). The video's frame is general: more fibre and protein in a white-rice diet, and a smaller blood-sugar response. Its quantities and method below; the numbers are ours.
+
+### Multigrain rice — white rice, green lentils, quinoa (rice cooker)
+
+**1 cup white rice · ½ cup green lentils · ½ cup tri-colour quinoa · 2–2½ cups water or stock.**
+
+1. **Sort the lentils, rinse, soak at least 30 minutes — an hour is her sweet spot.** The longer the soak, the more evenly they cook alongside the rice in a rice cooker.
+2. **Rinse the quinoa; soak it 20 minutes if you find quinoa bitter.** Optional, and she says it fixes the taste complaint.
+3. Everything into the rice cooker. **2 cups water or stock for fluffy; 2½–3 cups for sticky.** Stock is optional — plain leaves a neutral base for whatever goes on top.
+4. Rest 10 minutes; fork through. Her ratio is 1 : ½ : ½, and she says it can be flipped (1 cup lentils, ½ cup rice) — it still works.
+
+- **What it scores:** batch (361 g dry) **1,308 kcal · 48 g protein · 19 g fibre — ratio 3.7**; per 100 g dry 362 kcal · 13.4 g P · 5.1 g fibre; 60 g dry 217 kcal · 8.0 g P.
+
+### Barley rice — white rice and pearled barley (hob)
+
+**1 cup white rice · 1 cup pearled barley · 3 cups water.**
+
+1. **Rinse the barley** — she forgot and the pot went cloudy.
+2. **Barley first:** 1 cup barley + 2 cups water to the boil, then simmer **20–30 minutes**.
+3. Add the white rice and **1 more cup of water**; lid on, **20 minutes**.
+4. Frozen peas, mixed veg or mushrooms in at the end if you want them.
+
+- **What it scores:** batch (380 g dry) **1,361 kcal · 33 g protein · 34 g fibre — ratio 2.4**; per 100 g dry 358 kcal · 8.6 g P · 8.8 g fibre. **The fibre champion and the lightest on protein** — her "one cup of pearled barley adds about 30 g fibre" checks out (31 g). It needs a protein dish beside it.
+
+### Purple multigrain rice — purple rice, black lentils, white rice, peas (rice cooker)
+
+**½ cup purple (black) rice · ½ cup black lentils · ½ cup white rice · ½ cup frozen green peas · about 2 cups water.**
+
+1. Rinse. **Black lentils need no soaking** — she has never soaked them and the timing works.
+2. Rice cooker, water to the **2-cup line**, peas in.
+3. When it switches off, **leave the lid on 10 extra minutes** — her trick for the texture.
+
+- **What it scores:** the dry grain mix (276 g) is **999 kcal · 37 g protein · 15 g fibre — ratio 3.7**; with the 75 g peas, a batch of 1,060 kcal · 41 g protein · 20 g fibre. Per 100 g of the dry grains: 362 kcal · 13.3 g P · 5.5 g fibre.
+
+**My assessment (Alf):** these are honest high-fibre rice blends, not protein dishes — 2.4 to 3.7, the same band as the Korean mixes, so they are the base under a 7.0 plate, not the plate. **Cook the quinoa-and-lentil one** from this video: the most protein of the three (13.4 g per 100 g dry) with real fibre, and the soaking fixes the two usual faults (chalky lentils, bitter quinoa). The barley rice is for fibre, not protein. Two claims to discount: "purple rice has more antioxidants than blueberries" is unchecked and not a meaningful comparison (different compounds, portion-dependent), and "the quinoa makes it a complete protein" is about the amino-acid profile, not the amount. The **resistant starch** note — letting cooked rice cool before eating — is fair: it does raise resistant starch, modestly.
+
 ## Rolling it — kimbap and sushi
 
 **Yes for kimbap; only with a short-grain base for sushi.** Rice sticks when it is short-grained and starchy (high amylopectin); basmati — especially wholegrain — is long-grained and stays separate, which is exactly what makes it a good bowl grain and a bad roll grain.
@@ -102,6 +150,7 @@ Sindhi khichdi is **rice and moong dal**, and it can be anywhere on a spectrum f
 
 ## Related
 
+- [[Recipes/Wok/Soya fried multigrain rice — the wok version]] — the fried-rice plate built on this mix: 569 kcal · 40.7 g protein · 14.8 g fibre a bowl, ratio 7.1
 - [[Recipes/Bases and components/Banchan Meal Prep]] — the week's prep this grain base sits under: five dishes, fridge and freezer times, swaps
 - [[Recipes/Bases and components/Bibimbap]] — the bowl built to 7.0 g protein per 100 kcal
 - [[Recipes/Bases and components/100 Banchan]] — the 100-dish banchan catalogue and the plate it scores
