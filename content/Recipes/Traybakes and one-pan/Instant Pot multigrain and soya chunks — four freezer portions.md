@@ -55,7 +55,12 @@ source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry mult
 - [ ] **1 tbsp (15 g)** rice vinegar
 
 **The grain and the liquid**
-- [ ] **200 g** dry multigrain mix — the Indian-pantry mix: 50% wholegrain basmati, 20% moong dal, 10% chana dal, 10% pearl barley, 10% rolled oats
+- [ ] **200 g** dry multigrain mix — the Indian-pantry mix: 
+	- [x] 50% wholegrain basmati, 
+	- [ ] 20% moong dal, 
+	- [ ] 10% chana dal, 
+	- [ ] 10% pearl barley, 
+	- [ ] 10% rolled oats
 - [ ] **150 g** frozen peas
 - [ ] **380 ml** water
 
