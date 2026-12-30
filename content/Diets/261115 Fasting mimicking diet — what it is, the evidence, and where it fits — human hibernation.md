@@ -16,7 +16,7 @@ owner: alf-health
 created: 2026-12-30
 updated: 2026-12-30
 public: true
-public_url: "https://food.mohinika.com/Diets/261115-Fasting-mimicking-diet-%E2%80%94-what-it-is,-the-evidence,-and-where-it-fits"
+public_url: "https://food.mohinika.com/Diets/261115-Fasting-mimicking-diet-%E2%80%94-what-it-is,-the-evidence,-and-where-it-fits-%E2%80%94-human-hibernation"
 ---
 
 # Fasting mimicking diet — what it is, the evidence, and where it fits — human hibernation
