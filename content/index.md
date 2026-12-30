@@ -23,7 +23,7 @@ A working food and nutrition library to share: recipes with their numbers, the p
 ## The four sections
 
 - [[Nutrition/index|Nutrition]] — the principles and the practice: protein targets, the 1-2-3-4-5 plate, metabolic flexibility, label tests, where the food comes from
-- [[Diets/index|Diets]] — named diet protocols judged on the evidence, starting with the [[Diets/261115 Fasting mimicking diet — what it is, the evidence, and where it fits|fasting mimicking diet]]
+- [[Diets/index|Diets]] — named diet protocols judged on the evidence, starting with the [[Diets/261115 Fasting mimicking diet — what it is, the evidence, and where it fits — human hibernation|fasting mimicking diet]]
 - [[Recipes/index|Recipes]] — one note per dish, filed by format (eggs, traybakes and one-pan, wok, soups, bowls, breads, shakes, desserts, snacks, bases). Each recipe carries a `state`: `Seed` (written, not cooked) → `Cooked - Repeat` or `Cooked - Enhanced` (cooked; changes needed before it is a baseline)
 - [[Products/index|Products]] — what to buy: protein powder, plant proteins, dairy, cheese, eggs, cookware
 

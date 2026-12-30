@@ -13,7 +13,7 @@ Named diet protocols, judged on the evidence: what each claims, what the trials 
 
 ## Start here
 
-- [[Diets/261115 Fasting mimicking diet — what it is, the evidence, and where it fits]] — the 5-day fasting-mimicking diet: what it is, the trials, the muscle and autophagy claims, and how to do it without the kit
+- [[Diets/261115 Fasting mimicking diet — what it is, the evidence, and where it fits — human hibernation]] — the 5-day fasting-mimicking diet: what it is, the trials, the muscle and autophagy claims, and how to do it without the kit
 
 ## Related
 
