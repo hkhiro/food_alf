@@ -66,4 +66,4 @@ Start at [[Nutrition/Concepts/index|Concepts]]. Each page: what the concept clai
 
 ## Related
 
-- Food · [[Recipes/index|Recipes]] · [[Products/index|Products]] · Diets
+- Food · [[Recipes/index|Recipes]] · [[Products/index|Products]] · [[Diets/index|Diets]]
