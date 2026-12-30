@@ -30,6 +30,7 @@ modified: 2026-12-26
 - [[Recipes/Traybakes and one-pan/Harissa chicken and saffron rice traybake]]
 - [[Recipes/Traybakes and one-pan/Harissa coconut fish with black beans]]
 - [[Recipes/Traybakes and one-pan/Harissa prawn and pollock with chickpeas]]
+- [[Recipes/Traybakes and one-pan/Instant Pot multigrain and soya chunks — four freezer portions]]
 - [[Recipes/Traybakes and one-pan/Moroccan chicken stew]]
 - [[Recipes/Traybakes and one-pan/One-pan fish pie — chickpea-cream sauce and pistachio crumb]]
 - [[Recipes/Traybakes and one-pan/Pies — index]]
