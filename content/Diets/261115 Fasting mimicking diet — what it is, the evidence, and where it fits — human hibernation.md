@@ -23,7 +23,9 @@ public_url: "https://food.mohinika.com/Diets/261115-Fasting-mimicking-diet-%E2%8
 
 **Video:** *The Best Diet for Autophagy, Fat Loss AND Longevity has Been Discovered* — Thomas DeLauer, 15 Nov 2026, 55:38, with Dr Valter Longo (Longevity Institute, USC). https://youtu.be/JmFEeF8H0V8
 
-**The thesis in one line:** five days a month at roughly 770–1,100 kcal — high fat, low protein, low sugar — makes the body act as though it had fasted; repeating that two to four times a year, inside a 12-hour eating day, is Longo's pitch for metabolic health and longevity.
+![The Best Diet for Autophagy, Fat Loss AND Longevity has Been Discovered — Thomas DeLauer](https://youtu.be/JmFEeF8H0V8)
+
+**The thesis in one line:** five days a month at roughly 770–1,100 kcal — high fat, low protein, low sugar — makes the body act as though it had fasted; repeating that two to four times a year, inside a 12-hour eating day, is Longo's pitch.
 
 ## What it is
 
@@ -31,7 +33,7 @@ A 5-day eating plan that tastes like a diet but signals like a fast. Not water-o
 
 - **Calories:** about 1,100 kcal on day 1, then about 770 kcal on days 2–5 (Longo, 14:52). The trials describe 3,000–4,600 kJ a day — about 720–1,100 kcal.
 - **Composition:** high unsaturated fat, low protein, low sugar, low calories; plant-based, designed to feed gut bacteria.
-- **What it is meant to produce:** ketones 1–2 mmol/L (not the 6–7 of a long water fast), lower glucose, insulin and IGF-1. The signalling shift is the point, not the calories (16:07).
+- **What it is meant to produce:** ketones 1–2 mmol/L (not the 6–7 of a long water fast), lower glucose, insulin and IGF-1. The signalling shift is the point (16:07).
 - **After it:** day 6 is a planned return to normal eating; in mice, organs and immune cells shrink over the 5 days, then stem cells rebound on refeeding (10:59, 13:40).
 
 Sold as Prolon (L-Nutra): one 5-day kit costs about £150–165; the tested schedule is three cycles a month apart.
@@ -51,7 +53,7 @@ Sold as Prolon (L-Nutra): one 5-day kit costs about £150–165; the tested sche
   - IGF-1 fell about 22 ng/ml in the 2017 trial.
   - A 2024 re-analysis of trial bloods: median "biological age" 2.5 years lower after three cycles, independent of weight loss; lower liver fat; higher lymphoid-to-myeloid ratio. A second trial concurred; all exploratory.
 - **Autophagy:** the "it only switches on at day 5" claim (22:35) rests on a 30-person pilot published in *GeroScience* in 2026 — autophagic flux in blood cells (LC3B-II/I with chloroquine), two formulations incl. Prolon vs control. Between-group difference at the end of the 6-day intervention, not at all time points. L-Nutra-funded. Autophagy cannot be measured directly in a living human organ; a blood-cell marker is a proxy.
-- **His own analogy is hibernation.** From 47:44: water fasting is "hibernation", the FMD is "standby because we have some food"; could humans go into semi-hibernation? His evidence is a 1900 *BMJ* report of one Siberian family. He calls it pure speculation — and "trading reproduction for youthspan" (51:18) is the same idea. The title is not his claim.
+- **His own analogy is hibernation.** From 47:44: water fasting is "hibernation", the FMD is "standby because we have some food"; could humans go into semi-hibernation? His evidence is a 1900 *BMJ* report of one Siberian family. He calls it pure speculation ("trading reproduction for youthspan", 51:18, is the same idea). The title is not his claim.
 
 ## The other argument: daily fasting vs periodic
 
@@ -61,11 +63,11 @@ Sold as Prolon (L-Nutra): one 5-day kit costs about £150–165; the tested sche
 
 ## Where HIIT and metabolic flexibility fit
 
-The interview never says "metabolic flexibility", "HIIT" or "interval". Exercise comes up twice, both as a caution: "we don't prescribe it… always worried about people passing out" during the five days — walking, or at most training on day 1 or 2 (21:11) — and his claim that fasting drives autophagy "in another category compared to anything else", exercise included (22:35).
+The interview never says "metabolic flexibility", "HIIT" or "interval". Exercise comes up twice, both as a caution: "we don't prescribe it… always worried about people passing out" during the five days — walking, or at most training on day 1 or 2 (21:11) — and his claim that fasting drives autophagy "in another category", exercise included (22:35).
 
 - **A nutrition-only frame.** Every lever here is food — the fast, the protein, the timing. Exercise is a competing stressor to manage, not a lever to pull; the strongest single predictor of all-cause mortality, cardiorespiratory fitness (*JAMA Network Open* 2018), never comes up.
-- **The flexibility literature reads differently.** The strongest human evidence for changing the tissue — how well muscle switches fat and glucose — is contraction: one session raises insulin sensitivity for a day or more, and above Zone 2 consistently builds mitochondrial capacity (*Sports Med* 2025). One hard block a week, 4 × 4 minutes, is the classic protocol.
-- **Fasting does not do that job.** A 2024 systematic review found fasting-induced AMPK–PGC-1α activation in human muscle is largely absent; what benefit appears tracks calorie restriction, not mitochondrial biogenesis (*Metabolism* 2024).
+- **The flexibility literature reads differently.** The strongest human evidence for changing the tissue — how well muscle switches fat and glucose — is contraction: one session raises insulin sensitivity for a day or more; above Zone 2 consistently builds mitochondrial capacity (*Sports Med* 2025); one hard block a week, 4 × 4 min, is the classic protocol.
+- **Fasting does not do that job.** A 2024 systematic review found fasting-induced AMPK–PGC-1α activation in human muscle is largely absent; benefit tracks calorie restriction, not mitochondrial biogenesis (*Metabolism* 2024).
 - **No trial compares them** — FMD cycles against HIIT has never been run; different organs of evidence.
 - **The conflict is practical.** Five days at 720 kcal leaves no fuel for a hard session — hence the walking advice — so a cycle costs a HIIT day, not adds to it.
 
@@ -118,7 +120,7 @@ The boxed FMD is proprietary to USC and L-Nutra (2017 trial). The composition is
 **Solid**
 
 - A 5-day FMD lowers weight, waist and several risk markers over three months, most in those with a risk factor; mouse longevity and regeneration data are real and reproduced.
-- In healthy adults it is well tolerated: mild headache, fatigue, weakness; no serious adverse events.
+- In healthy adults: mild headache, fatigue, weakness; no serious adverse events.
 
 **Overstated**
 
