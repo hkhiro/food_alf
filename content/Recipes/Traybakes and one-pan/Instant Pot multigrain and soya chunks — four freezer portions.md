@@ -20,6 +20,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Instant-Pot-multigrain-and-soya-chunks-%E2%80%94-four-freezer-portions"
 portion: 1 of 4 (~500 g)
 protein_ratio: 7.5
 source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry multigrain mix from [[Recipes/Bases and components/Multigrain]] at its 1 : 1.6 pressure ratio, HIGH 15 min and 10 min natural release; soya chunks sautéed then pressure-cooked in the same pot. Chunks: his own pack panel (21 Dec 2026) 336 kcal / 47.2 g protein / 10.0 g fibre per 100 g dry. Multigrain mix 365 kcal / 13.3 g P / 8.9 g fibre per 100 g dry. Gochujang panel 227 kcal / 6.4 g P / 6.7 g salt per 100 g. Light soy 15 g salt per 100 g. Harissa (Le Phare Cap Bon) 72 kcal / 1.7 g salt per 100 g. Duo temperatures from the manual: Sauté Normal 160–176 °C, high pressure 115–118 °C, keep warm 63–78 °C. Standard composition tables for onion, carrot, peas, garlic, ginger — estimates, not lab figures."
