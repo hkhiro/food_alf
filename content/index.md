@@ -4,7 +4,7 @@ tags: [food, index]
 status: active
 owner: alf-health
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-30
 public: false
 ---
 
@@ -20,9 +20,10 @@ A working food and nutrition library to share: recipes with their numbers, the p
 5. cheat (alcohol) last.
 **The measuring stick:** protein per 100 kcal — the ratio that rewards you for eating well, not for eating a lot.
 
-## The three sections
+## The four sections
 
 - [[Nutrition/index|Nutrition]] — the principles and the practice: protein targets, the 1-2-3-4-5 plate, metabolic flexibility, label tests, where the food comes from
+- Diets — named diet protocols judged on the evidence, starting with the fasting mimicking diet
 - [[Recipes/index|Recipes]] — one note per dish, filed by format (eggs, traybakes and one-pan, wok, soups, bowls, breads, shakes, desserts, snacks, bases). Each recipe carries a `state`: `Seed` (written, not cooked) → `Cooked - Repeat` or `Cooked - Enhanced` (cooked; changes needed before it is a baseline)
 - [[Products/index|Products]] — what to buy: protein powder, plant proteins, dairy, cheese, eggs, cookware
 

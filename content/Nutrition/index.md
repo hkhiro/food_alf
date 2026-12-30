@@ -3,7 +3,7 @@ tags: [food, nutrition, index]
 status: active
 owner: alf-health
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-30
 public: true
 ---
 
@@ -66,4 +66,4 @@ Start at [[Nutrition/Concepts/index|Concepts]]. Each page: what the concept clai
 
 ## Related
 
-- Food · [[Recipes/index|Recipes]] · [[Products/index|Products]]
+- Food · [[Recipes/index|Recipes]] · [[Products/index|Products]] · Diets
