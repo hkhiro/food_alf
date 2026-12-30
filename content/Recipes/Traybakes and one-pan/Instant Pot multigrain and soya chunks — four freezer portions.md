@@ -17,7 +17,7 @@ tags:
 date: 2026-12-30
 updated: 2026-12-30
 status: active
-state: Seed
+state: Cooked - Enhanced
 owner: alf-health
 public: true
 public_url: "https://food.mohinika.com/Recipes/Traybakes-and-one-pan/Instant-Pot-multigrain-and-soya-chunks-%E2%80%94-four-freezer-portions"
@@ -32,7 +32,7 @@ source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry mult
 # Instant Pot multigrain and soya chunks — four freezer portions
 
 > **Serves 4 · ~50 minutes, 15 hands-on · one Instant Pot Duo · freezes 1 month.**
-> **A portion: 538 kcal · 40.6 g protein · 14.8 g fibre · 0.88 g salt — ratio 7.5.**
+> **A portion: 538 kcal · 40.6 g protein · 14.8 g fibre · 0.88 g salt — ratio 7.5.** (At the 30 g gochujang the step now calls for: 544 kcal · 40.8 g protein · 14.9 g fibre · 1.05 g salt.)
 > Multigrain base and soya chunks in one pot: sauté, then 15 minutes at pressure. **Chunks, not mince** — the pressure stage turns mince to porridge. **In the cooker, not a pan** — the Duo's Sauté mode browns them in the same pot. The sauce is the swappable part.
 > Related: [[Recipes/Bases and components/Multigrain|Multigrain]] · [[Recipes/Wok/Soya mince fried multigrain rice — the wok version|the wok version]] · [[Products/TVP ideas — chunks and mince|TVP ideas]] · [[Recipes/Traybakes and one-pan/index|Traybakes and one-pan]]
 
@@ -50,7 +50,7 @@ source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry mult
 - [ ] **1** carrot (100 g) — diced
 
 **The sauce — the gochujang build, swaps below**
-- [ ] **1 tbsp (20 g)** gochujang
+- [ ] **1½ tbsp (30 g)** gochujang — 20 g was mild on the first cook
 - [ ] **1 tbsp (15 g)** light soy sauce
 - [ ] **2 tbsp (30 g)** tomato purée — not ketchup
 - [ ] **1 tbsp (15 g)** rice vinegar
@@ -73,17 +73,17 @@ source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry mult
 - [ ] **1 tbsp (10 g)** sesame seeds
 - [ ] **No salt in the pot** — gochujang and soy already carry 3.4 g between them
 
-**Serves 4.** Per portion: **538 kcal · 40.6 g protein · 14.8 g fibre · 0.88 g salt** — ratio 7.5. About 500 g a portion, 4 tubs.
+**Serves 4.** Per portion: **538 kcal · 40.6 g protein · 14.8 g fibre · 0.88 g salt** — ratio 7.5. At the 30 g gochujang the step calls for: **544 kcal · 40.8 g protein · 14.9 g fibre · 1.05 g salt**. About 500 g a portion, 4 tubs.
 
 ## Steps
 
 - [x] **1 · Soak the grain mix.** **200 g mix** in a bowl, cold water to cover, **30–60 minutes**. Drain and rinse — throw the water away. (Chana dal is the slow grain; this soak is what makes the 15 minutes at pressure enough.)
 - [x] **2 · Simmer the chunks.** **250 g dry chunks** in **500 ml hot water + ½ Kallo vegetable cube** (2.5 g salt — Notes, his stock) — or plain boiling water — **10–15 minutes**. Drain in a sieve and press hard with a spoon: squeezed dry is the whole technique. About 700 g left. The simmering liquid goes down the sink — beany and salty, never into the pot.
-- [x] **3 · Sauté the base — Sauté, Normal (160–176 °C).** **1 tbsp oil**; **onion 150 g**, 4–5 minutes until soft and gold at the edges. **Garlic + ginger 40 g**, 45 seconds, fragrant not brown. **Gochujang 20 g + tomato purée 30 g**, 1 minute, stirring — it darkens and smells sweet. That bloom is the flavour.
+- [x] **3 · Sauté the base — Sauté, Normal (160–176 °C).** **1 tbsp oil**; **onion 150 g**, 4–5 minutes until soft and gold at the edges. **Garlic + ginger 40 g**, 45 seconds, fragrant not brown. **Gochujang 30 g + tomato purée 30 g** (20 g read mild on the first cook — Notes), 1 minute, stirring — it darkens and smells sweet. That bloom is the flavour.
 - [x] **4 · Brown the chunks — still Sauté, Normal.** The **squeezed chunks** in, pressed flat, **2 minutes** without stirring, then turn, **3–4 minutes** more until patches of colour. Two batches if you want a proper crust. Stir the **soy 15 g and vinegar 15 g** through, scraping the base.
 - [ ] **5 · The grain — same pot.** The **drained 200 g mix** and **380 ml water** in. Scrape the bottom hard with a wooden spoon until nothing sticks (this is the anti-"Food burn" step). **150 g frozen peas** on top, not stirred.
 - [ ] **6 · Pressure — HIGH 15 min, 10 min natural release.** Lid on, valve to Sealing, **Cancel → Pressure Cook → high → 15 min**. At the beep **wait 10 minutes**, then vent the rest. Chalky grain: 100 ml boiling water, 3 more minutes at high.
-- [ ] **7 · Finish.** Fork through, stir in **sesame oil 5 g** and **sesame seeds 10 g**. Taste — salt only if it needs it.
+- [ ] **7 · Finish.** Fork through, stir in **sesame oil 5 g** and **sesame seeds 10 g**. Taste — salt only if it needs it; **if it reads mild, stir 1 tsp gochujang per portion through** (the first cook did exactly that).
 
 **Not the Duo's "Multigrain" button** (40 min high — turns the peas and the dal to mush) **and not "Rice"** (low pressure, built for white rice). Pressure Cook, high, 15 minutes is the setting.
 
@@ -151,6 +151,7 @@ Instant Pot multigrain and soya chunks — gochujang (4 servings, ~2.1 kg cooked
 | Swap | kcal | protein | fibre | salt | ratio | Verdict |
 |---|---:|---:|---:|---:|---:|---|
 | **Soya chunks 250 g (this recipe)** | 538 | 40.6 g | 14.8 g | 0.88 g | 7.5 | The dish: bite, chew, holds through 15 min at pressure |
+| **Soya 125 g — half, his first cook (30 Dec 2026)** | 433 | 25.9 g | 11.7 g | 0.88 g | 6.0 | What he cooked: soft, good texture, but the ratio falls to 6.0. Pair with 200 g skyr or 2 eggs, or use the full 250 g next time |
 | Soya mince 250 g dry | 541 | 43.6 g | 19.2 g | 0.91 g | 8.1 | Higher ratio, +4 g fibre — but it collapses to khichdi. Add no extra water and don't stir it |
 | Chunks 200 g + edamame 250 g | 589 | 42.5 g | 17.3 g | 0.89 g | 7.2 | His 21 Dec split; more protein and fibre, 50 kcal more, ratio slips below the bar |
 | Quorn pieces 400 g | 425 | 25.9 g | 16.2 g | 1.37 g | 6.1 | No soak, but half the protein and more salt. Not this |
@@ -169,11 +170,15 @@ Instant Pot multigrain and soya chunks — gochujang (4 servings, ~2.1 kg cooked
 
 **Sauce — each replaces gochujang + soy + tomato purée + vinegar**
 
+Spoon measures (no scale): **1 tbsp gochujang = 20 g · 1 heaped tbsp white miso = 25 g · 1 tbsp soy or rice vinegar = 15 g · 2 tbsp tomato purée = 30 g · 1 tbsp honey = 21 g · 2 tbsp grated ginger = 30 g · 2 tbsp harissa = 30 g**. So the recipe's 30 g gochujang is **1½ tbsp**.
+
 | Swap | kcal | protein | fibre | salt | ratio | Verdict |
 |---|---:|---:|---:|---:|---:|---|
 | **Gochujang–soy (this recipe)** | 538 | 40.6 g | 14.8 g | 0.88 g | 7.5 | Sweet-hot, the one his pantry already does |
-| Gochujang 30 g, hotter | 544 | 40.8 g | 14.9 g | 1.05 g | 7.5 | +1 tsp for heat: +0.17 g salt a portion |
-| Miso–ginger: 25 g white miso + 15 g soy + 15 g vinegar + 30 g ginger | 534 | 40.7 g | 14.9 g | 1.28 g | 7.6 | Saltiest of the sauces (miso is 11.8 g salt/100 g). Rounder, Japanese |
+| **Gochujang 30 g — the first-cook fix** | 544 | 40.8 g | 14.9 g | 1.05 g | 7.5 | 20 g read mild (30 Dec 2026): +1 tsp a head, +0.17 g salt |
+| **Miso–gochujang: 25 g white miso + 20 g gochujang + 30 g purée + 15 g vinegar (no soy)** | 547 | 41.0 g | 15.0 g | 1.17 g | 7.5 | The tray-bake miso doing a second job: rounder and deeper than gochujang alone. Salt up 0.3 g — no soy in it for that reason |
+| **Gochujang–honey sticky: 30 g gochujang + 21 g honey + 15 g soy + 15 g vinegar** | 554 | 40.5 g | 14.8 g | 1.04 g | 7.3 | The sticky glaze his chicken tray does, in the pot. Sweeter, less acid — the sweetest sauce here |
+| Miso–ginger: 25 g white miso + 15 g soy + 15 g vinegar + 30 g ginger | 538 | 40.8 g | 14.9 g | 1.34 g | 7.6 | Rounder, Japanese, and the saltiest of the sauces (miso 12.8 g salt/100 g + soy) |
 | Harissa–tomato: 30 g Le Phare + 30 g purée + 1 tsp cumin + 1 tsp coriander | 533 | 40.3 g | 15.0 g | 0.16 g | 7.6 | Lowest salt by far, real heat. A 100 g dollop of Greek yoghurt at the table if it bites |
 | Curry–tomato: 8 g curry powder + 4 g turmeric + 30 g purée | 534 | 40.3 g | 15.6 g | 0.04 g | 7.6 | Mildest salt; the familiar smell. Add the spices with the garlic, not after |
 | Default, low-salt soy (7.5 g salt/100 g) | 538 | 40.6 g | 14.8 g | 0.65 g | 7.5 | Saves 0.23 g salt a portion — if that is the bottle you own |
@@ -198,8 +203,8 @@ Instant Pot multigrain and soya chunks — gochujang (4 servings, ~2.1 kg cooked
 
 - **Salt, concretely:** the 3.53 g in the pot is 2.06 g soy + 1.34 g gochujang + 0.13 g from veg and purée. So 0.88 g a portion, with no salt added anywhere.
 - **His stock (30 Dec 2026): Kallo organic vegetable cubes** — panel reads **0.99 g salt per 100 ml prepared**, one cube to 500 ml, so **~4.95 g salt a cube** (0 g protein, 35 kcal). For the chunk simmer use **half a cube (2.5 g salt) in 500 ml**, drain and squeeze, and the salt goes down the sink. Never use that liquid as the pot water; if you use stock for the 380 ml instead, ½ cube takes the portion from 0.88 g to ~1.35 g salt.
-- **The gochujang dose:** 20 g across 4 portions is 5 g (1 tsp) a head — mild-medium. 30 g for a proper kick; 40 g is the ceiling before the sugar and salt show.
+- **The gochujang dose:** the first cook (30 Dec 2026) read 20 g across 4 portions as mild — the step now says **30 g** (7.5 g a head, 544 kcal · 40.8 g protein · 1.05 g salt). 40 g is the ceiling (1.22 g salt a portion). The swap rows and the panels below are still at the original 20 g; add +6 kcal and +0.17 g salt for the 30 g build.
 - **Why 380 ml:** the mix's pressure ratio is 1 : 1.6 (320 ml for 200 g dry) minus the ~50 ml the sauce brings, plus ~100 ml for the chunks and the peas. A pressure cooker loses almost no water, so the ratio is the whole recipe.
 - **Wet chunks are the main failure mode** — 250 g dry soaks up ~500 ml; squeeze them like a sponge.
 - **The mix in the jar, checked against his cupboard (30 Dec 2026):** split moong dal (yellow, huskless) is 326 kcal · 23.9 g P · 9.4 g fibre per 100 g; whole moong is 347 · 23.9 · 16.3. The Multigrain note's 8.9 g fibre figure uses the USDA whole-mung row — a jar built on split moong lands at 7.2–7.9 g. Chana dal is the slow one; give the pot 5 more minutes or soak it longer.
-- **State:** Seed — written 30 Dec 2026, not cooked yet. Update to Cooked - Repeat or Cooked - Enhanced on the first cook.
+- **State:** Cooked - Enhanced — first cook 30 Dec 2026: soya soft, pot fine, sauce mild at 20 g (step 3 now says 30 g). He used **half the soya (125 g)** and froze the rest for a freeze/thaw test — result not in yet.
