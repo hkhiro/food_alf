@@ -40,6 +40,7 @@ source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry mult
 
 **The soak**
 - [ ] **250 g** dry soya chunks — his pack panel: 840 kcal · 118 g P · 25 g fibre (the 52 g/100 g brand average is not his pack)
+- [ ] **½ Kallo vegetable stock cube** — for the chunk simmer, in 500 ml (2.5 g salt; plain boiling water is fine too)
 
 **The pot**
 - [ ] **1 tbsp (15 g)** neutral oil — groundnut or rapeseed
@@ -76,12 +77,13 @@ source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry mult
 
 ## Steps
 
-- [ ] **1 · Soak the chunks.** **250 g dry chunks** in a bowl, cover with **~750 ml boiling water** from the kettle, **15 minutes**. Drain in a sieve and press hard with a spoon — squeezed dry is the whole technique. About 700 g left. (Bowl, not the pot: the pot stays dry for the sauté.)
-- [ ] **2 · Sauté the base — Sauté, Normal (160–176 °C).** **1 tbsp oil**; **onion 150 g**, 4–5 minutes until soft and gold at the edges. **Garlic + ginger 40 g**, 45 seconds, fragrant not brown. **Gochujang 20 g + tomato purée 30 g**, 1 minute, stirring — it darkens and smells sweet. That bloom is the flavour.
-- [ ] **3 · Brown the chunks — still Sauté, Normal.** The **squeezed chunks** in, pressed flat, **2 minutes** without stirring, then turn, **3–4 minutes** more until patches of colour. Two batches if you want a proper crust. Stir the **soy 15 g and vinegar 15 g** through, scraping the base.
-- [ ] **4 · The grain — same pot.** **200 g mix** and **380 ml water** in. Scrape the bottom hard with a wooden spoon until nothing sticks (this is the anti-"Food burn" step). **150 g frozen peas** on top, not stirred.
-- [ ] **5 · Pressure — HIGH 15 min, 10 min natural release.** Lid on, valve to Sealing, **Cancel → Pressure Cook → high → 15 min**. At the beep **wait 10 minutes**, then vent the rest. Chalky grain: 100 ml boiling water, 3 more minutes at high.
-- [ ] **6 · Finish.** Fork through, stir in **sesame oil 5 g** and **sesame seeds 10 g**. Taste — salt only if it needs it.
+- [ ] **1 · Soak the grain mix.** **200 g mix** in a bowl, cold water to cover, **30–60 minutes**. Drain and rinse — throw the water away. (Chana dal is the slow grain; this soak is what makes the 15 minutes at pressure enough.)
+- [ ] **2 · Simmer the chunks.** **250 g dry chunks** in **500 ml hot water + ½ Kallo vegetable cube** (2.5 g salt — Notes, his stock) — or plain boiling water — **10–15 minutes**. Drain in a sieve and press hard with a spoon: squeezed dry is the whole technique. About 700 g left. The simmering liquid goes down the sink — beany and salty, never into the pot.
+- [ ] **3 · Sauté the base — Sauté, Normal (160–176 °C).** **1 tbsp oil**; **onion 150 g**, 4–5 minutes until soft and gold at the edges. **Garlic + ginger 40 g**, 45 seconds, fragrant not brown. **Gochujang 20 g + tomato purée 30 g**, 1 minute, stirring — it darkens and smells sweet. That bloom is the flavour.
+- [ ] **4 · Brown the chunks — still Sauté, Normal.** The **squeezed chunks** in, pressed flat, **2 minutes** without stirring, then turn, **3–4 minutes** more until patches of colour. Two batches if you want a proper crust. Stir the **soy 15 g and vinegar 15 g** through, scraping the base.
+- [ ] **5 · The grain — same pot.** The **drained 200 g mix** and **380 ml water** in. Scrape the bottom hard with a wooden spoon until nothing sticks (this is the anti-"Food burn" step). **150 g frozen peas** on top, not stirred.
+- [ ] **6 · Pressure — HIGH 15 min, 10 min natural release.** Lid on, valve to Sealing, **Cancel → Pressure Cook → high → 15 min**. At the beep **wait 10 minutes**, then vent the rest. Chalky grain: 100 ml boiling water, 3 more minutes at high.
+- [ ] **7 · Finish.** Fork through, stir in **sesame oil 5 g** and **sesame seeds 10 g**. Taste — salt only if it needs it.
 
 **Not the Duo's "Multigrain" button** (40 min high — turns the peas and the dal to mush) **and not "Rice"** (low pressure, built for white rice). Pressure Cook, high, 15 minutes is the setting.
 
@@ -195,6 +197,7 @@ Instant Pot multigrain and soya chunks — gochujang (4 servings, ~2.1 kg cooked
 ## Notes
 
 - **Salt, concretely:** the 3.53 g in the pot is 2.06 g soy + 1.34 g gochujang + 0.13 g from veg and purée. So 0.88 g a portion, with no salt added anywhere.
+- **His stock (30 Dec 2026): Kallo organic vegetable cubes** — panel reads **0.99 g salt per 100 ml prepared**, one cube to 500 ml, so **~4.95 g salt a cube** (0 g protein, 35 kcal). For the chunk simmer use **half a cube (2.5 g salt) in 500 ml**, drain and squeeze, and the salt goes down the sink. Never use that liquid as the pot water; if you use stock for the 380 ml instead, ½ cube takes the portion from 0.88 g to ~1.35 g salt.
 - **The gochujang dose:** 20 g across 4 portions is 5 g (1 tsp) a head — mild-medium. 30 g for a proper kick; 40 g is the ceiling before the sugar and salt show.
 - **Why 380 ml:** the mix's pressure ratio is 1 : 1.6 (320 ml for 200 g dry) minus the ~50 ml the sauce brings, plus ~100 ml for the chunks and the peas. A pressure cooker loses almost no water, so the ratio is the whole recipe.
 - **Wet chunks are the main failure mode** — 250 g dry soaks up ~500 ml; squeeze them like a sponge.
