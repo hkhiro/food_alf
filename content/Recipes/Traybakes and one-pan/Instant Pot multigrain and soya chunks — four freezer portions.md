@@ -57,10 +57,13 @@ source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry mult
 **The grain and the liquid**
 - [ ] **200 g** dry multigrain mix — the Indian-pantry mix: 
 	- [x] 50% wholegrain basmati, 
-	- [ ] 20% moong dal, 
-	- [ ] 10% chana dal, 
+	- [x] 20% split moong dal, 
+	- [x] 10% chana dal, 
 	- [ ] 10% pearl barley, 
-	- [ ] 10% rolled oats
+	- [x] 10% rolled jumbo oats
+	- [ ] 10% pearl barley — out:
+		- [x] **swap to 10% bulgur wheat**, or 
+		- [ ] 15% whole moong + 15% split moong — carrier rows in Swaps
 - [ ] **150 g** frozen peas
 - [ ] **380 ml** water
 
@@ -156,6 +159,8 @@ Instant Pot multigrain and soya chunks — gochujang (4 servings, ~2.1 kg cooked
 | Swap | kcal | protein | fibre | salt | ratio | Verdict |
 |---|---:|---:|---:|---:|---:|---|
 | **Multigrain mix 200 g (this recipe)** | 538 | 40.6 g | 14.8 g | 0.88 g | 7.5 | The Indian-pantry mix, 60% basmati with dals and barley |
+| **His jar, no barley: bulgur 10%** | 535 | 40.7 g | 14.0 g | 0.88 g | 7.6 | 50% basmati · 20% split moong · 10% chana · 10% bulgur · 10% oats. Bulgur softens — thickens, doesn't chew |
+| **His jar, whole moong: 15% split + 15% whole** | 536 | 41.3 g | 14.3 g | 0.88 g | 7.7 | The better jar: +1.5 g fibre. Whole moong wants a 60-min soak; still chunky at 15 min high |
 | White-rice multigrain mix 200 g | 538 | 40.5 g | 14.3 g | 0.88 g | 7.5 | Loses 0.5 g fibre and nothing else. No reason |
 | Half the grain, 100 g (water 300 ml) | 447 | 37.3 g | 12.6 g | 0.88 g | 8.3 | A lighter plate; protein drops 3 g — fine at lunch |
 | No grain at all | 356 | 34.0 g | 10.4 g | 0.88 g | 9.5 | A soya-and-veg stew, not a pilaf; short of a dinner |
@@ -193,4 +198,5 @@ Instant Pot multigrain and soya chunks — gochujang (4 servings, ~2.1 kg cooked
 - **The gochujang dose:** 20 g across 4 portions is 5 g (1 tsp) a head — mild-medium. 30 g for a proper kick; 40 g is the ceiling before the sugar and salt show.
 - **Why 380 ml:** the mix's pressure ratio is 1 : 1.6 (320 ml for 200 g dry) minus the ~50 ml the sauce brings, plus ~100 ml for the chunks and the peas. A pressure cooker loses almost no water, so the ratio is the whole recipe.
 - **Wet chunks are the main failure mode** — 250 g dry soaks up ~500 ml; squeeze them like a sponge.
+- **The mix in the jar, checked against his cupboard (30 Dec 2026):** split moong dal (yellow, huskless) is 326 kcal · 23.9 g P · 9.4 g fibre per 100 g; whole moong is 347 · 23.9 · 16.3. The Multigrain note's 8.9 g fibre figure uses the USDA whole-mung row — a jar built on split moong lands at 7.2–7.9 g. Chana dal is the slow one; give the pot 5 more minutes or soak it longer.
 - **State:** Seed — written 30 Dec 2026, not cooked yet. Update to Cooked - Repeat or Cooked - Enhanced on the first cook.

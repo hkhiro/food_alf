@@ -97,6 +97,9 @@ Sindhi khichdi is **rice and moong dal**, and it can be anywhere on a spectrum f
 - **The same mix with white rice** (sona masoori or basmati): 364 kcal, 13.1 g protein, 7.8 g fibre per 100 g dry — the wholegrain costs one extra gram of fibre, not much.
 - **If the oats run out, pearl millet (bajra) is the same job:** 364 kcal, 12.7 g protein, 8.7 g fibre per 100 g dry.
 - **The one grain you can skip:** chana dal is the slowest to soften (soak it and give the pot the extra 5 minutes); if you drop it, move the 10% to moong dal.
+- **No pearl barley → bulgur wheat, same 10%** — what his cupboard actually holds (30 Dec 2026). Bulgur: 342 kcal · 12.3 g P · 12.5 g fibre per 100 g, against barley 352 · 9.9 · 15.6. It is pre-steamed cracked wheat, so in a 15-minute pressure cook it goes soft and thickens the pot rather than giving barley's chew.
+- **Split moong and whole moong are not the same grain on fibre.** Split (yellow, huskless) is 326 kcal · 23.9 g P · **9.4 g fibre** per 100 g; whole moong is 347 · 23.9 · **16.3 g**. The 8.9 g fibre figure above uses the USDA whole-mung row, so a jar built on split moong lands at 360 kcal · 13.5 g P · 7.2 g fibre. Whole moong needs a 60-minute soak and is still chunky at 15 minutes high pressure; split needs nothing.
+- **The jar from his own cupboard:** 500 g wholegrain basmati, 200 g split moong dal, 100 g chana dal, 100 g bulgur wheat, 100 g rolled oats → **360 kcal · 13.5 g P · 7.2 g fibre per 100 g dry (ratio 3.8)**. Swap the bulgur for 150 g whole moong (and 150 g split moong) and it reads **361 · 14.7 · 7.9 (ratio 4.1)** — the better jar if the soak is not a problem.
 
 ## 5. The Fiber China three — the lead video
 
