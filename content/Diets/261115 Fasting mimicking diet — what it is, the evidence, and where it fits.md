@@ -31,15 +31,15 @@ A 5-day eating plan that tastes like a diet but signals like a fast. Not water-o
 - **Calories:** about 1,100 kcal on day 1, then about 770 kcal on days 2–5 (Longo, 14:52). The trials describe 3,000–4,600 kJ a day — about 720–1,100 kcal.
 - **Composition:** high in unsaturated fat, low in protein, low in sugar, low in calories; plant-based and designed to feed gut bacteria.
 - **What it is meant to produce:** ketones of 1–2 mmol/L (not the 6–7 of a long water fast), lower glucose, insulin and IGF-1. The shift in signalling is the point, not the calorie count (16:07).
-- **After it:** day 6 is a planned return to normal eating; the mouse work has organs and immune cells shrinking over the 5 days, then stem cells rebounding on refeeding (10:59, 13:40).
+- **After it:** day 6 is a planned return to normal eating; in mice, organs and immune cells shrink over the 5 days, then stem cells rebound on refeeding (10:59, 13:40).
 
 Sold as Prolon (L-Nutra): one 5-day kit costs about £150–165; the tested schedule is three cycles a month apart.
 
 ## The why — weight loss
 
-- **It works, modestly, and not by magic.** In the 100-person randomised trial (three cycles over three months): weight −2.6 kg vs +0.1 kg for the control; waist −4.1 cm vs −0.8 cm; IGF-1 down 22 ng/ml; systolic blood pressure −4.5 mmHg.
-- **The arithmetic is ordinary.** Fifteen days at about 1,000 kcal is ~13,500 kcal less over three months — roughly 150 kcal a day. 2.6 kg is what that buys.
-- **Not better than a plain diet.** 60 women, two months: a 5-day FMD vs a 500 kcal/day deficit. Weight −1.13 kg vs −2.29 kg (not significant). The FMD did better on muscle mass, resting metabolic rate and insulin resistance.
+- **It works, modestly, and not by magic.** 100-person randomised trial, three cycles over three months: weight −2.6 vs +0.1 kg; waist −4.1 vs −0.8 cm; IGF-1 −22 ng/ml; systolic BP −4.5 mmHg.
+- **The arithmetic is ordinary.** Fifteen days at ~1,000 kcal is ~13,500 kcal less over three months — 150 kcal a day. 2.6 kg is what that buys.
+- **Not better than a plain diet.** 60 women, two months: 5-day FMD vs a 500 kcal/day deficit. Weight −1.13 vs −2.29 kg (ns); FMD better on muscle mass, resting metabolic rate, insulin resistance.
 - **The muscle claim is where he leans hardest** (6:06): "six or seven trials" show no loss of lean mass. Best head-to-head: a 4-month Mediterranean diet in overweight hypertensive adults — same weight and fat lost; three months later the Mediterranean group had lost fat-free mass, the FMD group had not. But an FMD day carries only a few tens of grams of protein — five days of that cannot supply anything like the protein that protects muscle in a cut.
 - **Who loses most:** people who start with a risk factor — higher BMI, glucose, blood pressure — not the already-healthy (post-hoc, 2017).
 
@@ -48,27 +48,27 @@ Sold as Prolon (L-Nutra): one 5-day kit costs about £150–165; the tested sche
 - **The chain:** IGF-1, insulin and PKA down; repair up. In mice, bimonthly FMD cycles from middle age extended lifespan, cut cancer and skin lesions, lowered visceral fat, rejuvenated the immune system and slowed bone loss; in old mice, memory and neurogenesis improved (*Cell Metabolism* 2015).
 - **In humans there are no mortality data at all.** Not one trial has measured deaths, heart attacks, cancer or dementia. What exists are proxy markers:
   - IGF-1 fell about 22 ng/ml in the 2017 trial.
-  - A 2024 re-analysis of trial bloods: median "biological age" 2.5 years lower after three cycles, independent of weight loss; lower liver fat; higher lymphoid-to-myeloid ratio (a marker of immune age). A second trial gave nearly the same result; all exploratory.
-- **Autophagy:** the "it only switches on at day 5" claim (22:35) rests on a 30-person pilot published in *GeroScience* in 2026 — autophagic flux in blood cells (LC3B-II/I with chloroquine), two FMD formulations including Prolon vs control. Significant between-group difference at the end of the 6-day intervention, but not at all time points. Sponsored by L-Nutra. Autophagy cannot be measured directly in a living human organ; a blood-cell marker is a proxy.
+  - A 2024 re-analysis of trial bloods: median "biological age" 2.5 years lower after three cycles, independent of weight loss; lower liver fat; higher lymphoid-to-myeloid ratio. A second trial concurred; all exploratory.
+- **Autophagy:** the "it only switches on at day 5" claim (22:35) rests on a 30-person pilot published in *GeroScience* in 2026 — autophagic flux in blood cells (LC3B-II/I with chloroquine), two formulations incl. Prolon vs control. Between-group difference at the end of the 6-day intervention, not at all time points. L-Nutra-funded. Autophagy cannot be measured directly in a living human organ; a blood-cell marker is a proxy.
 - **Where he speculates, he says so:** hibernation (47:44) and "trading reproduction for youthspan" (51:18) are animal biology with no human data. The title — "the best diet … has been discovered" — is not his claim.
 
 ## The other argument: daily fasting vs periodic
 
 - **Longo's claim:** 16–18 hours of daily fasting "for 30 years" is associated with increased mortality; at 14 hours or more he sees problems with diabetes, heart disease and gallstones; cholesterol rises after 10–12 hours. His prescription: a 12-hour daily window, plus an FMD two to four times a year. (DeLauer now does the same.)
 - **What the evidence is:** observational. A 2025 NHANES analysis of 19,831 US adults: an eating window under 8 hours (16+ hours of fasting) vs 12–14 hours was associated with cardiovascular death, HR 2.35 (95% CI 1.39–3.98) — but not with all-cause or cancer death. Diet was two 24-hour recalls, so confounding cannot be ruled out. A companion paper: one meal a day vs three, all-cause mortality HR 1.30, cardiovascular HR 1.83 (*J Acad Nutr Diet* 2023).
-- **What nobody has done:** a randomised trial of daily fasting with death as an outcome. **The 12-hour window** is his long-standing recommendation and a sensible default, not a demonstrated finding.
+- **What nobody has done:** a randomised trial of daily fasting with death as an outcome. **The 12-hour window** is his recommendation and a sensible default, not a proven finding.
 
 ## Where HIIT and metabolic flexibility fit
 
-The interview never says "metabolic flexibility", "HIIT" or "interval". Exercise comes up twice: light activity only during the five days, because people pass out (21:11); and his view that fasting activates autophagy "in another category compared to anything else", exercise included (22:35).
+The interview never says "metabolic flexibility", "HIIT" or "interval". Exercise comes up twice, both times as a caution: "we don't prescribe it… always worried about people passing out" during the five days — walking, or at most training on day 1 or 2 (21:11) — and his claim that fasting drives autophagy "in another category compared to anything else", exercise included (22:35).
 
-- **His frame is nutrient signalling.** Exercise is a stressor that competes with the protocol, not a lever he is discussing.
-- **The flexibility literature reads differently.** The strongest human evidence for changing the tissue — how well muscle switches between fat and glucose — is contraction: one session raises insulin sensitivity for a day or more, and above Zone 2 is what consistently builds mitochondrial capacity (*Sports Med* 2025). One hard block a week, 4 × 4 minutes, is the classic protocol.
+- **A nutrition-only frame.** Every lever in this interview is food — the fast, the protein, the timing. Exercise is a competing stressor to be managed, not a lever to pull; the strongest single predictor of all-cause mortality, cardiorespiratory fitness (*JAMA Network Open* 2018), never comes up.
+- **The flexibility literature reads differently.** The strongest human evidence for changing the tissue — how well muscle switches fat and glucose — is contraction: one session raises insulin sensitivity for a day or more, and above Zone 2 is what consistently builds mitochondrial capacity (*Sports Med* 2025). One hard block a week, 4 × 4 minutes, is the classic protocol.
 - **Fasting does not do that job.** A 2024 systematic review found fasting-induced AMPK–PGC-1α activation in human muscle is largely absent; what benefit appears tracks calorie restriction, not mitochondrial biogenesis (*Metabolism* 2024).
-- **No trial compares them** — FMD cycles against HIIT has never been run; different organs of evidence, not rivals.
+- **No trial compares them** — FMD cycles against HIIT has never been run; different organs of evidence.
 - **The conflict is practical.** Five days at 720 kcal leaves no fuel for a hard session — hence the walking advice — so a cycle costs a HIIT day, not builds on it.
 
-The weekly hard session is the lever with the best human evidence; the FMD is a stressor on top. The full page: [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]].
+The weekly hard session is the lever with the best human evidence; the FMD is a stressor on top. Full page: [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]].
 
 ## The trials, and what counts as success
 
@@ -80,22 +80,22 @@ The weekly hard session is the lever with the best human evidence; the FMD is a 
 | *npj Metabol Health Dis* 2023 | overweight, hypertensive | 4 FMD cycles vs 4 months Mediterranean | same weight and fat loss; FMD: HbA1c, IGF-1 down; MD: glucose, HOMA-IR down; at follow-up MD lost fat-free mass, FMD did not |
 | *Nature Communications* 2024 | trial bloods | 3 cycles | median biological age −2.5 years (exploratory); liver fat down; lymphoid:myeloid ratio up |
 | *Diabetologia* 2024 | 100 adults, type 2 diabetes | 5 days a month × 12 months + usual care | weight −3.6 kg; HbA1c −3.2 mmol/mol; less medication; co-funded by L-Nutra |
-| *Cell Reports Medicine* 2025 | 102 overweight adults, randomised cross-over | 6 cycles | smell and taste improved; cardiometabolic and inflammatory markers better; less diabetes medication |
+| *Cell Reports Medicine* 2025 | 102 overweight, randomised cross-over | 6 cycles | smell and taste improved; cardiometabolic and inflammatory markers better; less diabetes medication |
 | *Nature Medicine* 2026 | 97 adults, mild-to-moderate Crohn's, open-label | 3 cycles | response 69% vs 44%; remission 65% vs 38%; calprotectin −22% vs +8% |
 
-**Counting the trials.** Longo says "maybe 50 clinical trials" (0:08); Prolon's site says "47+". The core randomised trials are a dozen or so, of 19–102 people. He says the largest yet — 500 overweight and obese adults in southern Italy, a cycle every three months — is done; no published paper has appeared for it (checked 30 December 2026).
+**Counting the trials.** Longo says "maybe 50 clinical trials" (0:08); Prolon's site says "47+". The core randomised trials are a dozen or so, of 19–102 people. He says the largest yet — 500 adults in southern Italy, a cycle every three months — is done; no published paper (checked 30 December 2026).
 
 **So what is "success"?**
 
 - **Weight:** 2–3 kg per three cycles, the calorie arithmetic; no advantage over an ordinary diet.
-- **Markers:** small, consistent improvements in HbA1c, blood pressure, IGF-1 and triglycerides, clearest in people with something already off. The 12-month diabetes trial is the best: less medication, slightly lower HbA1c, 3.6 kg down.
+- **Markers:** small, consistent improvements in HbA1c, blood pressure, IGF-1 and triglycerides, clearest in people with something already off; the 12-month diabetes trial best: less medication, lower HbA1c, 3.6 kg down.
 - **Disease:** the Crohn's response (69% vs 44%) is the strongest result — but open-label, against no change, and response is not remission on a drug.
 - **Longevity:** unmeasured in humans.
-- **Cost:** not cost-effective in year one in a Dutch analysis (€2,241 more, QALYs −0.04); ~€8,400 per QALY modelled over a lifetime.
+- **Cost:** not cost-effective in year one (Dutch analysis: €2,241 more, QALYs −0.04); ~€8,400 per QALY modelled over a lifetime.
 
 ## Doing it without the kit
 
-The boxed FMD is a proprietary formulation owned by USC and L-Nutra (the 2017 trial says so). The composition is published, so a kitchen version can copy the numbers — though no trial has tested a home-made one, and the kit adds a micronutrient supplement.
+The boxed FMD is proprietary to USC and L-Nutra (2017 trial). The composition is published, so a kitchen version can copy it — though no trial has tested a home-made one, and the kit adds a micronutrient supplement.
 
 | | Day 1 | Days 2–5 |
 | --- | --- | --- |
@@ -104,13 +104,13 @@ The boxed FMD is a proprietary formulation owned by USC and L-Nutra (the 2017 tr
 | Fat | 46% (~56 g) | 44% (~35 g) |
 | Carbohydrate | 43% (~118 g) | 47% (~84 g) |
 
-**On a plate:** a vegetable soup or broth base with a tablespoon of olive oil; a small portion of whole grains; a few olives or nuts; a little fruit; chia or flax; herbal tea; a multivitamin each day.
+**On a plate:** a vegetable soup or broth base with a tablespoon of olive oil; a small portion of whole grains; a few olives or nuts; chia or flax; herbal tea; a multivitamin each day.
 
 **What it is not:** a protein shake, eggs, meat, fish, a bowl of pulses. It goes wrong in two ways: protein creeping in (nuts, beans, yoghurt) and oil creeping in (a tablespoon is 120 kcal — a sixth of a 720 kcal day).
 
 **Cost:** the Prolon kit is £150–165 for the five days; the same five days from a supermarket is broadly £15–25 of vegetables, oil, small starches and fruit (estimate).
 
-**Who should not:** pregnancy or breastfeeding, type 1 diabetes, under-18s, eating-disorder history, underweight or frail, or on glucose-lowering drugs, diuretics or blood-pressure medicines without a clinician — the diabetes trial ran supervised and adjusted medication.
+**Who should not:** pregnancy or breastfeeding, type 1 diabetes, under-18s, eating-disorder history, underweight or frail, or on glucose-lowering drugs, diuretics or blood-pressure medicines without a clinician (the diabetes trial ran supervised, adjusting medication).
 
 ## What holds up, and what to treat carefully
 
@@ -122,7 +122,7 @@ The boxed FMD is a proprietary formulation owned by USC and L-Nutra (the 2017 tr
 **Overstated**
 
 - "Autophagy turns on at day 5" — one 30-person, L-Nutra-sponsored pilot measuring a blood-cell marker, not consistent across time points.
-- "No muscle loss" — six or seven short, small trials; the best comparison is a Mediterranean diet at three months. Five days of ~720 kcal and almost no protein is not muscle-sparing by the rules that protect muscle in a cut.
+- "No muscle loss" — six or seven short, small trials; best comparison a Mediterranean diet at three months. Five days of ~720 kcal and almost no protein is not muscle-sparing by the rules that protect muscle in a cut.
 - "Daily 16–18-hour fasting raises mortality" — observational and confounded; the signal is in the under-8-hour window.
 
 **Weakest**
@@ -171,6 +171,7 @@ The boxed FMD is a proprietary formulation owned by USC and L-Nutra (the 2017 tr
 - *BMC Primary Care* 2025 — https://doi.org/10.1186/s12875-025-03027-1
 - Longo & Anderson, *Cell* 2022 — https://doi.org/10.1016/j.cell.2022.04.002
 - Storoschuk, *Sports Med* 2025 — https://doi.org/10.1007/s40279-025-02261-y
+- Mandsager, *JAMA Network Open* 2018 — https://doi.org/10.1001/jamanetworkopen.2018.3605
 - Storoschuk, *Metabolism* 2024 — https://doi.org/10.1016/j.metabol.2023.155768
 
 ## Related
