@@ -77,8 +77,8 @@ source: "Alf build, 30 Dec 2026, for the Instant Pot Duo. The Indian-pantry mult
 
 ## Steps
 
-- [ ] **1 · Soak the grain mix.** **200 g mix** in a bowl, cold water to cover, **30–60 minutes**. Drain and rinse — throw the water away. (Chana dal is the slow grain; this soak is what makes the 15 minutes at pressure enough.)
-- [ ] **2 · Simmer the chunks.** **250 g dry chunks** in **500 ml hot water + ½ Kallo vegetable cube** (2.5 g salt — Notes, his stock) — or plain boiling water — **10–15 minutes**. Drain in a sieve and press hard with a spoon: squeezed dry is the whole technique. About 700 g left. The simmering liquid goes down the sink — beany and salty, never into the pot.
+- [x] **1 · Soak the grain mix.** **200 g mix** in a bowl, cold water to cover, **30–60 minutes**. Drain and rinse — throw the water away. (Chana dal is the slow grain; this soak is what makes the 15 minutes at pressure enough.)
+- [x] **2 · Simmer the chunks.** **250 g dry chunks** in **500 ml hot water + ½ Kallo vegetable cube** (2.5 g salt — Notes, his stock) — or plain boiling water — **10–15 minutes**. Drain in a sieve and press hard with a spoon: squeezed dry is the whole technique. About 700 g left. The simmering liquid goes down the sink — beany and salty, never into the pot.
 - [ ] **3 · Sauté the base — Sauté, Normal (160–176 °C).** **1 tbsp oil**; **onion 150 g**, 4–5 minutes until soft and gold at the edges. **Garlic + ginger 40 g**, 45 seconds, fragrant not brown. **Gochujang 20 g + tomato purée 30 g**, 1 minute, stirring — it darkens and smells sweet. That bloom is the flavour.
 - [ ] **4 · Brown the chunks — still Sauté, Normal.** The **squeezed chunks** in, pressed flat, **2 minutes** without stirring, then turn, **3–4 minutes** more until patches of colour. Two batches if you want a proper crust. Stir the **soy 15 g and vinegar 15 g** through, scraping the base.
 - [ ] **5 · The grain — same pot.** The **drained 200 g mix** and **380 ml water** in. Scrape the bottom hard with a wooden spoon until nothing sticks (this is the anti-"Food burn" step). **150 g frozen peas** on top, not stirred.
