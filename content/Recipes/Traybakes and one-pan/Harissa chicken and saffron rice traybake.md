@@ -15,7 +15,7 @@ source_url: https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-c
 
 # Harissa chicken and saffron rice traybake
 
-> One tin, 4 servings, **44 g protein and 580 kcal a portion** after adaptation — the source's version is **31.8 g and ratio 5.5**, a fail against the 6-per-100-kcal rule. 15 minutes of work, 45 in the oven, and the rice cooks under the chicken in the saffron stock.
+> One tin, 4 servings, **44 g protein and 580 kcal a portion** after adaptation — the source's version is **31.8 g and ratio 5.5**, a fail against the 6-per-100-kcal rule. 15 minutes of work, 30 in the oven, everything into one tin at once, and the rice cooks under the chicken in the saffron stock.
 > Source: [Good Housekeeping UK](https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-chicken-and-saffron-rice-traybake/) · Related: [[Recipes/Bases and components/Harissa — pastes, proteins and combinations]], [[Recipes/Traybakes and one-pan/Chicken Tagine with Harissa]]
 
 ## The review, first
@@ -37,8 +37,9 @@ source_url: https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-c
 | Chicken | **700 g boneless, skinless thigh** | 8 skin-on bone-in thighs | Boneless is ~20 g protein per 100 g with nothing wasted. Same flavour, twice the protein |
 | Basmati rice | **200 g dry** | 250 g | Frees 175 kcal that the chickpeas use better |
 | Chickpeas | **240 g drained (1 tin)** | — | +18 g protein and +13 g fibre across the tin; the single best addition |
+| Dried apricots (optional) | **70 g, halved** | — | Sweetness against the harissa. +1.3 g fibre, +42 kcal, ~9 g sugar a portion; take the stock to 480 ml |
 | Harissa paste | **2 tbsp (30 g)** | 3 tbsp | The Le Phare paste is genuinely hot and salty. 2 tbsp is enough |
-| Chicken stock | **600 ml** | 700 ml | Matches the reduced rice; use a **low-salt** stock |
+| Chicken stock | **450 ml** | 700 ml | 200 g rice absorbs ~300 ml; 450 leaves ~150 ml to evaporate in 30 minutes. 700 ml is why the source needs 40–45. Use **low-salt** |
 | Saffron | pinch | pinch | Colour and aroma only — see notes if you have none |
 | Garlic | 1 clove, crushed | 1 clove | — |
 | Olive oil | 2 tsp | 2 tsp | — |
@@ -46,14 +47,14 @@ source_url: https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-c
 
 **Optional but worth it:** 100 g Greek yoghurt a portion, stirred through at the table — **+6 g protein for 60 kcal**, and it cools the harissa.
 
-## Method — 6 steps
+## Method — 5 steps
 
-1. **Oven to 200 °C (180 °C fan).** Saffron into the **600 ml hot stock** in a jug; leave it to infuse while you do the rest.
-2. **Chicken in a bowl** with the 2 tbsp harissa, a good grind of pepper and **no salt** — the stock and paste already carry it. Mix to coat every piece.
-3. **In the roasting tin** (one just large enough to hold the chicken in a single layer): rice, 2 tsp oil, crushed garlic, **the drained chickpeas**. Stir so the rice is coated.
-4. **Pour the saffron stock over the rice**, then sit the chicken on top, in one layer, not touching the rice.
-5. **Roast 40–45 minutes**, uncovered. Check at 35: the rice should be tender with a slightly crisp top and no standing liquid. If it is wet, give it 5 more with the chicken moved to a plate.
-6. **Rest 5 minutes**, then scatter the cucumber, dill and pomegranate over. Yoghurt on the side.
+1. **Oven to 200 °C (180 °C fan).** Saffron into the **450 ml hot stock** in a jug; leave it to infuse while you do the rest.
+2. **Rinse 200 g basmati** in a sieve under cold water until it runs clear, drain it well, then **into the roasting tin** (one just large enough to hold the chicken in a single layer) with 2 tsp oil, the crushed garlic and **the drained chickpeas**. Stir to coat. **Apricots, if using:** halve 70 g and push them just under the rice — in the middle of the tin, not at the edges where the sugar scorches.
+3. **Chicken in a bowl** with the **2 tbsp harissa** and a good grind of pepper — no salt, the stock and paste carry it. Rub it all over.
+4. **Pour the stock over the rice, level the surface**, leave 2 minutes for it to sink in, then **lay the chicken on top** — one layer, 1 cm gaps, nothing pressed in, no rice spooned over the edges. Everything bakes together, so the fat and juices drip into the rice for the whole half hour.
+5. **Roast 30 minutes, uncovered.** Chicken **74 °C** in the thickest piece, rice tender, no standing liquid — give it 5 more if it is wet. **Rest 5 minutes**, then the cucumber, dill and pomegranate; yoghurt on the side.
+   **Bone-in thighs** (the source's version) need 40–45 minutes: keep the source's **600 ml** stock for that one.
 
 **The one thing that decides it:** rice in an oven is a liquid-to-surface-area problem. Too deep a tin and the top crisps while the middle stays wet. Shallow and wide beats deep and narrow every time.
 
@@ -77,9 +78,13 @@ source_url: https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-c
 
 ## Notes
 
+- **Why 450 ml and 30 minutes:** 200 g dry rice absorbs ~300 ml. The source's 700 ml for 250 g left ~325 ml to boil off, which is why it takes 40–45. At 450 ml the surplus is ~150 ml and an open tin at 200 °C loses that in about 20 minutes — the rice is done and the chicken is at 74 °C in 30. Everything goes in together, so the chicken sits over the rice the whole bake and its fat and juices season it — more flavour than a staged version, and no foil. The top is soft, not crisp: that is the trade.
+- **Dried apricots: 70 g, in at the start, buried.** Halved and pushed just under the rice, they rehydrate in the 30-minute bake and their sweetness takes the edge off the harissa — the tagine's trick. They drink ~30 ml of stock, so take the stock to **480 ml**. They will stay jammy, not chewy; added in the last 10 minutes they keep a bite but do not soften. Numbers: +42 kcal, +0.6 g protein, +1.3 g fibre, ~9 g sugar a portion — ratio 7.6 → 7.2.
+- **The chickpeas** need no cooking at all — they just ride along and warm through.
+- **Why the chicken sits on top, never pressed into the rice:** three things. The chicken needs dry 200 °C oven heat to roast and brown — a piece pushed into the wet rice steams, goes pale, and floods the rice with its juices. A level bed is what makes the stock cover every grain to the same depth; holes and mounds give a wet middle and a dry top. And a single layer with gaps lets the steam escape, so the top dries rather than stews. If the stock looks loose, let it settle 2–3 minutes before laying the chicken.
 - **Saffron is optional and expensive.** It gives the golden colour and a faint honeyed note; it contributes nothing nutritional. Turmeric (¼ tsp) gives the colour for pennies, though not the aroma. Do not let its absence stop the dish.
-- **Dark meat or breast?** Thigh survives 45 minutes in an oven; breast does not — it will be dry at 40. If breast is what is in the fridge, cut it into 3 cm chunks, roast it in the tin for the **last 20 minutes** only, and let the rice and chickpeas go first.
-- **Salt, concretely:** low-salt stock (0.6 g/250 ml), 600 ml = **~1.4 g**; harissa 2 tbsp = **~1 g**; total **~2.4 g across 4 portions, 0.6 g a head**. With a standard stock cube and 3 tbsp harissa it is closer to 1.3 g a portion. This is the whole reason to use low-salt stock.
+- **Boneless or bone-in thigh?** Boneless, skinless is the adapted version: 700 g cooked **30 minutes at 200 °C** alongside the rice at 450 ml. Bone-in runs 40–45 minutes and needs the source's 600 ml. **Breast** cannot take this oven: cut it into 3 cm chunks and give it only the last 20 minutes.
+- **Salt, concretely:** low-salt stock (0.6 g/250 ml), 450 ml = **~1.1 g**; harissa 2 tbsp = **~1 g**; total **~2.1 g across 4 portions, 0.5 g a head**. With a standard stock cube and 3 tbsp harissa it is closer to 1.3 g a portion. This is the whole reason to use low-salt stock.
 - **Bone-in and skin-on is not the enemy** — it is the *portioning* that fails. If he wants the skin, keep 4 thighs on the bone and add the chickpeas and a second protein; 8 bone-in thighs for 4 people is a 1990s plate.
 - **Batch:** it reheats better than most rice dishes because the rice has fat through it. Portion while warm into 500 ml shallow tubs, **4 × 580 kcal**, fridge 3 days, freeze 1 month. Keep the cucumber, dill and pomegranate out of the tub — they go on after reheating or they go slimy.
 - **Listed in `Dinner.md` as item 8.** Its siblings on the Dinner page are linked too, so the link resolves there.
