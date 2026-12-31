@@ -15,6 +15,8 @@ source_url: https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-c
 
 # Harissa chicken and saffron rice traybake
 
+![image](https://hips.hearstapps.com/hmg-prod/images/harissa-chicken-saffron-rice-traybake-679cff214741b.jpg?crop=1xw:1xh;center,top&resize=1400:)
+
 > One tin, 4 servings, **44 g protein and 580 kcal a portion** after adaptation — the source's version is **31.8 g and ratio 5.5**, a fail against the 6-per-100-kcal rule. 15 minutes of work, 30 in the oven, everything into one tin at once, and the rice cooks under the chicken in the saffron stock.
 > Source: [Good Housekeeping UK](https://www.goodhousekeeping.com/uk/food/recipes/a63633350/harissa-chicken-and-saffron-rice-traybake/) · Related: [[Recipes/Bases and components/Harissa — pastes, proteins and combinations]], [[Recipes/Traybakes and one-pan/Chicken Tagine with Harissa]]
 
