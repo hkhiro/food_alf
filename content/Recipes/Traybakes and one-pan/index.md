@@ -28,6 +28,7 @@ modified: 2026-12-30
 - [[Recipes/Traybakes and one-pan/Fish and legume meals — the combinations]]
 - [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots]]
 - [[Recipes/Traybakes and one-pan/Harissa chicken and saffron rice traybake]]
+- Harissa chicken traybake — whole chicken, peppers and chickpeas (Jamie Oliver)
 - [[Recipes/Traybakes and one-pan/Harissa coconut fish with black beans]]
 - [[Recipes/Traybakes and one-pan/Harissa prawn and pollock with chickpeas]]
 - [[Recipes/Traybakes and one-pan/Instant Pot multigrain and soya chunks — four freezer portions]]
