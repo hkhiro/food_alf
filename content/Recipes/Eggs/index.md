@@ -9,13 +9,14 @@ public: true
 
 # Eggs
 
-> Frittata, quiche and the omelette family — eggs set in a pan — no pastry, no cream. Dish notes with the numbers. The bar is ratio ≥6; all three below clear 8.
+> Frittata, quiche and the omelette family — eggs set in a pan — no pastry, no cream. Dish notes with the numbers. The bar is ratio ≥6; all four below clear 8.
 > Related: [[Recipes/index]] · [[Recipes/Wok/index]]
 
 ## The recipes
 
 - [[Recipes/Eggs/Masala herb frittata — varied protein, two servings]] — **584 kcal · 55.9 g protein · 7.2 g fibre · 1.43 g salt — ratio 9.6** a half. Serves 2, 10 minutes hands-on + 12–15 minutes oven. 4 eggs, 30 ml egg white, 220 g 0% cottage cheese, edamame, smoked tofu and 45 g cheddar; ½ tsp baking powder for lift. Includes the **Indian flavour bomb variant** (one 240 g tub: 631 kcal · 56.7 g protein · 8.4 g fibre · 2.05 g salt, ratio 9.0) and the **hotter masala variant** after the 16 Dec cook (doubled spice, kasuri methi, lemon, tadka: 629 kcal · 57.0 g protein · 9.0 g fibre · 1.44 g salt, ratio 9.1).
 - [[Recipes/Eggs/Gochujang frittata — edamame, mushroom and spring onion]] — **616 kcal · 57.6 g protein · 7.3 g fibre · 1.80 g salt — ratio 9.3** a half. Serves 2, same frame and timings; 2 tsp gochujang whisked into the custard, mushrooms, broccoli, spring onion, sesame oil and sesame seeds at the finish. The gochujang is the salt lever (1 tsp → 1.63 g, 1 tbsp → 2.13 g).
+- Gochujang tempeh frittata — sweet chilli tempeh, cauliflower and green beans — **632 kcal · 52.8 g protein · 11.2 g fibre · 2.15 g salt — ratio 8.4** a half. The same custard on a shop haul: 4 eggs, 200 g Longley Farm fat-free cottage cheese, a whole 200 g Tiba sweet chilli tempeh pack, 250 g cauliflower & broccoli, 110 g green beans. No cheddar, no soy; the cottage cheese is the salt (1.60 g of 4.30 g). Half the tempeh is 501 kcal · 41.8 g.
 - [[Recipes/Eggs/Quiche that clears 6 — crustless, cottage-cheese set]] — **364 kcal · 41.6 g protein · 3.6 g fibre · 1.3 g salt — ratio 11.4** a quarter. Serves 4, 15 minutes + 40 minutes oven, 20–22 cm dish. The same custard logic at scale: 8 eggs, 250 g cottage cheese blended with 100 ml milk; tuna, white fish or prawns. Wet vegetables are the single reason a crustless quiche weeps.
 - **Frittata muffins** — breakfast B in the meal plan: 6 eggs, 250 g cottage cheese, 200 g spinach, 150 g peas, 30 g flax, 10 g olive oil → six muffins. Per breakfast (2 muffins, 1 slice rye, 100 g skyr, 80 g berries): **526 kcal · 43 g protein · 11.1 g fibre · ratio 8.1**. Batch on Sunday.
 
