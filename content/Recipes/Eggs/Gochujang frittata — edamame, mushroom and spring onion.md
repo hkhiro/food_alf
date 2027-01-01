@@ -49,15 +49,27 @@ source: "Alfealth build, 15 Dec 2026 — the masala frittata's custard frame on 
 ## Steps
 
 - [ ] **1.** Fan oven **175 °C** (195 °C conventional). 
-- [ ] 25 cm pan on medium heat with **1 tsp (4.5 g) avocado oil**. Spring onion whites (from the 50 g), **6 g garlic and 6 g ginger** 30 seconds, then **150 g mushrooms** 4–5 minutes until golden and the pan looks dry; 
+- [ ] 25 cm pan on medium heat with **1 tsp (4.5 g) avocado oil**. 
+	- [ ] Spring onion whites (from the 50 g), 
+	- [ ] **6 g garlic and 6 g ginger** 30 seconds, then 
+	- [ ] **150 g mushrooms** 4–5 minutes until golden and the pan looks dry; 
 	- [ ] **150 g broccoli** 2–3 minutes; 
 	- [ ] **120 g smoked tofu and 120 g edamame** 2 minutes; 
 	- [ ] **60 g spinach** 1 minute until it wilts. Spread level, lower the heat. Take the silicone handle sleeve off before the oven.
-- [ ] **2.** Whisk **4 eggs, 30 ml egg white, 220 g cottage cheese, 2 tsp (10 g) gochujang and 30 g cheddar** (plus the 1 tsp soy, if using) for 30 seconds; whisk in the **½ tsp baking powder** last.
-- [ ] **3.** Drizzle the **½ tsp oil** round the pan edge, pour the custard over the vegetables and scatter the last **15 g cheddar** on top. Low flame **2–3 minutes** until the edge has set.
+- [ ] **2.** Whisk **4 eggs, 30 ml egg white, **
+	- [ ] + 220 g **cottage cheese,** 
+	- [ ] 2 tsp (10 g) **gochujang** and 
+	- [ ] 30 g **cheddar**** 
+	- [ ] (plus the 1 tsp soy, if using) for 30 seconds; 
+	- [ ] whisk in the **½ tsp baking powder** last.
+- [ ] **3.** Drizzle the **½ tsp oil** round the pan edge, 
+	- [ ] pour the custard over the vegetables and 
+	- [ ] scatter the last **15 g cheddar** on top. 
+	- [ ] Low flame **2–3 minutes** until the edge has set.
 - [ ] **4.** Middle shelf of the oven **12–15 minutes**, until puffed, golden and the centre barely wobbles. Your 25 cm stackbear pan (3 cm deep) takes this fill at ~70% — check at 12.
 - [ ] **5.** Rest in the pan **5 minutes**, then run a spatula round the edge and slide onto a board.
-- [ ] **6.** Scatter the **spring onion greens**, **1 tsp sesame seeds** and **1 tsp sesame oil** over the top; cut in half. Serve one, cool the other completely before a sealed tub.
+- [ ] **6.** Scatter the **spring onion greens**, **1 tsp sesame seeds** and **1 tsp sesame oil** over the top; 
+	- [ ] cut in half. Serve one, cool the other completely before a sealed tub.
 
 ## Nutrition
 
