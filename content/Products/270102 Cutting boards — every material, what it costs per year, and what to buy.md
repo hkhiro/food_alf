@@ -74,7 +74,7 @@ Boards are consumables like pans are: **price ÷ realistic years** is the honest
 ### Hardwood (maple or beech) — the default
 
 - **Wash** warm water, washing-up liquid, a sponge; rinse; **dry standing upright**. Never soak, never dishwasher, never leave damp.
-- **Oil** with food-grade mineral oil (not olive, sunflower or coconut — they go rancid). Monthly for the first year, then every 1–3 months; a mineral-oil-and-beeswax balm does the same job. Oil keeps water out and the board flat.
+- **Oil or wax** — food-grade mineral oil (not olive, sunflower or coconut; they go rancid), or a beeswax/carnauba balm, or both. Monthly for the first year, then every 1–3 months. A wax-oil balm leaves a longer-lasting, more water-resistant finish than oil alone; plain mineral oil is the cheaper default. **Food-grade mineral oil is safe and is the reference conditioner** — a "mineral-oil-free" label is a marketing choice, not a hygiene upgrade (the wax Hiro bought contains it). Oil keeps water out and the board flat.
 - **Sanitise** after raw meat: 5 ml unscented bleach per litre of water (1 tbsp per UK gallon), one minute, rinse. Vinegar or 3% hydrogen peroxide are weaker alternatives.
 - **Refresh** deep marks by sanding along the grain (120 then 220 grit) and re-oiling — that is what turns one board into a twenty-year board.
 - **Keep it off direct heat.** A wooden board used as a trivet dries out and splits.
@@ -112,6 +112,13 @@ Every food-safety authority says the same thing: **the material matters less tha
 - Wood is not the germ trap folklore says: in the 1994 Wisconsin study bacteria put on wood could largely not be recovered within hours, while they survived and multiplied on plastic overnight; a 2025 study on sugar maple found E. coli fell to the detection limit within about two hours **without any cleaning**, with higher counts on HDPE. (Lab conditions, new boards — a cracked board is a cracked board, whatever it is made of.)
 
 ## What to buy — example listings (prices and specs read 2 Jan 2027)
+
+### The pair Hiro chose — 2 Jan 2027
+
+- [Ziruma acacia chopping board, 41×28×2.5 cm](https://www.amazon.co.uk/dp/B07H7TW2Y6) — **£34.99**, 4.6★ (1,456). Solid acacia, FSC timber, finished with beeswax and natural oils (flaxseed, lemon), no mineral oil. Edge-grain strips.
+- [Vector & Grain chopping board wax & wood polish, 150 ml](https://www.amazon.co.uk/dp/B0G72JQW11) — **£9.99**, 4.8★. Beeswax + carnauba + food-grade mineral oil. The monthly wipe for the board.
+- **Combined £44.97**, or about **£2.90 a year** over a 12-year life for the board plus a tin of wax that should last a year or two (estimate).
+- One honest caveat on the labels: the Ziruma listing sells "mineral oil free" as a health feature, but the wax Hiro chose contains **food-grade mineral oil**, which is the standard, safe board conditioner. The marketing oversells the hazard; the board is fine on its own merits (solid FSC acacia, 2.5 cm, right density for a knife). Acacia is denser than maple or beech, so it sits slightly harder on an edge — still within the wood class, nowhere near glass.
 
 ### The everyday board — hardwood edge grain
 
@@ -154,7 +161,8 @@ Every food-safety authority says the same thing: **the material matters less tha
 - **Do not buy bamboo as the main board.** It costs the same per year as hardwood, has a 3–6-year life, cracks along glue lines, and is harder on your knives. It is a fine *second* board for bread or cheese.
 - **Wood-fibre composite is the right answer if you know you will not oil anything.** You give up the twenty-year board for a seven-year one that goes in the dishwasher — a fair trade for most people, and honest about it.
 - **Keep the glass out of the knife drawer.** It is a serving board now. Its chip is the reason this page exists — and the reason the next board should be one that can be sanded and re-oiled rather than replaced.
-- **Ongoing cost is trivial**: a bottle of food-grade mineral oil is about £5 and lasts a year or two. That is the whole maintenance bill for the long-life option.
+- **Ongoing cost is trivial**: a bottle of food-grade mineral oil is about £5, or a 150 ml beeswax/carnauba balm £9.99 that should last a year or two — about £5 a year at most. That is the whole maintenance bill.
+- **On Hiro's pick (2 Jan 2027)**: the Ziruma acacia board (£34.99) and the Vector & Grain balm (£9.99) are a sensible pair — solid FSC acacia at 2.5 cm, pre-finished with wax and seed oils, and a food-grade wax to keep it that way. The board is denser than beech, so expect it to be a touch harder on knife edges than maple; it is still a wood board and nothing like glass. Treat the "mineral oil free" headline as advertising, not a safety claim.
 
 ## Sources
 
@@ -171,3 +179,4 @@ Every food-safety authority says the same thing: **the material matters less tha
 ## Revision notes
 
 - 2 Jan 2027 — page created (chipped glass board replacement). Materials compared on knife wear, hygiene, care, life and £/yr; examples and prices read from Amazon.co.uk and eBay.co.uk the same day.
+- 2 Jan 2027 — added Hiro's chosen pair (Ziruma acacia board £34.99; Vector & Grain beeswax/carnauba balm £9.99) and the mineral-oil note: food-grade mineral oil is safe and is what the wax contains.
