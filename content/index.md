@@ -4,7 +4,7 @@ tags: [food, index]
 status: active
 owner: alf-health
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-02
 public: false
 ---
 
@@ -53,5 +53,6 @@ What is being reported and filed on [news.mohinika.com](https://news.mohinika.co
 
 ## Also here
 
+- Alf on Snacks — my judgement on the snack question: when one earns its place, the tests it has to pass, the picks
 - [[Archive/index|Archive]] — superseded notes, kept for the reasoning
 

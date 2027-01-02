@@ -5,7 +5,7 @@ updated: 2026-12-23
 status: active
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Nutrition/Concepts/Satiety-%E2%80%94-what-is-known,-what-is-not,-and-what-to-do"
+public_url: "https://food.mohinika.com/Nutrition/Metabolism/Satiety-%E2%80%94-what-is-known,-what-is-not,-and-what-to-do"
 source: >-
   Written after Dr Christopher Gardner's interview on The Neuro Experience (30 Apr 2025,
   https://youtu.be/pHS_CD73VOY), where he said satiety research is stuck on 1–2 day studies

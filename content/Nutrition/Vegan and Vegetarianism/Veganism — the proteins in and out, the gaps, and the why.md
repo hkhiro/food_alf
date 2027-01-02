@@ -175,7 +175,7 @@ Every gap nutrient except B12 and EPA/DHA is on that one plate. **Food-only rout
 - [[Nutrition/Soya - the bad boy on the block]] · [[Nutrition/Sentience — what the word means, whether it comes in degrees, and where a single cell lands]]
 - [[Nutrition/Ethical and sustainable poultry farming]] · [[Nutrition/Oily fish — sustainability and welfare]] · [[Nutrition/Non-oily fish — sustainability and welfare]]
 - [[Recipes/Bowls/Soya Chunk Poke]] · [[Recipes/Shakes/The veg-day shake — pea, chia and hemp]] · [[Recipes/Traybakes and one-pan/Gochujang TVP with chickpeas and apricots]] · [[Recipes/Traybakes and one-pan/261209 Korma from the bomb — Quorn and chickpeas]]
-- [[Nutrition/Concepts/Satiety — what is known, what is not, and what to do]] · [[Nutrition/Concepts/index|Concepts]]
+- [[Nutrition/Metabolism/Satiety — what is known, what is not, and what to do]] · [[Nutrition/Concepts/index|Concepts]]
 
 > [!Private]
 > Private half — the costed day built on this page's rules, and the frame it obeys: [[Personal Health/Food Logs/Programme/Vegan programme — a day on the frame (Dec 2026)]] · [[Personal Health/Food Logs/Programme/Meal programme — visceral fat (Oct-Dec 2026)]] · [[Food/Nutrition/Standing Principals for Diet]] · [[Food/Nutrition/Protein targets — keeping it real]] · [[Food/Nutrition/Supplements — creatine]] · [[Food/Nutrition/Protein rich plants]]

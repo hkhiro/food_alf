@@ -5,7 +5,7 @@ updated: 2026-12-23
 status: active
 owner: alf-health
 public: true
-public_url: "https://food.mohinika.com/Nutrition/Concepts/volume-foods"
+public_url: "https://food.mohinika.com/Nutrition/Metabolism/volume-foods"
 source: >-
   Rewritten 23 Dec 2026 into the Concepts set. Evidence: Ello-Martin et al. 2007 AJCN
   (one-year energy-density trial); Rolls' energy-density programme; Hall et al. 2019

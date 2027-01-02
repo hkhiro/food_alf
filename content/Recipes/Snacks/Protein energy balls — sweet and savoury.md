@@ -135,14 +135,14 @@ The page disagrees with itself again — the blurb says 4.7 g protein and 5.4 g 
 
 ## Method — all three builds, no cooking
 
-1. **Blitz the oats and flax** to a rough flour in a small processor — whole oats do not hydrate in a no-bake ball and stay gritty for days.
+1. **Blitz the oats and flax** to a rough ttT in a small processor — whole oats do not hydrate in a no-bake ball and stay gritty for days.
 2. **Mix the dry** (powder, blitzed oats and flax, spice or savoury flavourings, cranberries or seeds) in a bowl.
 3. **Add the wet** — nut butter, yoghurt/skyr, zest and juice or miso loosened in 2 tbsp hot water. Bring it together with a spoon, then your hand. It should be **stiff and slightly tacky**, not wet: if it sticks to your palm, add 5 g more powder; if it crumbles, a teaspoon more yoghurt.
 4. **Rest 10 minutes** — the flax, oats and gums take up the water and the mix firms up. Skipping this is why balls come out sticky, and with the plant tub it matters more, not less.
 5. **Roll** with damp hands at the weights above. **Weigh the first one** — the whole ratio depends on the ball being 22 g, not "about that size".
 6. **Roll the sweet ones in flaked almonds, crushed small** (or desiccated coconut if you have it), the savoury in toasted sesame or crushed crispbread, for a dry surface and some crunch. A whole almond flake is wider than the curve of a 22 g ball and slides off — give them ten seconds in the blitzer first. Chill 30 minutes.
-
-## What they are like
+3
+## What they are likely 
 
 - **The sweet one is a dense truffle, not a flapjack.** Powder is still a third of the dry mix (50 g of 151 g); that is the price of 5.6 g a ball. Soft, properly dark from the cocoa — but it tastes of orange and cocoa, not of milkshake.
 - **The savoury one is better than it sounds.** Plant powder is bland and takes miso, tomato and parmesan well; flax and yoghurt keep it from being chalky. This is the one worth making first.
