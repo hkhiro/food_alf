@@ -1,7 +1,7 @@
 ---
 tags: [health, food, metabolism, metabolic-flexibility, fasting, cold, reference, concept]
 date: 2026-11-15
-updated: 2026-12-25
+updated: 2027-01-02
 status: active
 owner: alf-health
 public: true
@@ -33,6 +33,17 @@ Moving between those two is **metabolic flexibility**. Think of a gearbox: a fle
 The measured version is the **respiratory quotient (RQ)** — the ratio of carbon dioxide you breathe out to oxygen you take in. It tells you which fuel you are actually burning. **0.7** is almost pure fat; **1.0** almost pure sugar. A healthy fasting person sits near 0.8 and moves easily both ways. Someone with insulin resistance often sits **higher** at rest and barely shifts after a meal — the switch is blunted.
 
 That is the whole idea. It is a **capacity**, like being able to change gear — not a moral quality. And it is the same thing, measured differently, that shows up as insulin resistance when it fails.
+
+### The second picture: a muscle, not just a gearbox
+
+The gearbox is a good way in because the idea is **switching**. It is the wrong picture for the other half — that this is a **capacity you build**.
+
+- Skeletal muscle takes up **80–90% of the glucose** insulin clears from the blood, so the tissue doing most of the work is a tissue you can grow.
+- Like a muscle it responds to **load**: it adapts to what you ask of it, and it **detrains** when you stop.
+- Like a muscle it is use-it-or-lose-it. There is no way to rest it into shape.
+- The gearbox does not improve with use. A muscle does. That is the whole case for training being the top lever in §2.
+
+Where the picture breaks: a muscle is one tissue, and metabolic flexibility is a whole-body property — liver, fat tissue, pancreas and muscle together. And a muscle has no gears. Keep both: **the gearbox tells you what it is; the muscle tells you what to do about it.**
 
 ### What it feels like from the inside
 
@@ -188,6 +199,7 @@ That last block is the thing no watch, ring or strap can give you, and it is the
 
 ## Related
 
+- ZOE's January 2027 eat-more episode — its low-fat, yo-yo-dieting and body-defends-its-fat claims recorded and vetted — is filed privately in `Food/Nutrition/Metabolism` (not published here)
 - [[Products/261225 Lumen — what one breath can and cannot tell you]] — the one-breath "fat or carbs" device reviewed: £279, R²≈0.2, no oxygen sensor
 - [High intensity in the gym — six options, what counts, how often](https://news.mohinika.com/Lifestyle/Health/261116-High-intensity-in-the-gym-%E2%80%94-six-options,-what-counts,-how-often) — what the intensity argument in §2 looks like in practice
 - [[Nutrition/Protein targets — keeping it real]] — the protein and fibre numbers this rests on
