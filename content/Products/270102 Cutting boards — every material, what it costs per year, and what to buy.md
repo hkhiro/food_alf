@@ -10,6 +10,7 @@ date: 2027-01-02
 status: active
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Products/270102-Cutting-boards-%E2%80%94-every-material,-what-it-costs-per-year,-and-what-to-buy"
 source: >-
   Yadav H et al., Cutting Boards: An Overlooked Source of Microplastics in Human Food?,
   Environ Sci Technol 2023;57(22):8225–8235 (doi 10.1021/acs.est.3c00924); Ak NO, Cliver DO,
