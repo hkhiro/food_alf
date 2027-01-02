@@ -16,6 +16,7 @@ status: active
 state: Seed
 owner: alf-health
 public: true
+public_url: "https://food.mohinika.com/Recipes/Eggs/Gochujang-tempeh-frittata-%E2%80%94-sweet-chilli-tempeh,-cauliflower-and-green-beans"
 portion: 1 of 2 halves
 protein_ratio: 8.3
 source: Alfealth build, 1 Jan 2027 — the Gochujang frittata's custard frame rebuilt on the shop haul in his photo, on the 100 g of glazed tempeh he has left in the tray. Tiba Tempeh Sweet Chilli Pieces panel (261 kcal / 22 g protein / 6.5 g fibre / 0.35 g salt per 100 g), Longley Farm Fat Free Natural Cottage Cheese (63 kcal / 10.8 g protein / 0.8 g salt per 100 g), Nature's Pick Cauliflower & Broccoli florets front-of-pack (34 kcal / 2.6 g protein per 100 g), Ajumma Republic gochujang and Dr Oetker baking powder from his pantry; eggs, green beans, garlic, ginger and seeds from standard tables. Estimate, not a lab analysis.
