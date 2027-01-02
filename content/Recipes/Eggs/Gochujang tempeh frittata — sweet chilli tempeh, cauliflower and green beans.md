@@ -140,9 +140,14 @@ Base per half: 509 kcal · 42.0 g protein · 8.0 g fibre · 2.21 g salt · ratio
 ```text
 Gochujang tempeh frittata — sweet chilli tempeh, cauliflower and green beans
 Split: 2 halves (one 25 cm pan), no liquid added
-1 half: 509 kcal | 42.0 g protein | 8.0 g fibre | 2.21 g salt | ratio 8.3
-Whole pan: 1,018 kcal | 84.1 g protein | 15.9 g fibre | 4.42 g salt
+1 half: 509 kcal | 42.0 g protein | 8.0 g fibre | 2.21 g salt | ratio 8.3 — about 425 g
+Whole pan: 1,018 kcal | 84.1 g protein | 15.9 g fibre | 4.42 g salt — about 850 g cooked
+Per 100 g: 120 kcal | 9.9 g protein | 1.9 g fibre | 0.52 g salt
 ```
+
+**Weights are estimates** from 944 g raw less oven loss. Weigh the cooled pan once and scale the
+per-100 g row: 84.1 g protein ÷ pan weight × 100. At 850 g a 250 g slab is 24.7 g protein; the same
+slab is 30 g if the pan weighs 700 g.
 
 ## Related
 
