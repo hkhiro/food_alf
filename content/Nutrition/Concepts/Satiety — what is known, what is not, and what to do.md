@@ -86,7 +86,7 @@ I would treat satiety as a settled daily lever only if (a) a measure is validate
 
 - [[Nutrition/Concepts/Calorie counting — a tool, not a test]] — the other half of the same argument: the number, not the feeling
 - [[Nutrition/Concepts/volume-foods]] — the practical list for energy density
-- [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — what the body does with the meal after it is eaten
+- [[Nutrition/Metabolism/Metabolic flexibility — what it is, whether you have it, and what moves it]] — what the body does with the meal after it is eaten
 - [[Nutrition/Concepts/index|Concepts]] — the rest of this series
 
 *General information, not medical advice.*

@@ -14,7 +14,7 @@ The ideas behind the food rules: what each one says, what the evidence supports 
 - [[Nutrition/Concepts/Satiety — what is known, what is not, and what to do]] — the gap between feeling full and measuring it; what the research can and cannot say; the levers that hold
 - [[Nutrition/Concepts/Calorie counting — a tool, not a test]] — when the number teaches you and when it starts ruling you
 - [[Nutrition/Concepts/volume-foods]] — energy density, the most reliable lever on the plate
-- [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — fuel switching, the tests, and what actually stiffens it
+- [[Nutrition/Metabolism/Metabolic flexibility — what it is, whether you have it, and what moves it]] — fuel switching, the tests, and what actually stiffens it
 - [[Nutrition/Concepts/The 1-2-3-4-5 plate — a prompt to remember it]] — the plate method as a thing you can build anywhere
 
 ## Related

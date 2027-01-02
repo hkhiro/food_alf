@@ -71,7 +71,7 @@ The interview never says "metabolic flexibility", "HIIT" or "interval". Exercise
 - **No trial compares them** — FMD cycles against HIIT has never been run; different organs of evidence.
 - **The conflict is practical.** Five days at 720 kcal leaves no fuel for a hard session — hence the walking advice — so a cycle costs a HIIT day, not adds to it.
 
-The weekly hard session is the lever with the best human evidence; the FMD is a stressor on top. Full page: [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]].
+The weekly hard session is the lever with the best human evidence; the FMD is a stressor on top. Full page: [[Nutrition/Metabolism/Metabolic flexibility — what it is, whether you have it, and what moves it]].
 
 ## The trials, and what counts as success
 
@@ -179,7 +179,7 @@ The boxed FMD is proprietary to USC and L-Nutra (2017 trial). The composition is
 
 ## Related
 
-- [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — the fuel-switching idea FMD claims to exploit
+- [[Nutrition/Metabolism/Metabolic flexibility — what it is, whether you have it, and what moves it]] — the fuel-switching idea FMD claims to exploit
 - [[Nutrition/261027 10 ways to eat more protein — Autumn Bates]] — why five days of low protein is a problem for someone protecting muscle
 - [[Diets/index|Diets]] — the index for this section
 

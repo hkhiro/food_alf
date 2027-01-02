@@ -71,7 +71,7 @@ So the honest full cost is **£279 + ~£110 a year**, and the device is useless 
 
 ## 5 · What the same money buys, and ranks above it
 
-1. **A lab CPET — £150–£250, once.** Real measured RER at each stage, LT1 and LT2, and **FatMax** — the intensity at which you burn the most fat. It is the only thing that answers the flexibility question, and you may still be able to use the same lab's result a year later. See [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it|the concepts note]], §8.
+1. **A lab CPET — £150–£250, once.** Real measured RER at each stage, LT1 and LT2, and **FatMax** — the intensity at which you burn the most fat. It is the only thing that answers the flexibility question, and you may still be able to use the same lab's result a year later. See [[Nutrition/Metabolism/Metabolic flexibility — what it is, whether you have it, and what moves it|the concepts note]], §8.
 2. **A blood ketone meter — £30–£50 with strips.** β-hydroxybutyrate after a 16–18 hour fast, 0.5–3.0 mmol/L, is a chemical measurement of fat oxidation rather than an inference. Blunter, but real, and it costs a tenth.
 3. **A 14-day CGM** — measures the consequence (how much your glucose moves after a meal), not the fuel mix. Also more informative than a breath score for the same purpose.
 4. **Nothing.** The felt signs in §1 of the concepts note — hunger arriving late rather than early, no post-meal dip, a fast that feels ordinary — cost zero and are free proxies for the trend Lumen claims to measure.
@@ -95,6 +95,6 @@ For you specifically, the case is weaker still. You already train to a plan, wei
 
 ## Related
 
-- [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — the concept the device sells, and the tests that actually measure it
+- [[Nutrition/Metabolism/Metabolic flexibility — what it is, whether you have it, and what moves it]] — the concept the device sells, and the tests that actually measure it
 - [[Products/261225 Textured protein — the TVP video, checked]] — the video that carried the advert
 - [[Products/index|Products index]]

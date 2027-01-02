@@ -11,7 +11,7 @@ related:
 
 **What this slot is.** 275 kcal, **20–25 g protein**, **savoury**, on bread or lettuce. No yoghurt: that is already the breakfast base, and the point of this sitting is a different flavour and a different protein.
 
-The bar is still **7.4 g protein per 100 kcal** — the day's average. Every build below clears it without stretching, because the protein is the bulk of the plate and the bread is the carrier.
+The bar is **≥ 6.2 g protein per 100 kcal a sitting, 6.5 for the day** at the current 127 g ceiling. Every build below clears it without stretching, because the protein is the bulk of the plate and the bread is the carrier.
 
 ## Savoury — the ones you already eat
 
@@ -54,7 +54,7 @@ These are what make the tea a 90-second job on a Wednesday.
 
 ## Sweet
 
-A slice of [[Recipes/Desserts/Chocolate whey, walnut and date loaf]] is **180 kcal and 12.7 g protein, ratio 7.1** — the plant-tub version, four whole eggs, 40 g of 72 % chips, no stimulant, so it is the after-dinner slice; the whey version is 148 kcal / 11.0 g / 7.4 and a morning one. [[Recipes/Snacks/Protein energy balls — sweet and savoury]] are **4 balls = 254 kcal and 19.7 g protein (ratio 7.8)** sweet, **212 kcal and 19.5 g (9.2)** savoury, or **237 kcal and 24.4 g (10.3)** for the date-and-walnut build — the savoury ones are the only no-bake, no-plate, 20 g snack in the list and worth a Sunday batch. The no-bake bars on [[Recipes/Desserts/No-bake peanut, date and chocolate protein bars]] are the other option; everything here lives in the freezer and is a portion, not a tin.
+A slice of [[Recipes/Desserts/Chocolate whey, walnut and date loaf]] is **180 kcal and 12.7 g protein, ratio 7.1** — the plant-tub v3, four whole eggs, 40 g of 72 % chips, no stimulant, so it is the after-dinner slice (the whey version is retired with the whey). [[Recipes/Snacks/Protein energy balls — sweet and savoury]] are **4 balls = 239 kcal and 22.5 g protein (ratio 9.4)** sweet, **195 kcal and 23.6 g (12.1)** savoury, or **237 kcal and 24.4 g (10.3)** for the date-and-walnut build — all three rebuilt 2 Jan 2027 on the unflavoured plant tub, no whey. The savoury ones are the only no-bake, no-plate, 20 g snack in the list and worth a Sunday batch. The no-bake bars on [[Recipes/Desserts/No-bake peanut, date and chocolate protein bars]] are still built on 175 g of whey — re-cut them on the plant tub before making (same method, less powder, watch the salt); everything here lives in the freezer and is a portion, not a tin.
 
 ## How it fits the day
 

@@ -26,7 +26,7 @@ Start at [[Nutrition/Concepts/index|Concepts]]. Each page: what the concept clai
 - [[Nutrition/Concepts/Satiety — what is known, what is not, and what to do]] — fullness, the two-hour measurement problem, and the levers that hold
 - [[Nutrition/Concepts/Calorie counting — a tool, not a test]] — when the number teaches you and when it starts ruling you
 - [[Nutrition/Concepts/volume-foods]] — energy density: the best-evidenced lever on the plate
-- [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — fuel switching and the tests that answer it
+- [[Nutrition/Metabolism/Metabolic flexibility — what it is, whether you have it, and what moves it]] — fuel switching and the tests that answer it
 - [[Nutrition/Concepts/The 1-2-3-4-5 plate — a prompt to remember it]] — the numbers as a plate you can build anywhere
 
 ## The rules
@@ -60,7 +60,7 @@ Start at [[Nutrition/Concepts/index|Concepts]]. Each page: what the concept clai
 ## Subfolders
 
 - [[Nutrition/Concepts/index|Concepts]] — the concept explainers, collected
-- Metabolism — how the body stores and spends energy: the dieting backlash, low fat, yo-yo dieting, the defended fat level
+- **Metabolism** — how the body stores and spends energy: the dieting backlash, low fat, yo-yo dieting, the defended fat level. Filed privately in `Food/Nutrition/Metabolism` (not published)
 - [[Nutrition/Eating Out/index|Eating Out]] — venues and orders as sold, plus [[Nutrition/Eating Out/Options not taken|Options not taken]]
 - [[Products/Lidl Veggie Fruit boxes/index|Lidl veggie and fruit boxes]] — the £2 box as an exploration log
 - [[Nutrition/Vegan and Vegetarianism/index|Vegan and vegetarianism]] — the concept, the gaps, and the claim-by-claim check of the anti-vegan case

@@ -103,4 +103,4 @@ olive and plum, thin olive outline, generous margins, portrait 4:5.
 ## Related
 
 - [[Nutrition/Protein targets — keeping it real]] — where 30 g a meal comes from, and why the total matters more than the split
-- [[Nutrition/Concepts/Metabolic flexibility — what it is, whether you have it, and what moves it]] — what the fibre and the slower carbs are doing underneath
+- [[Nutrition/Metabolism/Metabolic flexibility — what it is, whether you have it, and what moves it]] — what the fibre and the slower carbs are doing underneath
