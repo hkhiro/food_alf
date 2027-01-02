@@ -74,7 +74,7 @@ Boards are consumables like pans are: **price ÷ realistic years** is the honest
 ### Hardwood (maple or beech) — the default
 
 - **Wash** warm water, washing-up liquid, a sponge; rinse; **dry standing upright**. Never soak, never dishwasher, never leave damp.
-- **Oil or wax** — food-grade mineral oil (not olive, sunflower or coconut; they go rancid), or a beeswax/carnauba balm, or both. Monthly for the first year, then every 1–3 months. A wax-oil balm leaves a longer-lasting, more water-resistant finish than oil alone; plain mineral oil is the cheaper default. **Food-grade mineral oil is safe and is the reference conditioner** — a "mineral-oil-free" label is a marketing choice, not a hygiene upgrade (the wax in the chosen pair contains it). Oil keeps water out and the board flat.
+- **Oil or wax** — food-grade mineral oil (not olive, sunflower or coconut; they go rancid), or a beeswax/carnauba balm, or both. Monthly for the first year, then every 1–3 months. A wax-oil balm leaves a longer-lasting, more water-resistant finish than oil alone; plain mineral oil is the cheaper default. **Food-grade mineral oil is safe and is the reference conditioner** — a "mineral-oil-free" label is a marketing choice, not a hygiene upgrade (the chosen wax contains it). Oil keeps water out and the board flat.
 - **Sanitise** after raw meat: 5 ml unscented bleach per litre of water (1 tbsp per UK gallon), one minute, rinse. Vinegar or 3% hydrogen peroxide are weaker alternatives.
 - **Refresh** deep marks by sanding along the grain (120 then 220 grit) and re-oiling — that is what turns one board into a twenty-year board.
 - **Keep it off direct heat.** A wooden board used as a trivet dries out and splits.
@@ -121,12 +121,19 @@ Every food-safety authority says the same thing: **the material matters less tha
 
 ## What to buy — example listings (prices and specs read 2 Jan 2027)
 
-### The pair chosen — 2 Jan 2027
+### What was chosen — 2 Jan 2027
 
-- [Ziruma acacia chopping board, 41×28×2.5 cm](https://www.amazon.co.uk/dp/B07H7TW2Y6) — **£34.99**, 4.6★ (1,456). Solid acacia, FSC timber, finished with beeswax and natural oils (flaxseed, lemon), no mineral oil. Edge-grain strips.
-- [Vector & Grain chopping board wax & wood polish, 150 ml](https://www.amazon.co.uk/dp/B0G72JQW11) — **£9.99**, 4.8★. Beeswax + carnauba + food-grade mineral oil. The monthly wipe for the board.
-- **Combined £44.97**, or about **£2.90 a year** over a 12-year life for the board plus a tin of wax that should last a year or two (estimate).
-- One honest caveat on the labels: the Ziruma listing sells "mineral oil free" as a health feature, but the wax in this pair is itself built on **food-grade mineral oil** — and food-grade mineral oil is the standard, approved board conditioner. The mineral-oil scare belongs to technical/industrial oil, not the food-grade white oil used on boards (see "Is mineral oil a risk?" below). The board is fine on its own merits: solid FSC acacia, 2.5 cm, right density for a knife. Acacia is denser than maple or beech, so it sits slightly harder on an edge — still within the wood class, nowhere near glass.
+- [Choppix acacia chopping board set — 3 boards (33×28, 28×20, 22×15 cm, 2 cm thick) + stand + chopping board oil](https://www.amazon.co.uk/dp/B0FP2SCC6S) — **£39.99**, 4.7★ (37 ratings). Solid acacia, edge-grain, pre-oiled, dome stand with non-slip base, non-slip stoppers.
+- [Vector & Grain chopping board wax & wood polish, 150 ml](https://www.amazon.co.uk/dp/B0G72JQW11) — **£9.99**, 4.8★. Beeswax + carnauba + food-grade mineral oil; the monthly wipe.
+- **Cost:** £13.33 a board — £49.98 for the set plus the wax. At a 10-year set life that is about **£4 a year** for the boards, plus **£5–10 a year** for the wax (£9.99 a tin, one to two years per tin). The bottle in the box covers the first months.
+- **Does it pass?** Yes. Solid acacia is a dense hardwood — within the wood class for knife wear, nothing like glass or bamboo. 2 cm is on the thinner side for a board but normal for a set, so the care rules (hand wash, dry upright, never soak) matter more. The three sizes let one board be the raw-meat/fish board. The maker's own care FAQ says hand wash, no dishwasher, food-grade mineral oil every few weeks — the same advice as this page.
+- **Flags, not dealbreakers:** 37 ratings on a young listing (thin history — watch for warping in the first weeks); "resists warping" is the seller's claim, and reviews say the boards do not grip the worktop well until the included stoppers are stuck on; no FSC claim (the Ziruma board below carries one); the included oil bottle is not named on the listing, though their FAQ says food-grade mineral oil.
+- **On delivery:** fit the non-slip stoppers, and nominate ONE board for raw meat and fish (or add an £8–18 HDPE board if a dishwasher-safe meat board is wanted).
+
+### Considered, not chosen — 2 Jan 2027
+
+- [Ziruma acacia chopping board, 41×28×2.5 cm](https://www.amazon.co.uk/dp/B07H7TW2Y6) — **£34.99**, 4.6★ (1,456). Solid FSC acacia, 2.5 cm, finished with beeswax and natural oils, sold as "mineral oil free". A good board on its merits — deeper than the set, with an FSC claim and a long review history — but the mineral-oil headline is advertising, not a safety claim: the wax chosen alongside it contains food-grade mineral oil. Not a reason to pay more or less for it.
+- The [Vector & Grain wax](https://www.amazon.co.uk/dp/B0G72JQW11) came from this shortlist and was kept.
 
 ### The everyday board — hardwood edge grain
 
@@ -170,7 +177,7 @@ Every food-safety authority says the same thing: **the material matters less tha
 - **Wood-fibre composite is the right answer if you know you will not oil anything.** You give up the twenty-year board for a seven-year one that goes in the dishwasher — a fair trade for most people, and honest about it.
 - **Keep the glass out of the knife drawer.** It is a serving board now. Its chip is the reason this page exists — and the reason the next board should be one that can be sanded and re-oiled rather than replaced.
 - **Ongoing cost is trivial**: a bottle of food-grade mineral oil is about £5, or a 150 ml beeswax/carnauba balm £9.99 that should last a year or two — about £5 a year at most. That is the whole maintenance bill.
-- **On the chosen pair (2 Jan 2027)**: the Ziruma acacia board (£34.99) and the Vector & Grain balm (£9.99) are a sensible pair — solid FSC acacia at 2.5 cm, pre-finished with wax and seed oils, and a food-grade wax to keep it that way. The board is denser than beech, so expect it to be a touch harder on knife edges than maple; it is still a wood board and nothing like glass. Treat the "mineral oil free" headline as advertising: the wax contains food-grade mineral oil, which is safe and is the reference conditioner.
+- **On the chosen set (2 Jan 2027)**: the Choppix acacia set (£39.99) plus the Vector & Grain wax (£9.99) passes on the criteria that matter — solid acacia, three sizes, a food-grade conditioner — at about £4 a year for the boards. The two things to watch: 2 cm boards are thinner than a single "buy once" board, and the listing is young (37 ratings), so check for warping in the first weeks; and the set's own oil bottle is unspecified, so use it, then switch to the food-grade wax or a food-grade mineral oil (£5) once it runs out. If one thick 40×30 board is wanted instead, the Boos or EFO boards in the table above are the long-life buy.
 
 ## Sources
 
@@ -185,10 +192,10 @@ Every food-safety authority says the same thing: **the material matters less tha
 - EFSA CONTAM Panel, *Update of the risk assessment of mineral oil hydrocarbons in food*, EFSA Journal 2023;21(9):8215 — https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.8215 ; EFSA 2012 opinion, EFSA Journal 2012;10(6):2704.
 - Commission Regulation (EU) 2026/2695 of 9 Dec 2026 amending Reg. (EU) 2023/915 — MOAH maximum levels in food (in force 29 Dec 2026) — https://eur-lex.europa.eu/eli/reg/2026/2695/oj/eng
 - Food additive E 905 (white mineral oil); EU FCM substance No 95 (paraffinic white mineral oils); US 21 CFR 172.878 *White mineral oil* — https://ecfr.gov/current/title-21/chapter-I/subchapter-B/part-172/subpart-D/section-172.878
-- Amazon.co.uk / eBay.co.uk listings and prices, read 2 Jan 2027 (including https://www.amazon.co.uk/dp/B07H7TW2Y6 and https://www.amazon.co.uk/dp/B0G72JQW11).
+- Amazon.co.uk / eBay.co.uk listings and prices, read 2 Jan 2027 — including https://www.amazon.co.uk/dp/B0FP2SCC6S (chosen set), https://www.amazon.co.uk/dp/B0G72JQW11 (wax), https://www.amazon.co.uk/dp/B07H7TW2Y6 (Ziruma board).
 
 ## Revision notes
 
 - 2 Jan 2027 — page created (chipped glass board replacement). Materials compared on knife wear, hygiene, care, life and £/yr; examples and prices read from Amazon.co.uk and eBay.co.uk the same day.
-- 2 Jan 2027 — added the chosen pair (Ziruma acacia board £34.99; Vector & Grain beeswax/carnauba balm £9.99), a "Is mineral oil a risk?" section and the food-grade oil references.
+- 2 Jan 2027 — added the Choppix acacia set (£39.99) as the chosen set, the Vector & Grain wax (£9.99), the Ziruma board as considered-not-chosen, the "Is mineral oil a risk?" section and food-grade oil references.
 - 2 Jan 2027 — house style: written without the reader's name; a Food-folder rule.
