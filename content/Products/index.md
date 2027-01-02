@@ -3,7 +3,7 @@ tags: [food, products, index]
 status: active
 owner: alf-health
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2027-01-02
 public: true
 ---
 
@@ -55,6 +55,7 @@ What to buy. Ranked by protein per 100 kcal, then judged on what it actually tas
 
 - [[Products/261121 Cookware — what is actually safe, and the three pans worth owning]]
 - [[Products/Cookware inventory — what is safe, keep or swap, and the three pans to buy]]
+- [[Products/270102 Cutting boards — every material, what it costs per year, and what to buy]] — wood, bamboo, composite, plastic, rubber, glass and steel, what each costs a year to run, and what to buy instead of a chipped glass board
 
 ## Related
 
