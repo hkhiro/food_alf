@@ -24,6 +24,7 @@ modified: 2026-12-21
 - [[Recipes/Shakes/261129 Pea and soy — the travel shake]]
 - [[Recipes/Shakes/261129 Shaker-only — no blender, no fridge]]
 - [[Recipes/Shakes/261129 Whey, milk and banana — the post-lift shake]]
+- [[Recipes/Shakes/270102 Post-workout shakes — the 7 from Autumn Elle, re-cut]]
 - [[Recipes/Shakes/Healthy shakes]]
 - [[Recipes/Shakes/No scale — measuring by volume]]
 - [[Recipes/Shakes/The veg-day shake — pea, chia and hemp]]
