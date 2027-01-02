@@ -116,10 +116,11 @@ Base per half: 509 kcal · 42.0 g protein · 8.0 g fibre · 2.21 g salt · ratio
 ## Cooks
 
 - **1 Jan 2027 — the first cook.** 17 g gochujang went in by accident (2 tsp was the plan); it set
-  fine and the heat is mild-medium. **250 g of the frittata on wholemeal toast worked well.** The
-  pan cooks to about 850 g from 944 g raw, so 250 g is 29% of it: **~300 kcal · 24.7 g protein ·
-  4.7 g fibre · 1.30 g salt**; two slices of wholemeal (70 g) adds ~150 kcal and 6.6 g protein —
-  **~450 kcal · 31 g protein · 9.5 g fibre · ratio 6.9** for the toast plate.
+  fine and the heat is mild-medium. **250 g of the frittata on wholemeal toast worked well.**
+  **The pan weighed 770 g cooked** — 250 g taken, 522 g left. So 250 g is 32% of the pan:
+  **330 kcal · 27.3 g protein · 5.2 g fibre · 1.44 g salt**; two slices of wholemeal (70 g) adds
+  ~152 kcal and 6.6 g protein — **482 kcal · 34 g protein · 9.9 g fibre · ratio 7.0** for the
+  toast plate.
 
 ## Fridge / freezer
 
@@ -140,14 +141,14 @@ Base per half: 509 kcal · 42.0 g protein · 8.0 g fibre · 2.21 g salt · ratio
 ```text
 Gochujang tempeh frittata — sweet chilli tempeh, cauliflower and green beans
 Split: 2 halves (one 25 cm pan), no liquid added
-1 half: 509 kcal | 42.0 g protein | 8.0 g fibre | 2.21 g salt | ratio 8.3 — about 425 g
-Whole pan: 1,018 kcal | 84.1 g protein | 15.9 g fibre | 4.42 g salt — about 850 g cooked
-Per 100 g: 120 kcal | 9.9 g protein | 1.9 g fibre | 0.52 g salt
+1 half: 509 kcal | 42.0 g protein | 8.0 g fibre | 2.21 g salt | ratio 8.3 — about 385 g
+Whole pan: 1,018 kcal | 84.1 g protein | 15.9 g fibre | 4.42 g salt — 770 g cooked, weighed
+Per 100 g: 132 kcal | 10.9 g protein | 2.1 g fibre | 0.57 g salt
+A 250 g slab: 330 kcal | 27.3 g protein | 5.2 g fibre | 1.44 g salt
 ```
 
-**Weights are estimates** from 944 g raw less oven loss. Weigh the cooled pan once and scale the
-per-100 g row: 84.1 g protein ÷ pan weight × 100. At 850 g a 250 g slab is 24.7 g protein; the same
-slab is 30 g if the pan weighs 700 g.
+**The 770 g is measured**, 1 Jan 2027 — a 250 g slab taken, 522 g left in the pan. Log any portion
+by weight against the per-100 g row; do not use the half as a weight (half is 385 g).
 
 ## Related
 
